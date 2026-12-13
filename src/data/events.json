@@ -1,0 +1,100 @@
+[
+  {
+    "id": "evt-eurotech-day-2025",
+    "badge": {
+      "en-GB": "Technical Forum · 2025",
+      "pt-PT": "Fórum Técnico · 2025",
+      "es-ES": "Foro Técnico · 2025",
+      "it-IT": "Forum Tecnico · 2025",
+      "fr-FR": "Forum Technique · 2025",
+      "nl-BE": "Technisch Forum · 2025",
+      "pl-PL": "Forum Techniczne · 2025",
+      "el-CY": "Τεχνικό Φόρουμ · 2025",
+      "cs-CZ": "Technické Fórum · 2025"
+    },
+    "locationMeta": {
+      "en-GB": "Douro, Portugal · 118 participants · 9 nationalities",
+      "pt-PT": "Douro, Portugal · 118 participantes · 9 nacionalidades",
+      "es-ES": "Douro, Portugal · 118 participantes · 9 nacionalidades",
+      "it-IT": "Douro, Portogallo · 118 partecipanti · 9 nazionalità",
+      "fr-FR": "Douro, Portugal · 118 participants · 9 nationalités",
+      "nl-BE": "Douro, Portugal · 118 deelnemers · 9 nationaliteiten",
+      "pl-PL": "Douro, Portugalia · 118 uczestników · 9 narodowości",
+      "el-CY": "Douro, Πορτογαλία · 118 συμμετέχοντες · 9 εθνικότητες",
+      "cs-CZ": "Douro, Portugalsko · 118 účastníků · 9 národností"
+    },
+    "title": {
+      "en-GB": "EuroTech Day: Drone Spraying & Crop Protection",
+      "pt-PT": "EuroTech Day: Drone Spraying & Crop Protection",
+      "es-ES": "EuroTech Day: Drone Spraying & Crop Protection",
+      "it-IT": "EuroTech Day: Drone Spraying & Crop Protection",
+      "fr-FR": "EuroTech Day: Drone Spraying & Crop Protection",
+      "nl-BE": "EuroTech Day: Drone Spraying & Crop Protection",
+      "pl-PL": "EuroTech Day: Drone Spraying & Crop Protection",
+      "el-CY": "EuroTech Day: Drone Spraying & Crop Protection",
+      "cs-CZ": "EuroTech Day: Drone Spraying & Crop Protection"
+    },
+    "summary": {
+      "en-GB": "International technical forum organised by DATERRA in synergy with the knowledge-exchange objectives of the RENOVATE project, bringing together European regulators, research institutes, and field experts to examine the scientific evidence and regulatory framework for agricultural drone spraying.",
+      "pt-PT": "Fórum técnico internacional promovido pela DATERRA, em sinergia com os objetivos de partilha de conhecimento do projeto RENOVATE, reunindo autoridades reguladoras europeias, institutos de investigação e especialistas para debater a evidência científica e o enquadramento legal da pulverização com drones.",
+      "es-ES": "Foro técnico internacional organizado por DATERRA en sinergia con los objetivos de intercambio de conocimientos del proyecto RENOVATE, que reunió a autoridades reguladoras europeas, institutos de investigación y expertos de campo para examinar la evidencia científica y el marco normativo de la pulverización agrícola con drones.",
+      "it-IT": "Forum tecnico internazionale organizzato da DATERRA in sinergia con gli obiettivi di scambio di conoscenze del progetto RENOVATE, riunendo autorità regolatorie europee, istituti di ricerca ed esperti di campo per esaminare l’evidenza scientifica e il quadro normativo dell’irrorazione agricola con droni.",
+      "fr-FR": "Forum technique international organisé par DATERRA en synergie avec les objectifs de partage de connaissances du projet RENOVATE, réunissant autorités réglementaires européennes, instituts de recherche et experts de terrain pour examiner les preuves scientifiques et le cadre réglementaire de la pulvérisation agricole par drone.",
+      "nl-BE": "Internationaal technisch forum georganiseerd door DATERRA in synergie met de doelstellingen voor kennisuitwisseling van het project RENOVATE, waar Europese toezichthouders, onderzoeksinstellingen en praktijkexperts bijeenkwamen om het wetenschappelijk bewijs en het regelgevingskader voor bespuiting met landbouwdrones te onderzoeken.",
+      "pl-PL": "Międzynarodowe forum techniczne zorganizowane przez DATERRA w synergii z celami wymiany wiedzy projektu RENOVATE, gromadzące europejskie organy regulacyjne, instytuty badawcze i ekspertów terenowych w celu omówienia dowodów naukowych oraz ram prawnych oprysków rolniczych dronami.",
+      "el-CY": "Διεθνές τεχνικό φόρουμ που διοργανώθηκε από τη DATERRA σε συνέργεια με τους στόχους ανταλλαγής γνώσης του έργου RENOVATE, φέρνοντας κοντά Ευρωπαίους ρυθμιστές, ερευνητικά ιδρύματα και ειδικούς πεδίου για την εξέταση των επιστημονικών τεκμηρίων και του ρυθμιστικού πλαισίου του ψεκασμού με γεωργικά drones.",
+      "cs-CZ": "Mezinárodní technické fórum pořádané organizací DATERRA v synergii s cíli sdílení znalostí projektu RENOVATE, které spojilo evropské regulační orgány, výzkumné ústavy a odborníky z praxe za účelem posouzení vědeckých důkazů a právního rámce letecké aplikace pomocí zemědělských dronů."
+    },
+    "websiteUrlEn": "https://eurotech.daterra.com.pt/",
+    "websiteUrlPt": "https://eurotech.daterra.com.pt/pt/euro-tech-day_pt/",
+    "videoUrl": "https://youtu.be/-aMWA9AC8z4",
+    "reportUrlEn": "",
+    "reportUrlPt": "",
+    "reportHighlights": [
+      {
+        "en-GB": "Operator Safety Gains: International trials presented by INRAE (Pulvédrone) and UNITO (3E-UAVspray) confirmed up to 61–200× lower operator exposure on steep slopes (>30%) compared with manual or tracked ground spraying.",
+        "pt-PT": "Ganhos de Segurança: Ensaios internacionais apresentados pelo INRAE (Pulvédrone) e UNITO (3E-UAVspray) confirmaram exposição do operador 61 a 200× inferior em declives >30% face a métodos manuais ou de lagartas.",
+        "es-ES": "Beneficios en Seguridad del Operador: Ensayos internacionales presentados por INRAE (Pulvédrone) y UNITO (3E-UAVspray) confirmaron una exposición del operador entre 61 y 200× menor en pendientes pronunciadas (>30%) frente a la pulverización manual o con tractores de orugas.",
+        "it-IT": "Vantaggi per la Sicurezza dell’Operatore: Prove internazionali presentate da INRAE (Pulvédrone) e UNITO (3E-UAVspray) hanno confermato un’esposizione dell’operatore da 61 a 200× inferiore su pendii ripidi (>30%) rispetto ai trattamenti manuali o con mezzi cingolati.",
+        "fr-FR": "Gains de Sécurité pour l’Opérateur : Les essais internationaux présentés par INRAE (Pulvédrone) et UNITO (3E-UAVspray) ont confirmé une exposition de l’opérateur 61 à 200× plus faible sur fortes pentes (>30%) par rapport aux applications manuelles ou chenillées.",
+        "nl-BE": "Veiligheidswinst voor de Operator: Internationale proeven gepresenteerd door INRAE (Pulvédrone) en UNITO (3E-UAVspray) bevestigden een 61 tot 200× lagere blootstelling van de uitvoerder op steile hellingen (>30%) vergeleken met handmatige of rupsgedreven bespuiting.",
+        "pl-PL": "Korzyści dla Bezpieczeństwa Operatora: Międzynarodowe badania przedstawione przez INRAE (Pulvédrone) i UNITO (3E-UAVspray) potwierdziły od 61 do 200× niższe narażenie operatora na stromych stokach (>30%) w porównaniu z opryskami ręcznymi lub gąsienicowymi.",
+        "el-CY": "Οφέλη Ασφάλειας Χειριστή: Διεθνείς δοκιμές που παρουσιάστηκαν από το INRAE (Pulvédrone) και το UNITO (3E-UAVspray) επιβεβαίωσαν 61–200× χαμηλότερη έκθεση χειριστή σε απότομες κλίσεις (>30%) σε σύγκριση με χειρωνακτικό ψεκασμό ή ερπυστριοφόρα μηχανήματα.",
+        "cs-CZ": "Přínosy pro Bezpečnost Operátora: Mezinárodní pokusy prezentované instituty INRAE (Pulvédrone) a UNITO (3E-UAVspray) potvrdily 61–200× nižší expozici obsluhy na strmých svazích (>30%) ve srovnání s ruční či pásovou pozemní aplikací."
+      },
+      {
+        "en-GB": "Agronomic Benchmarks: Presentations by AUA (ICAERUS) and JKI emphasised that while drones outperform manned helicopters in safety, strict flight calibration and anti-drift nozzles remain essential to match ground precision sprayers.",
+        "pt-PT": "Referências Agronómicas: Apresentações da AUA (ICAERUS) e JKI destacaram que, embora os drones superem helicópteros em segurança, a calibração rigorosa do voo e bicos antideriva são essenciais face a pulverizadores terrestres.",
+        "es-ES": "Referencias Agronómicas: Las ponencias de AUA (ICAERUS) y JKI destacaron que, aunque los drones superan a los helicópteros tripulados en seguridad, la calibración estricta del vuelo y las boquillas antideriva son esenciales para igualar a los pulverizadores terrestres de precisión.",
+        "it-IT": "Riferimenti Agronomici: Gli interventi di AUA (ICAERUS) e JKI hanno evidenziato che, sebbene i droni superino gli elicotteri con equipaggio in sicurezza, una rigorosa calibrazione del volo e ugelli antideriva restano essenziali per eguagliare le irroratrici terrestri di precisione.",
+        "fr-FR": "Repères Agronomiques : Les présentations d’AUA (ICAERUS) et du JKI ont souligné que, bien que les drones surpassent les hélicoptères habités en sécurité, un calibrage rigoureux du vol et des buses anti-dérive restent indispensables pour égaler les pulvérisateurs terrestres de précision.",
+        "nl-BE": "Agronomische Referenties: Presentaties van AUA (ICAERUS) en JKI benadrukten dat drones weliswaar veiliger zijn dan bemande helikopters, maar dat strikte vluchtkalibratie en driftreducerende doppen essentieel blijven om precisieveldspuiten te evenaren.",
+        "pl-PL": "Odniesienia Agronomiczne: Prezentacje AUA (ICAERUS) i JKI podkreśliły, że choć drony przewyższają śmigłowce załogowe pod względem bezpieczeństwa, ścisła kalibracja lotu i rozpylacze antyznoszeniowe pozostają kluczowe dla dorównania precyzyjnym opryskiwaczom naziemnym.",
+        "el-CY": "Αγρονομικά Κριτήρια Αναφοράς: Παρουσιάσεις από το AUA (ICAERUS) και το JKI τόνισαν ότι, παρότι τα drones υπερτερούν των επανδρωμένων ελικοπτέρων σε ασφάλεια, η αυστηρή βαθμονόμηση πτήσης και τα ακροφύσια μείωσης παρασυρμού παραμένουν απαραίτητα έναντι των επίγειων ψεκαστικών ακριβείας.",
+        "cs-CZ": "Agronomická Srovnání: Prezentace AUA (ICAERUS) a JKI zdůraznily, že ačkoli drony bezpečností předčí pilotované vrtulníky, přísná kalibrace letu a protiúletové trysky jsou nezbytné k dosažení úrovně přesných pozemních postřikovačů."
+      },
+      {
+        "en-GB": "The Regulatory Vicious Cycle: Experts (DGAV, ILVO, UPC) identified a central impasse where lack of field data blocks authorisation, while strict flight bans prevent collecting scientific evidence.",
+        "pt-PT": "Ciclo Vicioso Regulamentar: Especialistas (DGAV, ILVO, UPC) identificaram o impasse central em que a falta de dados impede a evolução legal, enquanto a proibição dificulta a recolha de evidência científica.",
+        "es-ES": "Círculo Vicioso Normativo: Especialistas (DGAV, ILVO, UPC) identificaron un bloqueo central en el que la falta de datos de campo impide la autorización, mientras que las prohibiciones de vuelo dificultan recopilar evidencia científica.",
+        "it-IT": "Circolo Vizioso Normativo: Gli esperti (DGAV, ILVO, UPC) hanno individuato un’impasse centrale in cui la carenza di dati di campo blocca l’autorizzazione, mentre i divieti di volo ostacolano la raccolta di evidenze scientifiche.",
+        "fr-FR": "Cercle Vicieux Réglementaire : Les experts (DGAV, ILVO, UPC) ont identifié une impasse centrale où le manque de données de terrain bloque l’autorisation, tandis que les interdictions de vol empêchent de recueillir des preuves scientifiques.",
+        "nl-BE": "Regelgevende Vicieuze Cirkel: Experts (DGAV, ILVO, UPC) signaleerden een centrale impasse waarbij gebrek aan veldgegevens toelating blokkeert, terwijl strikte vliegverboden het verzamelen van wetenschappelijk bewijs belemmeren.",
+        "pl-PL": "Błędne Koło Regulacyjne: Eksperci (DGAV, ILVO, UPC) wskazali główny impas, w którym brak danych terenowych blokuje dopuszczenia, a surowe zakazy lotów utrudniają gromadzenie dowodów naukowych.",
+        "el-CY": "Ρυθμιστικός Φαύλος Κύκλος: Ειδικοί (DGAV, ILVO, UPC) εντόπισαν ένα κεντρικό αδιέξοδο όπου η έλλειψη δεδομένων πεδίου εμποδίζει την έγκριση, ενώ οι αυστηρές απαγορεύσεις πτήσεων δυσχεραίνουν τη συλλογή επιστημονικών τεκμηρίων.",
+        "cs-CZ": "Regulační Bludný Kruh: Odborníci (DGAV, ILVO, UPC) popsali zásadní patovou situaci, kdy nedostatek polních dat brání povolování, zatímco přísné zákazy letů znemožňují sběr vědeckých důkazů."
+      },
+      {
+        "en-GB": "Priority EU Pathways: The panel converged on adopting ISO 23117 and ISO 23665 standards, expanding Regulatory Sandboxes for controlled field testing, and evolving EU rules toward operation-risk classification.",
+        "pt-PT": "Vias Prioritárias na UE: O painel convergiu na adoção das normas ISO 23117 e ISO 23665, na criação de Regulatory Sandboxes para ensaios controlados e na evolução legislativa baseada no risco efetivo da operação.",
+        "es-ES": "Vías Prioritarias en la UE: El panel coincidió en adoptar las normas ISO 23117 e ISO 23665, ampliar los entornos controlados de pruebas (Regulatory Sandboxes) y orientar la normativa europea hacia una clasificación por riesgo operacional.",
+        "it-IT": "Percorsi Prioritari nell’UE: Il panel ha convenuto sull’adozione delle norme ISO 23117 e ISO 23665, sull’ampliamento dei Regulatory Sandbox per test controllati in campo e sull’evoluzione delle norme UE verso una classificazione basata sul rischio operativo.",
+        "fr-FR": "Voies Prioritaires dans l’UE : Le panel a convergé vers l’adoption des normes ISO 23117 et ISO 23665, le déploiement de bacs à sable réglementaires (Regulatory Sandboxes) pour les essais contrôlés et l’évolution du cadre européen vers une classification fondée sur le risque opérationnel.",
+        "nl-BE": "Prioritaire EU-Trajecten: Het panel koos gezamenlijk voor toepassing van ISO 23117 en ISO 23665, uitbreiding van Regulatory Sandboxes voor gecontroleerde veldproeven en aanpassing van EU-regels naar risicogebaseerde classificatie per operatie.",
+        "pl-PL": "Priorytetowe Ścieżki w UE: Panel wskazał wspólnie na wdrożenie norm ISO 23117 i ISO 23665, rozwój piaskownic regulacyjnych (Regulatory Sandboxes) dla kontrolowanych prób polowych oraz ewolucję przepisów UE w stronę klasyfikacji opartej na ryzyku operacyjnym.",
+        "el-CY": "Προτεραιότητες Πολιτικής στην ΕΕ: Το πάνελ συνέκλινε στην υιοθέτηση των προτύπων ISO 23117 και ISO 23665, στην επέκταση των Regulatory Sandboxes για ελεγχόμενες δοκιμές πεδίου και στην εξέλιξη των κανόνων της ΕΕ βάσει του πραγματικού επιχειρησιακού κινδύνου.",
+        "cs-CZ": "Prioritní Směry v EU: Panel se shodl na přijetí norem ISO 23117 a ISO 23665, rozšíření regulačních pískovišť (Regulatory Sandboxes) pro kontrolované polní zkoušky a posunu unijních pravidel ke klasifikaci podle skutečného provozního rizika."
+      }
+    ]
+  }
+]

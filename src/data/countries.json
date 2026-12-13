@@ -1,0 +1,1080 @@
+[
+  {
+    "countryCode": "EU",
+    "isoNameEnGb": "European Union (Baseline)",
+    "scopeGroup": "eu_overview",
+    "displayName": {
+      "en-GB": "EU · EU Baseline",
+      "pt-PT": "UE · Referência UE",
+      "es-ES": "UE · Referencia UE",
+      "it-IT": "UE · Riferimento UE",
+      "fr-FR": "UE · Référence UE",
+      "nl-BE": "EU · EU-Referentiekader",
+      "pl-PL": "UE · Poziom Odniesienia UE",
+      "el-CY": "ΕΕ · Πλαίσιο Αναφοράς ΕΕ",
+      "cs-CZ": "EU · Výchozí rámec EU"
+    },
+    "regimeStatus": "conditional",
+    "statusLabel": {
+      "en-GB": "Art. 9 Ban + Omnibus X Art. 9a Proposed",
+      "pt-PT": "Proibição Art. 9.º + Proposta Omnibus X Art. 9.º-A",
+      "es-ES": "Prohibición Art. 9 + Propuesta Omnibus X Art. 9a",
+      "it-IT": "Divieto Art. 9 + Proposta Omnibus X Art. 9 bis",
+      "fr-FR": "Interdiction Art. 9 + Proposition Omnibus X Art. 9 bis",
+      "nl-BE": "Verbod Art. 9 + Voorstel Omnibus X Art. 9a",
+      "pl-PL": "Zakaz Art. 9 + Projekt Omnibus X Art. 9a",
+      "el-CY": "Απαγόρευση Άρθρο 9 + Πρόταση Omnibus X Άρθρο 9α",
+      "cs-CZ": "Zákaz čl. 9 + Návrh Omnibus X čl. 9a"
+    },
+    "legalBasis": {
+      "en-GB": "Directive 2009/128/EC (Art. 9), Reg. (EC) 1107/2009, Omnibus X COM(2025) 1021, Reg. (EU) 2019/947.",
+      "pt-PT": "Diretiva 2009/128/CE (Art. 9.º), Reg. (CE) 1107/2009, Omnibus X COM(2025) 1021, Reg. (UE) 2019/947.",
+      "es-ES": "Directiva 2009/128/CE (Art. 9), Reg. (CE) 1107/2009, Omnibus X COM(2025) 1021, Reg. (UE) 2019/947.",
+      "it-IT": "Direttiva 2009/128/CE (Art. 9), Reg. (CE) 1107/2009, Omnibus X COM(2025) 1021, Reg. (UE) 2019/947.",
+      "fr-FR": "Directive 2009/128/CE (Art. 9), Règ. (CE) 1107/2009, Omnibus X COM(2025) 1021, Règ. (UE) 2019/947.",
+      "nl-BE": "Richtlijn 2009/128/EG (Art. 9), Verordening (EG) 1107/2009, Omnibus X COM(2025) 1021, Verordening (EU) 2019/947.",
+      "pl-PL": "Dyrektywa 2009/128/WE (Art. 9), Rozp. (WE) 1107/2009, Omnibus X COM(2025) 1021, Rozp. (UE) 2019/947.",
+      "el-CY": "Οδηγία 2009/128/ΕΚ (Άρθρο 9), Καν. (ΕΚ) 1107/2009, Omnibus X COM(2025) 1021, Καν. (ΕΕ) 2019/947.",
+      "cs-CZ": "Směrnice 2009/128/ES (čl. 9), nařízení (ES) 1107/2009, Omnibus X COM(2025) 1021, nařízení (EU) 2019/947."
+    },
+    "eligibleScenarios": {
+      "en-GB": "National derogations where no viable ground alternative exists, or approved R&D trials.",
+      "pt-PT": "Derrogações nacionais sem alternativa terrestre viável ou ensaios de I&D aprovados.",
+      "es-ES": "Excepciones nacionales cuando no exista alternativa terrestre viable, o ensayos de I+D aprobados.",
+      "it-IT": "Deroghe nazionali in assenza di alternative terrestri praticabili, oppure prove di R&S autorizzate.",
+      "fr-FR": "Dérogations nationales en l'absence d'alternative terrestre viable, ou essais de R&D approuvés.",
+      "nl-BE": "Nationale afwijkingen bij gebrek aan een haalbaar grondgebonden alternatief, of goedgekeurde O&O-proeven.",
+      "pl-PL": "Krajowe odstępstwa w razie braku wykonalnej alternatywy naziemnej lub zatwierdzone badania B+R.",
+      "el-CY": "Εθνικές παρεκκλίσεις όταν δεν υπάρχει βιώσιμη επίγεια εναλλακτική λύση ή εγκεκριμένες δοκιμές Ε&Α.",
+      "cs-CZ": "Národní výjimky, pokud neexistuje schůdná pozemní alternativa, nebo schválené pokusy VaV."
+    },
+    "authorisedPpps": {
+      "en-GB": "Explicit aerial PPP registration or Member State Art. 53 emergency derogation required.",
+      "pt-PT": "Exige registo aéreo explícito do PPP ou derrogação de emergência nacional ao abrigo do Art. 53.º.",
+      "es-ES": "Se requiere registro aéreo explícito del producto fitosanitario o excepción de emergencia del Estado miembro conforme al Art. 53.",
+      "it-IT": "È richiesta la registrazione aerea esplicita del prodotto fitosanitario o una deroga di emergenza nazionale ai sensi dell'Art. 53.",
+      "fr-FR": "Enregistrement aérien explicite du produit phytopharmaceutique ou dérogation d'urgence de l'État membre au titre de l'Art. 53 requis.",
+      "nl-BE": "Expliciete luchttoepassingsregistratie van het gewasbeschermingsmiddel of een noodafwijking van de lidstaat krachtens Art. 53 vereist.",
+      "pl-PL": "Wymagana wyraźna rejestracja lotnicza środka ochrony roślin lub nadzwyczajne odstępstwo państwa członkowskiego na podstawie Art. 53.",
+      "el-CY": "Απαιτείται ρητή εναέρια έγκριση του φυτοπροστατευτικού προϊόντος ή παρέκκλιση έκτακτης ανάγκης κράτους μέλους βάσει του Άρθρου 53.",
+      "cs-CZ": "Vyžaduje se výslovná registrace přípravku pro leteckou aplikaci nebo mimořádná výjimka členského státu podle čl. 53."
+    },
+    "aviationRequirements": {
+      "en-GB": "EASA Specific Category (OA / PDRA / LUC) under SORA 2.5 + EUROCAE ED-318 geo-zones.",
+      "pt-PT": "Categoria Específica EASA (OA / PDRA / LUC) segundo SORA 2.5 + geozonas EUROCAE ED-318.",
+      "es-ES": "Categoría Específica EASA (OA / PDRA / LUC) conforme a SORA 2.5 y geozonas EUROCAE ED-318.",
+      "it-IT": "Categoria Specifica EASA (OA / PDRA / LUC) ai sensi di SORA 2.5 e geozone EUROCAE ED-318.",
+      "fr-FR": "Catégorie Spécifique EASA (OA / PDRA / LUC) selon SORA 2.5 et zones géographiques EUROCAE ED-318.",
+      "nl-BE": "EASA Specifieke Categorie (OA / PDRA / LUC) onder SORA 2.5 en EUROCAE ED-318-geozones.",
+      "pl-PL": "Kategoria Szczególna EASA (OA / PDRA / LUC) według SORA 2.5 oraz strefy geograficzne EUROCAE ED-318.",
+      "el-CY": "Ειδική Κατηγορία EASA (OA / PDRA / LUC) βάσει SORA 2.5 και γεωγραφικές ζώνες EUROCAE ED-318.",
+      "cs-CZ": "Specifická kategorie EASA (OA / PDRA / LUC) podle SORA 2.5 a zeměpisné zóny EUROCAE ED-318."
+    },
+    "applicatorRequirements": {
+      "en-GB": "Remote pilot Specific Category competency (ISO 23665) + national phytosanitary card.",
+      "pt-PT": "Competência de piloto remoto em Categoria Específica (ISO 23665) + cartão nacional de aplicador.",
+      "es-ES": "Competencia de piloto a distancia en Categoría Específica (ISO 23665) y carné fitosanitario nacional.",
+      "it-IT": "Competenza di pilota remoto in Categoria Specifica (ISO 23665) e patentino fitosanitario nazionale.",
+      "fr-FR": "Compétence de pilote à distance en Catégorie Spécifique (ISO 23665) et certificat phytosanitaire national.",
+      "nl-BE": "Bekwaamheid als piloot op afstand in de Specifieke Categorie (ISO 23665) en nationaal fytocertificaat.",
+      "pl-PL": "Kompetencje pilota zdalnego w Kategorii Szczególnej (ISO 23665) oraz krajowe zaświadczenie fitosanitarne.",
+      "el-CY": "Ικανότητα χειριστή εξ αποστάσεως στην Ειδική Κατηγορία (ISO 23665) και εθνική άδεια χρήσης φυτοφαρμάκων.",
+      "cs-CZ": "Způsobilost dálkově řídícího pilota ve specifické kategorii (ISO 23665) a národní osvědčení pro nakládání s přípravky."
+    },
+    "prerequisiteRules": {
+      "commercialAllowed": false,
+      "derogationPathExists": true,
+      "requiresPppAerialLabel": true
+    },
+    "officialUrls": {
+      "phytosanitaryAuthorityName": "European Commission (DG SANTE) / EFSA",
+      "phytosanitaryPortalUrl": "",
+      "aviationAuthorityName": "EASA",
+      "aviationPortalUrl": "",
+      "geoZonesPortalUrl": "",
+      "nationalLegislationUrl": ""
+    },
+    "lastVerifiedDate": "2026-12-12",
+    "verificationStatus": "pending_confirmation"
+  },
+  {
+    "countryCode": "PT",
+    "isoNameEnGb": "Portugal",
+    "scopeGroup": "consortium",
+    "displayName": {
+      "en-GB": "PT · Portugal",
+      "pt-PT": "PT · Portugal",
+      "es-ES": "PT · Portugal",
+      "it-IT": "PT · Portogallo",
+      "fr-FR": "PT · Portugal",
+      "nl-BE": "PT · Portugal",
+      "pl-PL": "PT · Portugalia",
+      "el-CY": "PT · Πορτογαλία",
+      "cs-CZ": "PT · Portugalsko"
+    },
+    "regimeStatus": "conditional",
+    "statusLabel": {
+      "en-GB": "Case-by-Case Derogation",
+      "pt-PT": "Derrogação Caso a Caso",
+      "es-ES": "Excepción Caso por Caso",
+      "it-IT": "Deroga Caso per Caso",
+      "fr-FR": "Dérogation au Cas par Cas",
+      "nl-BE": "Afwijking Geval per Geval",
+      "pl-PL": "Odstępstwo Indywidualne",
+      "el-CY": "Παρέκκλιση Κατά Περίπτωση",
+      "cs-CZ": "Výjimka případ od případu"
+    },
+    "legalBasis": {
+      "en-GB": "Law No. 26/2013 (Art. 29–33) and Order No. 104/2020 transposing Directive 2009/128/EC; DGAV Circular No. 03/2022.",
+      "pt-PT": "Lei n.º 26/2013 (Art. 29.º–33.º) e Portaria n.º 104/2020 (transposição da Diretiva 2009/128/CE); Ofício-Circular DGAV n.º 03/2022.",
+      "es-ES": "Ley n.º 26/2013 (Art. 29–33) y Orden n.º 104/2020 que transponen la Directiva 2009/128/CE; Circular DGAV n.º 03/2022.",
+      "it-IT": "Legge n. 26/2013 (Art. 29–33) e Ordinanza n. 104/2020 di recepimento della Direttiva 2009/128/CE; Circolare DGAV n. 03/2022.",
+      "fr-FR": "Loi n° 26/2013 (Art. 29–33) et Arrêté n° 104/2020 transposant la Directive 2009/128/CE ; Circulaire DGAV n° 03/2022.",
+      "nl-BE": "Wet nr. 26/2013 (Art. 29–33) en Besluit nr. 104/2020 tot omzetting van Richtlijn 2009/128/EG; DGAV-rondzendbrief nr. 03/2022.",
+      "pl-PL": "Ustawa nr 26/2013 (Art. 29–33) i Rozporządzenie nr 104/2020 wdrażające Dyrektywę 2009/128/WE; Okólnik DGAV nr 03/2022.",
+      "el-CY": "Νόμος υπ' αρ. 26/2013 (Άρθρα 29–33) και Απόφαση υπ' αρ. 104/2020 ενσωμάτωσης της Οδηγίας 2009/128/ΕΚ· Εγκύκλιος DGAV υπ' αρ. 03/2022.",
+      "cs-CZ": "Zákon č. 26/2013 (čl. 29–33) a vyhláška č. 104/2020 provádějící směrnici 2009/128/ES; oběžník DGAV č. 03/2022."
+    },
+    "eligibleScenarios": {
+      "en-GB": "Aerial spraying is prohibited by default; derogations require an approved Aerial Application Plan (PAA) where no viable ground alternative exists or for research trials.",
+      "pt-PT": "Pulverização aérea proibida por defeito; derrogações exigem Plano de Aplicação Aérea (PAA) aprovado na ausência de alternativa terrestre viável ou para ensaios de investigação.",
+      "es-ES": "La pulverización aérea está prohibida por defecto; las excepciones exigen un Plan de Aplicación Aérea (PAA) aprobado cuando no exista alternativa terrestre viable o para ensayos de investigación.",
+      "it-IT": "L'irrorazione aerea è vietata in via ordinaria; le deroghe richiedono un Piano di Applicazione Aerea (PAA) approvato in assenza di alternative terrestri praticabili o per prove di ricerca.",
+      "fr-FR": "La pulvérisation aérienne est interdite par défaut ; les dérogations exigent un Plan d'Application Aérienne (PAA) approuvé en l'absence d'alternative terrestre viable ou pour des essais de recherche.",
+      "nl-BE": "Luchtbespuiting is standaard verboden; afwijkingen vereisen een goedgekeurd Luchttoepassingsplan (PAA) bij gebrek aan een haalbaar grondgebonden alternatief of voor onderzoeksproeven.",
+      "pl-PL": "Opryski powietrzne są co do zasady zakazane; odstępstwa wymagają zatwierdzonego Planu Aplikacji Powietrznej (PAA) w razie braku wykonalnej alternatywy naziemnej lub do badań naukowych.",
+      "el-CY": "Ο εναέριος ψεκασμός απαγορεύεται εξ ορισμού· οι παρεκκλίσεις απαιτούν εγκεκριμένο Σχέδιο Εναέριας Εφαρμογής (PAA) όταν δεν υπάρχει βιώσιμη επίγεια εναλλακτική ή για ερευνητικές δοκιμές.",
+      "cs-CZ": "Letecký postřik je obecně zakázán; výjimky vyžadují schválený Plán letecké aplikace (PAA), pokud neexistuje schůdná pozemní alternativa, nebo pro výzkumné pokusy."
+    },
+    "authorisedPpps": {
+      "en-GB": "Restricted to PPPs holding explicit aerial authorisation or exceptional/trial approval granted by DGAV (no commercial PPP carries a routine drone label).",
+      "pt-PT": "Restrito a produtos fitofarmacêuticos com autorização aérea explícita ou autorização excecional/experimental emitida pela DGAV (nenhum PPP comercial detém rótulo corrente para drone).",
+      "es-ES": "Limitado a productos fitosanitarios con autorización aérea explícita o autorización excepcional o experimental concedida por la DGAV (ningún producto comercial cuenta con etiqueta ordinaria para dron).",
+      "it-IT": "Limitato ai prodotti fitosanitari dotati di autorizzazione aerea esplicita o approvazione eccezionale/sperimentale rilasciata dalla DGAV (nessun prodotto commerciale reca un'etichetta ordinaria per droni).",
+      "fr-FR": "Limité aux produits phytopharmaceutiques disposant d'une autorisation aérienne explicite ou d'une autorisation exceptionnelle/expérimentale délivrée par la DGAV (aucun produit commercial ne porte d'étiquette courante pour drone).",
+      "nl-BE": "Beperkt tot gewasbeschermingsmiddelen met een expliciete luchttoepassingsvergunning of uitzonderlijke/experimentele goedkeuring van DGAV (geen enkel commercieel middel heeft een standaard drone-etiket).",
+      "pl-PL": "Ograniczone do środków ochrony roślin posiadających wyraźne zezwolenie lotnicze lub wyjątkową/doświadczalną zgodę DGAV (żaden produkt handlowy nie ma standardowej etykiety dla dronów).",
+      "el-CY": "Περιορίζεται σε φυτοπροστατευτικά προϊόντα με ρητή εναέρια έγκριση ή εξαιρετική/πειραματική άδεια από την DGAV (κανένα εμπορικό προϊόν δεν φέρει συνήθη ετικέτα για drone).",
+      "cs-CZ": "Omezeno na přípravky na ochranu rostlin s výslovným leteckým povolením nebo výjimečným/pokusným schválením od DGAV (žádný komerční přípravek nemá běžnou etiketu pro drony)."
+    },
+    "aviationRequirements": {
+      "en-GB": "ANAC Specific Category Operational Authorisation (Reg. (EU) 2019/947 · SORA 2.5), UAS operator registration, aviation liability insurance, and geo-zone compliance.",
+      "pt-PT": "Autorização Operacional ANAC em Categoria Específica (Reg. (UE) 2019/947 · SORA 2.5), registo de operador UAS, seguro de responsabilidade civil e cumprimento de zonas geográficas.",
+      "es-ES": "Autorización Operacional ANAC en Categoría Específica (Reg. (UE) 2019/947 · SORA 2.5), registro de operador UAS, seguro de responsabilidad civil aeronáutica y cumplimiento de geozonas.",
+      "it-IT": "Autorizzazione Operativa ANAC in Categoria Specifica (Reg. (UE) 2019/947 · SORA 2.5), registrazione operatore UAS, assicurazione aeronautica e rispetto delle geozone.",
+      "fr-FR": "Autorisation Opérationnelle ANAC en Catégorie Spécifique (Règ. (UE) 2019/947 · SORA 2.5), enregistrement d'exploitant UAS, assurance aéronautique et respect des zones géographiques.",
+      "nl-BE": "Operationele Vergunning van ANAC in de Specifieke Categorie (Verordening (EU) 2019/947 · SORA 2.5), UAS-exploitantenregistratie, luchtvaartaansprakelijkheidsverzekering en naleving van geozones.",
+      "pl-PL": "Zezwolenie Operacyjne ANAC w Kategorii Szczególnej (Rozp. (UE) 2019/947 · SORA 2.5), rejestracja operatora UAS, ubezpieczenie lotnicze OC i przestrzeganie stref geograficznych.",
+      "el-CY": "Επιχειρησιακή Άδεια ANAC στην Ειδική Κατηγορία (Καν. (ΕΕ) 2019/947 · SORA 2.5), εγγραφή εκμεταλλευτή UAS, αεροπορική ασφάλιση αστικής ευθύνης και συμμόρφωση με γεωγραφικές ζώνες.",
+      "cs-CZ": "Provozní povolení ANAC ve specifické kategorii (nařízení (EU) 2019/947 · SORA 2.5), registrace provozovatele UAS, pojištění odpovědnosti a dodržování zeměpisných zón."
+    },
+    "applicatorRequirements": {
+      "en-GB": "Specific Category remote pilot competency, licensed aerial operator, national phytosanitary applicator card, and prior authority and public notice.",
+      "pt-PT": "Qualificação de piloto remoto em Categoria Específica, operador aéreo licenciado, cartão nacional de aplicador e aviso prévio às autoridades e ao público.",
+      "es-ES": "Competencia de piloto a distancia en Categoría Específica, operador aéreo autorizado, carné nacional de aplicador fitosanitario y aviso previo a las autoridades y al público.",
+      "it-IT": "Competenza di pilota remoto in Categoria Specifica, operatore aereo autorizzato, patentino fitosanitario nazionale e preavviso alle autorità e al pubblico.",
+      "fr-FR": "Compétence de pilote à distance en Catégorie Spécifique, exploitant aérien agréé, carte nationale d'applicateur phytosanitaire et notification préalable aux autorités et au public.",
+      "nl-BE": "Bekwaamheid als piloot op afstand in de Specifieke Categorie, vergunde luchtoperator, nationale fytolicentie en voorafgaande kennisgeving aan overheden en publiek.",
+      "pl-PL": "Kompetencje pilota zdalnego w Kategorii Szczególnej, licencjonowany operator lotniczy, krajowe zaświadczenie o ukończeniu szkolenia ze stosowania ŚOR oraz uprzednie powiadomienie władz i ludności.",
+      "el-CY": "Ικανότητα χειριστή εξ αποστάσεως στην Ειδική Κατηγορία, αδειοδοτημένος αεροπορικός φορέας, εθνική κάρτα ψεκαστή φυτοπροστατευτικών και προηγούμενη ειδοποίηση αρχών και κοινού.",
+      "cs-CZ": "Způsobilost dálkově řídícího pilota ve specifické kategorii, licencovaný letecký provozovatel, národní osvědčení pro aplikaci přípravků a předchozí oznámení úřadům i veřejnosti."
+    },
+    "prerequisiteRules": {
+      "commercialAllowed": true,
+      "derogationPathExists": true,
+      "requiresPppAerialLabel": true
+    },
+    "officialUrls": {
+      "phytosanitaryAuthorityName": "DGAV",
+      "phytosanitaryPortalUrl": "https://www.dgav.pt/destaques/noticias/uso-de-drones-na-aplicacao-de-produtos-fitofarmaceuticos/",
+      "aviationAuthorityName": "ANAC",
+      "aviationPortalUrl": "https://www.anac.pt/vPT/Generico/drones/Paginas/Drones.aspx",
+      "geoZonesPortalUrl": "https://uas.anac.pt/",
+      "nationalLegislationUrl": "https://diariodarepublica.pt/dr/detalhe/lei/26-2013-260454"
+    },
+    "lastVerifiedDate": "2026-12-12",
+    "verificationStatus": "verified"
+  },
+  {
+    "countryCode": "ES",
+    "isoNameEnGb": "Spain",
+    "scopeGroup": "consortium",
+    "displayName": {
+      "en-GB": "ES · Spain",
+      "pt-PT": "ES · Espanha",
+      "es-ES": "ES · España",
+      "it-IT": "ES · Spagna",
+      "fr-FR": "ES · Espagne",
+      "nl-BE": "ES · Spanje",
+      "pl-PL": "ES · Hiszpania",
+      "el-CY": "ES · Ισπανία",
+      "cs-CZ": "ES · Španělsko"
+    },
+    "regimeStatus": "conditional",
+    "statusLabel": {
+      "en-GB": "Case-by-Case Derogation",
+      "pt-PT": "Derrogação Caso a Caso",
+      "es-ES": "Excepción Caso por Caso",
+      "it-IT": "Deroga Caso per Caso",
+      "fr-FR": "Dérogation au Cas par Cas",
+      "nl-BE": "Afwijking Geval per Geval",
+      "pl-PL": "Odstępstwo Indywidualne",
+      "el-CY": "Παρέκκλιση Κατά Περίπτωση",
+      "cs-CZ": "Výjimka případ od případu"
+    },
+    "legalBasis": {
+      "en-GB": "Plant Health Law 43/2002 and Royal Decree 1311/2012 (Art. 27–29, Annexes VI–VII) transposing Directive 2009/128/EC.",
+      "pt-PT": "Ley 43/2002 de Sanidad Vegetal e Real Decreto 1311/2012 (Art. 27.º–29.º, Anexos VI–VII) que transpõe a Diretiva 2009/128/CE.",
+      "es-ES": "Ley 43/2002 de Sanidad Vegetal y Real Decreto 1311/2012 (Art. 27–29, Anexos VI–VII) que transpone la Directiva 2009/128/CE.",
+      "it-IT": "Legge 43/2002 sulla Sanità Vegetale e Regio Decreto 1311/2012 (Art. 27–29, Allegati VI–VII) di recepimento della Direttiva 2009/128/CE.",
+      "fr-FR": "Loi 43/2002 sur la Santé Végétale et Décret Royal 1311/2012 (Art. 27–29, Annexes VI–VII) transposant la Directive 2009/128/CE.",
+      "nl-BE": "Wet 43/2002 op Plantengezondheid en Koninklijk Besluit 1311/2012 (Art. 27–29, Bijlagen VI–VII) tot omzetting van Richtlijn 2009/128/EG.",
+      "pl-PL": "Ustawa o Zdrowiu Roślin 43/2002 i Dekret Królewski 1311/2012 (Art. 27–29, Załączniki VI–VII) wdrażające Dyrektywę 2009/128/WE.",
+      "el-CY": "Νόμος 43/2002 περί Φυτοϋγείας και Βασιλικό Διάταγμα 1311/2012 (Άρθρα 27–29, Παραρτήματα VI–VII) ενσωμάτωσης της Οδηγίας 2009/128/ΕΚ.",
+      "cs-CZ": "Zákon č. 43/2002 o zdraví rostlin a královský dekret 1311/2012 (čl. 27–29, přílohy VI–VII) provádějící směrnici 2009/128/ES."
+    },
+    "eligibleScenarios": {
+      "en-GB": "Prohibited as routine practice; special Autonomous Community authorisation granted only for phytosanitary emergencies, inaccessible terrain (slopes, flooded rice), or R&D.",
+      "pt-PT": "Proibido como prática corrente; autorização especial da Comunidade Autónoma apenas para emergências fitossanitárias, terrenos inacessíveis (encostas, arrozais inundados) ou I&D.",
+      "es-ES": "Prohibida como práctica habitual; autorización especial de la Comunidad Autónoma solo para emergencias fitosanitarias, terrenos inaccesibles (pendientes, arrozales inundados) o I+D.",
+      "it-IT": "Vietata come pratica ordinaria; autorizzazione speciale della Comunità Autonoma concessa solo per emergenze fitosanitarie, terreni inaccessibili (pendii, risaie allagate) o R&S.",
+      "fr-FR": "Interdite en pratique courante ; autorisation spéciale de la Communauté autonome accordée uniquement pour les urgences phytosanitaires, terrains inaccessibles (pentes, rizières inondées) ou R&D.",
+      "nl-BE": "Verboden als standaardpraktijk; bijzondere vergunning van de Autonome Gemeenschap enkel bij fytosanitaire noodsituaties, ontoegankelijk terrein (hellingen, ondergelopen rijstvelden) of O&O.",
+      "pl-PL": "Zakazane jako rutynowa praktyka; specjalne zezwolenie Wspólnoty Autonomicznej wydawane wyłącznie w nagłych zagrożeniach fitosanitarnych, na terenach niedostępnych (stoki, zalane pola ryżowe) lub do badań B+R.",
+      "el-CY": "Απαγορεύεται ως συνήθης πρακτική· ειδική έγκριση της Αυτόνομης Κοινότητας χορηγείται μόνο για φυτοϋγειονομικές έκτακτες ανάγκες, απρόσιτα εδάφη (κλίσεις, κατακλυσμένοι ορυζώνες) ή Ε&Α.",
+      "cs-CZ": "Zakázáno jako běžná praxe; zvláštní povolení autonomního společenství se uděluje pouze pro fytosanitární mimořádné situace, nepřístupný terén (svahy, zaplavená rýžoviště) nebo VaV."
+    },
+    "authorisedPpps": {
+      "en-GB": "Limited to PPPs explicitly authorised for aerial application in the MAPA Official Register for the specific crop and pest.",
+      "pt-PT": "Limitado a produtos fitofarmacêuticos expressamente autorizados para aplicação aérea no Registo Oficial do MAPA para a cultura e praga específicas.",
+      "es-ES": "Limitado a los productos fitosanitarios autorizados expresamente para aplicación aérea en el Registro Oficial del MAPA para el cultivo y la plaga específicos.",
+      "it-IT": "Limitato ai prodotti fitosanitari espressamente autorizzati per l'applicazione aerea nel Registro Ufficiale del MAPA per la coltura e l'avversità specifiche.",
+      "fr-FR": "Limité aux produits phytopharmaceutiques expressément autorisés pour l'application aérienne au Registre officiel du MAPA pour la culture et le ravageur ciblés.",
+      "nl-BE": "Beperkt tot gewasbeschermingsmiddelen die in het officiële MAPA-register uitdrukkelijk voor luchttoepassing zijn toegelaten voor het specifieke gewas en plaagorganisme.",
+      "pl-PL": "Ograniczone do środków ochrony roślin wyraźnie dopuszczonych do aplikacji lotniczej w Oficjalnym Rejestrze MAPA dla danej uprawy i agrofaga.",
+      "el-CY": "Περιορίζεται σε φυτοπροστατευτικά προϊόντα ρητά εγκεκριμένα για εναέρια εφαρμογή στο Επίσημο Μητρώο του MAPA για τη συγκεκριμένη καλλιέργεια και εχθρό.",
+      "cs-CZ": "Omezeno na přípravky na ochranu rostlin výslovně schválené pro leteckou aplikaci v Úředním registru MAPA pro konkrétní plodinu a škodlivý organismus."
+    },
+    "aviationRequirements": {
+      "en-GB": "AESA Specific Category Operational Authorisation (Reg. (EU) 2019/947 · SORA 2.5), UAS operator registration, aviation liability insurance, and ENAIRE geo-zone compliance.",
+      "pt-PT": "Autorização Operacional AESA em Categoria Específica (Reg. (UE) 2019/947 · SORA 2.5), registo de operador UAS, seguro de responsabilidade civil e zonas geográficas ENAIRE.",
+      "es-ES": "Autorización Operacional de AESA en Categoría Específica (Reg. (UE) 2019/947 · SORA 2.5), registro de operador UAS, seguro de responsabilidad civil aérea y cumplimiento de geozonas ENAIRE.",
+      "it-IT": "Autorizzazione Operativa AESA in Categoria Specifica (Reg. (UE) 2019/947 · SORA 2.5), registrazione operatore UAS, assicurazione aeronautica e rispetto delle geozone ENAIRE.",
+      "fr-FR": "Autorisation Opérationnelle AESA en Catégorie Spécifique (Règ. (UE) 2019/947 · SORA 2.5), enregistrement d'exploitant UAS, assurance aérienne et respect des zones géographiques ENAIRE.",
+      "nl-BE": "Operationele Vergunning van AESA in de Specifieke Categorie (Verordening (EU) 2019/947 · SORA 2.5), UAS-exploitantenregistratie, luchtvaartverzekering en naleving van ENAIRE-geozones.",
+      "pl-PL": "Zezwolenie Operacyjne AESA w Kategorii Szczególnej (Rozp. (UE) 2019/947 · SORA 2.5), rejestracja operatora UAS, ubezpieczenie lotnicze i strefy geograficzne ENAIRE.",
+      "el-CY": "Επιχειρησιακή Άδεια AESA στην Ειδική Κατηγορία (Καν. (ΕΕ) 2019/947 · SORA 2.5), εγγραφή εκμεταλλευτή UAS, αεροπορική ασφάλιση και γεωγραφικές ζώνες ENAIRE.",
+      "cs-CZ": "Provozní povolení AESA ve specifické kategorii (nařízení (EU) 2019/947 · SORA 2.5), registrace provozovatele UAS, pojištění a zeměpisné zóny ENAIRE."
+    },
+    "applicatorRequirements": {
+      "en-GB": "ROPO aerial pilot/applicator qualification, equipment registered in REGANIP with periodic ITEAF inspection, and prior application plan (buffer zones 50–100 m).",
+      "pt-PT": "Qualificação de piloto/aplicador aéreo ROPO, equipamento inscrito no REGANIP com inspeção periódica ITEAF e plano prévio de aplicação (zonas tampão 50–100 m).",
+      "es-ES": "Cualificación de piloto aplicador aéreo en ROPO, equipo inscrito en REGANIP con inspección periódica ITEAF y plan previo de aplicación (bandas de seguridad de 50–100 m).",
+      "it-IT": "Qualifica ROPO di pilota/applicatore aereo, attrezzatura registrata nel REGANIP con ispezione periodica ITEAF e piano di applicazione preventivo (fasce di rispetto 50–100 m).",
+      "fr-FR": "Qualification ROPO de pilote/applicateur aérien, matériel inscrit au REGANIP avec contrôle périodique ITEAF et plan d'application préalable (zones non traitées (ZNT) de 50–100 m).",
+      "nl-BE": "ROPO-kwalificatie als luchtpiloot/-toepasser, apparatuur geregistreerd in REGANIP met periodieke ITEAF-keuring en voorafgaand toepassingsplan (bufferzones 50–100 m).",
+      "pl-PL": "Kwalifikacja pilota/aplikatora lotniczego ROPO, sprzęt wpisany do rejestru REGANIP z okresową kontrolą ITEAF oraz uprzedni plan zabiegu (strefy buforowe 50–100 m).",
+      "el-CY": "Πιστοποίηση ROPO εναέριου χειριστή/εφαρμοστή, εξοπλισμός καταχωρισμένος στο REGANIP με περιοδική επιθεώρηση ITEAF και προηγούμενο σχέδιο εφαρμογής (ζώνες ανάσχεσης 50–100 m).",
+      "cs-CZ": "Kvalifikace leteckého pilota/aplikátora ROPO, zařízení registrované v REGANIP s pravidelnou kontrolou ITEAF a předchozí plán aplikace (ochranná pásma 50–100 m)."
+    },
+    "prerequisiteRules": {
+      "commercialAllowed": true,
+      "derogationPathExists": true,
+      "requiresPppAerialLabel": true
+    },
+    "officialUrls": {
+      "phytosanitaryAuthorityName": "MAPA / CCAA",
+      "phytosanitaryPortalUrl": "https://www.mapa.gob.es/es/agricultura/temas/sanidad-vegetal/productos-fitosanitarios/uso-sostenible-de-productos-fitosanitarios",
+      "aviationAuthorityName": "AESA",
+      "aviationPortalUrl": "https://www.seguridadaerea.gob.es/es/ambitos/drones",
+      "geoZonesPortalUrl": "https://drones.enaire.es/",
+      "nationalLegislationUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-11605"
+    },
+    "lastVerifiedDate": "2026-12-12",
+    "verificationStatus": "verified"
+  },
+  {
+    "countryCode": "FR",
+    "isoNameEnGb": "France",
+    "scopeGroup": "consortium",
+    "displayName": {
+      "en-GB": "FR · France",
+      "pt-PT": "FR · França",
+      "es-ES": "FR · Francia",
+      "it-IT": "FR · Francia",
+      "fr-FR": "FR · France",
+      "nl-BE": "FR · Frankrijk",
+      "pl-PL": "FR · Francja",
+      "el-CY": "FR · Γαλλία",
+      "cs-CZ": "FR · Francie"
+    },
+    "regimeStatus": "structured",
+    "statusLabel": {
+      "en-GB": "Structured Specific Framework",
+      "pt-PT": "Quadro Específico Estruturado",
+      "es-ES": "Marco Específico Estructurado",
+      "it-IT": "Quadro Specifico Strutturato",
+      "fr-FR": "Cadre Spécifique Structuré",
+      "nl-BE": "Gestructureerd Specifiek Kader",
+      "pl-PL": "Ustrukturyzowane Ramy Szczególne",
+      "el-CY": "Δομημένο Ειδικό Πλαίσιο",
+      "cs-CZ": "Strukturovaný specifický rámec"
+    },
+    "legalBasis": {
+      "en-GB": "Law No. 2025-365 (Code rural Art. L. 253-8), Decree No. 2026-270, Decree No. 2026-422, and Ministerial Orders of May 2026.",
+      "pt-PT": "Loi n.º 2025-365 (Code rural Art. L. 253-8), Décret n.º 2026-270, Décret n.º 2026-422 e Arrêtés ministeriais de maio de 2026.",
+      "es-ES": "Ley n.º 2025-365 (Code rural Art. L. 253-8), Decreto n.º 2026-270, Decreto n.º 2026-422 y Órdenes Ministeriales de mayo de 2026.",
+      "it-IT": "Legge n. 2025-365 (Code rural Art. L. 253-8), Decreto n. 2026-270, Decreto n. 2026-422 e Decreti Ministeriali di maggio 2026.",
+      "fr-FR": "Loi n° 2025-365 (Code rural Art. L. 253-8), Décret n° 2026-270, Décret n° 2026-422 et Arrêtés ministériels de mai 2026.",
+      "nl-BE": "Wet nr. 2025-365 (Code rural Art. L. 253-8), Decreet nr. 2026-270, Decreet nr. 2026-422 en Ministeriële Besluiten van mei 2026.",
+      "pl-PL": "Ustawa nr 2025-365 (Code rural Art. L. 253-8), Dekret nr 2026-270, Dekret nr 2026-422 i Rozporządzenia Ministerialne z maja 2026 r.",
+      "el-CY": "Νόμος υπ' αρ. 2025-365 (Code rural Art. L. 253-8), Διάταγμα υπ' αρ. 2026-270, Διάταγμα υπ' αρ. 2026-422 και Υπουργικές Αποφάσεις Μαΐου 2026.",
+      "cs-CZ": "Zákon č. 2025-365 (Code rural čl. L. 253-8), nařízení č. 2026-270, nařízení č. 2026-422 a ministerské vyhlášky z května 2026."
+    },
+    "eligibleScenarios": {
+      "en-GB": "Permanent framework for steep slopes (>=20%), banana plantations, and ground-trained mother rootstock vines; plus supervised 3-year trial programmes on other crops.",
+      "pt-PT": "Quadro permanente para parcelas com declive >=20%, bananais e vinhas-mães de porta-enxerto conduzidas ao solo; mais programas de ensaio até 3 anos noutras culturas.",
+      "es-ES": "Marco permanente para pendientes pronunciadas (>=20 %), plataneras y vides madres de portainjertos conducidas en suelo; además de programas de ensayo supervisados de 3 años en otros cultivos.",
+      "it-IT": "Quadro permanente per pendii ripidi (>=20%), bananeti e viti madri di portainnesti allevate a terra; oltre a programmi sperimentali triennali supervisionati su altre colture.",
+      "fr-FR": "Cadre permanent pour les fortes pentes (>=20 %), les bananeraies et les vignes-mères de porte-greffes conduites au sol ; complété par des programmes d'expérimentation encadrés de 3 ans sur d'autres cultures.",
+      "nl-BE": "Permanent kader voor steile hellingen (>=20%), bananenplantages en laaggeleide onderstam-moederplanten in de wijnbouw; plus begeleide 3-jarige proefprogramma's op andere gewassen.",
+      "pl-PL": "Stałe ramy dla stromych zboczy (>=20%), plantacji bananów oraz mateczników podkładek winorośli prowadzonych przy ziemi; ponadto nadzorowane 3-letnie programy próbne w innych uprawach.",
+      "el-CY": "Μόνιμο πλαίσιο για απότομες κλίσεις (>=20%), μπανανοφυτείες και μητρικές φυτείες υποκειμένων αμπέλου επί εδάφους· επιπλέον, εποπτευόμενα τριετή προγράμματα δοκιμών σε άλλες καλλιέργειες.",
+      "cs-CZ": "Trvalý rámec pro strmé svahy (>=20 %), banánové plantáže a matečné vinice podnoží vedené při zemi; navíc řízené tříleté pokusné programy pro jiné plodiny."
+    },
+    "authorisedPpps": {
+      "en-GB": "Restricted to biocontrol, organic-approved, and low-risk PPPs listed by Ministerial Order (plus authorised trial products under ANSES supervision).",
+      "pt-PT": "Restrito a produtos de biocontrolo, agricultura biológica e baixo risco listados por Arrêté ministerial (além de produtos autorizados em ensaio sob supervisão ANSES).",
+      "es-ES": "Limitado a productos de biocontrol, autorizados en agricultura ecológica y de bajo riesgo incluidos en Orden Ministerial (más productos de ensayo autorizados bajo supervisión de ANSES).",
+      "it-IT": "Limitato a prodotti di biocontrollo, ammessi in agricoltura biologica e a basso rischio elencati con Decreto Ministeriale (oltre ai prodotti sperimentali autorizzati sotto supervisione ANSES).",
+      "fr-FR": "Limité aux produits de biocontrôle, utilisables en agriculture biologique et à faible risque listés par arrêté ministériel (ainsi qu'aux produits d'essai autorisés sous supervision de l'ANSES).",
+      "nl-BE": "Beperkt tot biocontrole-, biologisch goedgekeurde en laagrisico-gewasbeschermingsmiddelen vermeld in het Ministerieel Besluit (plus toegelaten proefproducten onder toezicht van ANSES).",
+      "pl-PL": "Ograniczone do środków biokontroli, dopuszczonych w rolnictwie ekologicznym i niskiego ryzyka ujętych w rozporządzeniu ministerialnym (oraz zatwierdzonych produktów badawczych pod nadzorem ANSES).",
+      "el-CY": "Περιορίζεται σε προϊόντα βιοελέγχου, βιολογικής γεωργίας και χαμηλού κινδύνου που ορίζονται με Υπουργική Απόφαση (καθώς και εγκεκριμένα δοκιμαστικά προϊόντα υπό την εποπτεία της ANSES).",
+      "cs-CZ": "Omezeno na přípravky biologické ochrany, přípravky povolené v ekologickém zemědělství a nízkorizikové přípravky uvedené ve vyhlášce (plus schválené pokusné přípravky pod dohledem ANSES)."
+    },
+    "aviationRequirements": {
+      "en-GB": "DGAC Specific Category Operational Authorisation (Reg. (EU) 2019/947 · SORA 2.5), MTOM <= 200 kg in trial rules, insurance, and geo-zone compliance.",
+      "pt-PT": "Autorização Operacional DGAC em Categoria Específica (Reg. (UE) 2019/947 · SORA 2.5), MTOM <= 200 kg nos ensaios, seguro e cumprimento de zonas geográficas.",
+      "es-ES": "Autorización Operacional DGAC en Categoría Específica (Reg. (UE) 2019/947 · SORA 2.5), MTOM <= 200 kg en ensayos, seguro y cumplimiento de geozonas.",
+      "it-IT": "Autorizzazione Operativa DGAC in Categoria Specifica (Reg. (UE) 2019/947 · SORA 2.5), MTOM <= 200 kg nelle prove, assicurazione e rispetto delle geozone.",
+      "fr-FR": "Autorisation Opérationnelle DGAC en Catégorie Spécifique (Règ. (UE) 2019/947 · SORA 2.5), MTOM <= 200 kg dans le cadre des essais, assurance et respect des zones géographiques.",
+      "nl-BE": "Operationele Vergunning van DGAC in de Specifieke Categorie (Verordening (EU) 2019/947 · SORA 2.5), MTOM <= 200 kg in proefregels, verzekering en naleving van geozones.",
+      "pl-PL": "Zezwolenie Operacyjne DGAC w Kategorii Szczególnej (Rozp. (UE) 2019/947 · SORA 2.5), MTOM <= 200 kg w ramach prób, ubezpieczenie i strefy geograficzne.",
+      "el-CY": "Επιχειρησιακή Άδεια DGAC στην Ειδική Κατηγορία (Καν. (ΕΕ) 2019/947 · SORA 2.5), MTOM <= 200 kg στους κανόνες δοκιμών, ασφάλιση και γεωγραφικές ζώνες.",
+      "cs-CZ": "Provozní povolení DGAC ve specifické kategorii (nařízení (EU) 2019/947 · SORA 2.5), MTOM <= 200 kg v pravidlech pro pokusy, pojištění a zeměpisné zóny."
+    },
+    "applicatorRequirements": {
+      "en-GB": "Specific Category pilot competency, valid Certiphyto, approved anti-drift equipment (height <= 3 m, speed <= 5 m/s), prior declaration, and electronic register (Reg. 2023/564).",
+      "pt-PT": "Competência de piloto em Categoria Específica, Certiphyto válido, equipamento antideriva aprovado (altura <= 3 m, vel. <= 5 m/s), declaração prévia e registo eletrónico (Reg. 2023/564).",
+      "es-ES": "Competencia de piloto en Categoría Específica, Certiphyto válido, equipo antideriva aprobado (altura <= 3 m, vel. <= 5 m/s), declaración previa y registro electrónico (Reg. 2023/564).",
+      "it-IT": "Competenza di pilota in Categoria Specifica, Certiphyto valido, attrezzatura antideriva approvata (altezza <= 3 m, vel. <= 5 m/s), dichiarazione preventiva e registro elettronico (Reg. 2023/564).",
+      "fr-FR": "Compétence de pilote en Catégorie Spécifique, Certiphyto valide, matériel antidérive homologué (hauteur <= 3 m, vitesse <= 5 m/s), déclaration préalable et registre électronique (Règ. 2023/564).",
+      "nl-BE": "Pilootbekwaamheid in de Specifieke Categorie, geldig Certiphyto, goedgekeurde driftreducerende apparatuur (hoogte <= 3 m, snelheid <= 5 m/s), voorafgaande aangifte en elektronisch register (Verord. 2023/564).",
+      "pl-PL": "Kompetencje pilota w Kategorii Szczególnej, ważny Certiphyto, zatwierdzony sprzęt antyznoszeniowy (wysokość <= 3 m, prędkość <= 5 m/s), uprzednie zgłoszenie i rejestr elektroniczny (Rozp. 2023/564).",
+      "el-CY": "Ικανότητα χειριστή στην Ειδική Κατηγορία, έγκυρο Certiphyto, εγκεκριμένος εξοπλισμός κατά της διασποράς (ύψος <= 3 m, ταχύτητα <= 5 m/s), προηγούμενη δήλωση και ηλεκτρονικό μητρώο (Καν. 2023/564).",
+      "cs-CZ": "Způsobilost pilota ve specifické kategorii, platné osvědčení Certiphyto, schválené protiúletové zařízení (výška <= 3 m, rychlost <= 5 m/s), předchozí ohlášení a elektronická evidence (nař. 2023/564)."
+    },
+    "prerequisiteRules": {
+      "commercialAllowed": true,
+      "derogationPathExists": true,
+      "requiresPppAerialLabel": true
+    },
+    "officialUrls": {
+      "phytosanitaryAuthorityName": "MASA / DGAL / ANSES",
+      "phytosanitaryPortalUrl": "https://agriculture.gouv.fr/utilisation-des-produits-phytopharmaceutiques",
+      "aviationAuthorityName": "DGAC",
+      "aviationPortalUrl": "https://www.ecologie.gouv.fr/politiques-publiques/drones-aeronefs-sans-equipage-bord",
+      "geoZonesPortalUrl": "https://www.geoportail.gouv.fr/donnees/restrictions-uas-categorie-ouverte-et-aeromodelisme",
+      "nationalLegislationUrl": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051507744"
+    },
+    "lastVerifiedDate": "2026-12-12",
+    "verificationStatus": "verified"
+  },
+  {
+    "countryCode": "IT",
+    "isoNameEnGb": "Italy",
+    "scopeGroup": "consortium",
+    "displayName": {
+      "en-GB": "IT · Italy",
+      "pt-PT": "IT · Itália",
+      "es-ES": "IT · Italia",
+      "it-IT": "IT · Italia",
+      "fr-FR": "IT · Italie",
+      "nl-BE": "IT · Italië",
+      "pl-PL": "IT · Włochy",
+      "el-CY": "IT · Ιταλία",
+      "cs-CZ": "IT · Itálie"
+    },
+    "regimeStatus": "conditional",
+    "statusLabel": {
+      "en-GB": "Experimental & Derogation Only",
+      "pt-PT": "Apenas Ensaios & Derrogação",
+      "es-ES": "Solo Experimentación y Excepción",
+      "it-IT": "Solo Sperimentazione e Deroga",
+      "fr-FR": "Expérimentation et Dérogation Uniquement",
+      "nl-BE": "Alleen Experimenteel & Afwijking",
+      "pl-PL": "Wyłącznie Badania i Odstępstwa",
+      "el-CY": "Μόνο Πειραματικά & Παρεκκλίσεις",
+      "cs-CZ": "Pouze pokusy a výjimky"
+    },
+    "legalBasis": {
+      "en-GB": "Legislative Decree 150/2012 (Art. 13) & National Action Plan (PAN); Law No. 182/2025 (Art. 13-bis) introducing a 3-year trial framework (implementing decree pending).",
+      "pt-PT": "D.Lgs. 150/2012 (Art. 13.º) & Plano de Ação Nacional (PAN); Legge n.º 182/2025 (Art. 13.º-bis) que prevê experimentação trienal (decreto interministerial pendente).",
+      "es-ES": "Decreto Legislativo 150/2012 (Art. 13) y Plan de Acción Nacional (PAN); Ley n.º 182/2025 (Art. 13-bis) que introduce un marco experimental de 3 años (decreto de desarrollo pendiente).",
+      "it-IT": "D.Lgs. 150/2012 (Art. 13) e Piano d'Azione Nazionale (PAN); Legge n. 182/2025 (Art. 13-bis) che istituisce una sperimentazione triennale (decreto attuativo in attesa).",
+      "fr-FR": "Décret législatif 150/2012 (Art. 13) et Plan d'Action National (PAN) ; Loi n° 182/2025 (Art. 13-bis) instaurant un cadre expérimental de 3 ans (décret d'application en attente).",
+      "nl-BE": "Wetsbesluit 150/2012 (Art. 13) en Nationaal Actieplan (PAN); Wet nr. 182/2025 (Art. 13-bis) die een driejarig proefkader invoert (uitvoeringsbesluit in voorbereiding).",
+      "pl-PL": "Dekret ustawodawczy 150/2012 (Art. 13) i Krajowy Plan Działania (PAN); Ustawa nr 182/2025 (Art. 13-bis) wprowadzająca 3-letnie ramy próbne (dekret wykonawczy w przygotowaniu).",
+      "el-CY": "Νομοθετικό Διάταγμα 150/2012 (Άρθρο 13) & Εθνικό Σχέδιο Δράσης (PAN)· Νόμος υπ' αρ. 182/2025 (Άρθρο 13-bis) για τριετές πειραματικό πλαίσιο (εκκρεμεί εκτελεστικό διάταγμα).",
+      "cs-CZ": "Legislativní dekret 150/2012 (čl. 13) a Národní akční plán (PAN); zákon č. 182/2025 (čl. 13-bis) zavádějící tříletý pokusný rámec (prováděcí vyhláška v přípravě)."
+    },
+    "eligibleScenarios": {
+      "en-GB": "Routine commercial drone spraying is prohibited; permitted only for authorised scientific trials (e.g., steep-slope vineyards) or exceptional phytosanitary emergencies.",
+      "pt-PT": "Pulverização comercial corrente proibida; permitida apenas em ensaios científicos autorizados (ex.: vinhas de encosta) ou emergências fitossanitárias excecionais.",
+      "es-ES": "La pulverización comercial habitual con drones está prohibida; solo se permite en ensayos científicos autorizados (p. ej., viñedos en pendiente pronunciada) o emergencias fitosanitarias excepcionales.",
+      "it-IT": "L'irrorazione commerciale ordinaria con droni è vietata; consentita solo per prove scientifiche autorizzate (es. vigneti su pendii ripidi) o emergenze fitosanitarie eccezionali.",
+      "fr-FR": "La pulvérisation commerciale courante par drone est interdite ; autorisée uniquement pour les essais scientifiques agréés (p. ex. vignobles en forte pente) ou les urgences phytosanitaires exceptionnelles.",
+      "nl-BE": "Reguliere commerciële dronebespuiting is verboden; alleen toegestaan voor vergunde wetenschappelijke proeven (bijv. wijngaarden op steile hellingen) of uitzonderlijke fytosanitaire noodsituaties.",
+      "pl-PL": "Rutynowy komercyjny oprysk dronem jest zakazany; dozwolony wyłącznie w ramach zatwierdzonych badań naukowych (np. winnice na stromych zboczach) lub wyjątkowych zagrożeń fitosanitarnych.",
+      "el-CY": "Ο συνήθης εμπορικός ψεκασμός με drones απαγορεύεται· επιτρέπεται μόνο για εγκεκριμένες επιστημονικές δοκιμές (π.χ. αμπελώνες απότομων κλίσεων) ή εξαιρετικές φυτοϋγειονομικές έκτακτες ανάγκες.",
+      "cs-CZ": "Běžný komerční postřik drony je zakázán; povolen pouze pro schválené vědecké pokusy (např. vinice na strmých svazích) nebo výjimečné fytosanitární mimořádné situace."
+    },
+    "authorisedPpps": {
+      "en-GB": "No commercial PPP holds a routine drone label; use is restricted to crop-authorised PPPs within an approved experimental or emergency protocol.",
+      "pt-PT": "Nenhum produto fitofarmacêutico comercial detém rótulo corrente para drone; uso restrito a PPP autorizados na cultura dentro de protocolo experimental ou emergência.",
+      "es-ES": "Ningún producto fitosanitario comercial cuenta con etiqueta ordinaria para dron; el uso se limita a productos autorizados en el cultivo dentro de un protocolo experimental o de emergencia aprobado.",
+      "it-IT": "Nessun prodotto fitosanitario commerciale possiede un'etichetta ordinaria per droni; l'uso è limitato ai prodotti autorizzati sulla coltura nell'ambito di un protocollo sperimentale o di emergenza approvato.",
+      "fr-FR": "Aucun produit phytopharmaceutique commercial ne dispose d'une étiquette courante pour drone ; l'usage est limité aux produits autorisés sur la culture dans le cadre d'un protocole expérimental ou d'urgence approuvé.",
+      "nl-BE": "Geen enkel commercieel gewasbeschermingsmiddel heeft een regulier drone-etiket; gebruik is beperkt tot voor het gewas toegelaten middelen binnen een goedgekeurd experimenteel of noodprotocol.",
+      "pl-PL": "Żaden komercyjny środek ochrony roślin nie posiada standardowej etykiety dla dronów; stosowanie ograniczone jest do środków dopuszczonych dla danej uprawy w ramach zatwierdzonego protokołu doświadczalnego lub awaryjnego.",
+      "el-CY": "Κανένα εμπορικό φυτοπροστατευτικό προϊόν δεν φέρει συνήθη ετικέτα για drone· η χρήση περιορίζεται σε προϊόντα εγκεκριμένα για την καλλιέργεια βάσει εγκεκριμένου πειραματικού ή έκτακτου πρωτοκόλλου.",
+      "cs-CZ": "Žádný komerční přípravek na ochranu rostlin nemá běžnou etiketu pro drony; použití je omezeno na přípravky schválené pro danou plodinu v rámci schváleného pokusného nebo nouzového protokolu."
+    },
+    "aviationRequirements": {
+      "en-GB": "ENAC Specific Category Operational Authorisation (Reg. (EU) 2019/947 · SORA 2.5 / AltMoC IT-UAS-2026-002 up to 5 m AGL), operator registration, insurance, and D-Flight geo-zones.",
+      "pt-PT": "Autorização Operacional ENAC em Categoria Específica (Reg. (UE) 2019/947 · SORA 2.5 / AltMoC IT-UAS-2026-002 até 5 m AGL), registo de operador, seguro e zonas D-Flight.",
+      "es-ES": "Autorización Operacional ENAC en Categoría Específica (Reg. (UE) 2019/947 · SORA 2.5 / AltMoC IT-UAS-2026-002 hasta 5 m AGL), registro de operador, seguro y geozonas D-Flight.",
+      "it-IT": "Autorizzazione Operativa ENAC in Categoria Specifica (Reg. (UE) 2019/947 · SORA 2.5 / AltMoC IT-UAS-2026-002 fino a 5 m AGL), registrazione operatore, assicurazione e geozone D-Flight.",
+      "fr-FR": "Autorisation Opérationnelle ENAC en Catégorie Spécifique (Règ. (UE) 2019/947 · SORA 2.5 / AltMoC IT-UAS-2026-002 jusqu'à 5 m AGL), enregistrement d'exploitant, assurance et zones D-Flight.",
+      "nl-BE": "Operationele Vergunning van ENAC in de Specifieke Categorie (Verordening (EU) 2019/947 · SORA 2.5 / AltMoC IT-UAS-2026-002 tot 5 m AGL), exploitantenregistratie, verzekering en D-Flight-geozones.",
+      "pl-PL": "Zezwolenie Operacyjne ENAC w Kategorii Szczególnej (Rozp. (UE) 2019/947 · SORA 2.5 / AltMoC IT-UAS-2026-002 do 5 m AGL), rejestracja operatora, ubezpieczenie i strefy D-Flight.",
+      "el-CY": "Επιχειρησιακή Άδεια ENAC στην Ειδική Κατηγορία (Καν. (ΕΕ) 2019/947 · SORA 2.5 / AltMoC IT-UAS-2026-002 έως 5 m AGL), εγγραφή εκμεταλλευτή, ασφάλιση και γεωγραφικές ζώνες D-Flight.",
+      "cs-CZ": "Provozní povolení ENAC ve specifické kategorii (nařízení (EU) 2019/947 · SORA 2.5 / AltMoC IT-UAS-2026-002 do 5 m AGL), registrace provozovatele, pojištění a zeměpisné zóny D-Flight."
+    },
+    "applicatorRequirements": {
+      "en-GB": "Specific Category remote pilot certificate, national phytosanitary licence (patentino), and regional phytosanitary service trial approval.",
+      "pt-PT": "Certificado de piloto remoto em Categoria Específica, licença fitossanitária nacional (patentino) e aprovação do serviço fitossanitário regional.",
+      "es-ES": "Certificado de piloto a distancia en Categoría Específica, licencia fitosanitaria nacional (patentino) y aprobación de ensayo del servicio fitosanitario regional.",
+      "it-IT": "Attestato di pilota remoto in Categoria Specifica, abilitazione fitosanitaria nazionale (patentino) e approvazione della sperimentazione dal servizio fitosanitario regionale.",
+      "fr-FR": "Certificat de pilote à distance en Catégorie Spécifique, certificat phytosanitaire national (patentino) et approbation de l'essai par le service phytosanitaire régional.",
+      "nl-BE": "Certificaat van piloot op afstand in de Specifieke Categorie, nationale fytolicentie (patentino) en goedkeuring van de proef door de regionale fytosanitaire dienst.",
+      "pl-PL": "Certyfikat pilota zdalnego w Kategorii Szczególnej, krajowe uprawnienia fitosanitarne (patentino) oraz zgoda regionalnej służby fitosanitarnej na prowadzenie badań.",
+      "el-CY": "Πιστοποιητικό χειριστή εξ αποστάσεως στην Ειδική Κατηγορία, εθνική φυτοϋγειονομική άδεια (patentino) και έγκριση δοκιμής από την περιφερειακή φυτοϋγειονομική υπηρεσία.",
+      "cs-CZ": "Osvědčení dálkově řídícího pilota ve specifické kategorii, národní osvědčení pro aplikaci přípravků (patentino) a schválení pokusu regionální rostlinolékařskou službou."
+    },
+    "prerequisiteRules": {
+      "commercialAllowed": false,
+      "derogationPathExists": true,
+      "requiresPppAerialLabel": true
+    },
+    "officialUrls": {
+      "phytosanitaryAuthorityName": "MASAF / SFR",
+      "phytosanitaryPortalUrl": "https://www.masaf.gov.it/",
+      "aviationAuthorityName": "ENAC",
+      "aviationPortalUrl": "https://www.enac.gov.it/sicurezza-aerea/droni/",
+      "geoZonesPortalUrl": "https://www.d-flight.it/",
+      "nationalLegislationUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2012-08-14;150"
+    },
+    "lastVerifiedDate": "2026-12-12",
+    "verificationStatus": "pending_confirmation"
+  },
+  {
+    "countryCode": "BE",
+    "isoNameEnGb": "Belgium",
+    "scopeGroup": "consortium",
+    "displayName": {
+      "en-GB": "BE · Belgium",
+      "pt-PT": "BE · Bélgica",
+      "es-ES": "BE · Bélgica",
+      "it-IT": "BE · Belgio",
+      "fr-FR": "BE · Belgique",
+      "nl-BE": "BE · België",
+      "pl-PL": "BE · Belgia",
+      "el-CY": "BE · Βέλγιο",
+      "cs-CZ": "BE · Belgie"
+    },
+    "regimeStatus": "restricted",
+    "statusLabel": {
+      "en-GB": "Ban · Research Sandbox Only",
+      "pt-PT": "Proibido · Apenas Sandbox I&D",
+      "es-ES": "Prohibido · Solo Sandbox I+D",
+      "it-IT": "Vietato · Solo Sandbox R&S",
+      "fr-FR": "Interdit · Bac à Sable R&D Uniquement",
+      "nl-BE": "Verboden · Enkel O&O-Sandbox",
+      "pl-PL": "Zakaz · Wyłącznie Piaskownica B+R",
+      "el-CY": "Απαγόρευση · Μόνο Πεδίο Δοκιμών Ε&Α",
+      "cs-CZ": "Zákaz · Pouze výzkumné pískoviště"
+    },
+    "legalBasis": {
+      "en-GB": "Royal Decree of 19 March 2013 on sustainable use of PPPs and Royal Decree of 8 November 2020 (Reg. (EU) 2019/947) transposing Directive 2009/128/EC.",
+      "pt-PT": "Arrêté royal de 19 de março de 2013 (utilização sustentável de PPP) e Arrêté royal de 8 de novembro de 2020 (Reg. (UE) 2019/947) que transpõem a Diretiva 2009/128/CE.",
+      "es-ES": "Real Decreto de 19 de marzo de 2013 sobre uso sostenible de productos fitosanitarios y Real Decreto de 8 de noviembre de 2020 (Reg. (UE) 2019/947) que transponen la Directiva 2009/128/CE.",
+      "it-IT": "Regio Decreto del 19 marzo 2013 sull'uso sostenibile dei prodotti fitosanitari e Regio Decreto dell'8 novembre 2020 (Reg. (UE) 2019/947) di recepimento della Direttiva 2009/128/CE.",
+      "fr-FR": "Arrêté royal du 19 mars 2013 relatif à une utilisation des produits phytopharmaceutiques compatible avec le développement durable et Arrêté royal du 8 novembre 2020 (Règ. (UE) 2019/947) transposant la Directive 2009/128/CE.",
+      "nl-BE": "Koninklijk Besluit van 19 maart 2013 voor een duurzaam gebruik van gewasbeschermingsmiddelen en Koninklijk Besluit van 8 november 2020 (Verord. (EU) 2019/947) tot omzetting van Richtlijn 2009/128/EG.",
+      "pl-PL": "Dekret Królewski z dnia 19 marca 2013 r. w sprawie zrównoważonego stosowania ŚOR oraz Dekret Królewski z dnia 8 listopada 2020 r. (Rozp. (UE) 2019/947) wdrażające Dyrektywę 2009/128/WE.",
+      "el-CY": "Βασιλικό Διάταγμα της 19ης Μαρτίου 2013 για τη βιώσιμη χρήση φυτοπροστατευτικών προϊόντων και Βασιλικό Διάταγμα της 8ης Νοεμβρίου 2020 (Καν. (ΕΕ) 2019/947) ενσωμάτωσης της Οδηγίας 2009/128/ΕΚ.",
+      "cs-CZ": "Královský dekret ze dne 19. března 2013 o udržitelném používání přípravků na ochranu rostlin a královský dekret ze dne 8. listopadu 2020 (nař. (EU) 2019/947) provádějící směrnici 2009/128/ES."
+    },
+    "eligibleScenarios": {
+      "en-GB": "Routine commercial drone spraying is strictly prohibited; authorised solely within controlled research trials (such as the ILVO Regulatory Sandbox launched in May 2025).",
+      "pt-PT": "Pulverização comercial corrente estritamente proibida; permitida apenas em ensaios controlados de investigação (como a Regulatory Sandbox do ILVO autorizada em maio de 2025).",
+      "es-ES": "La pulverización comercial habitual con drones está estrictamente prohibida; autorizada únicamente en ensayos controlados de investigación (como el entorno de pruebas regulatorio de ILVO iniciado en mayo de 2025).",
+      "it-IT": "L'irrorazione commerciale ordinaria con droni è severamente vietata; autorizzata esclusivamente nell'ambito di prove di ricerca controllate (come la Regulatory Sandbox di ILVO avviata nel maggio 2025).",
+      "fr-FR": "La pulvérisation commerciale courante par drone est strictement interdite ; autorisée uniquement dans le cadre d'essais de recherche contrôlés (tels que le bac à sable réglementaire de l'ILVO lancé en mai 2025).",
+      "nl-BE": "Reguliere commerciële dronebespuiting is strikt verboden; uitsluitend toegestaan binnen gecontroleerde onderzoeksproeven (zoals de ILVO-regelgevende sandbox gelanceerd in mei 2025).",
+      "pl-PL": "Rutynowe komercyjne opryskiwanie dronem jest surowo zabronione; dozwolone wyłącznie w ramach kontrolowanych prób badawczych (takich jak piaskownica regulacyjna ILVO uruchomiona w maju 2025 r.).",
+      "el-CY": "Ο συνήθης εμπορικός ψεκασμός με drones απαγορεύεται αυστηρά· επιτρέπεται αποκλειστικά σε ελεγχόμενες ερευνητικές δοκιμές (όπως το ρυθμιστικό πεδίο δοκιμών του ILVO που ξεκίνησε τον Μάιο 2025).",
+      "cs-CZ": "Běžný komerční postřik drony je přísně zakázán; povolen výhradně v rámci řízených výzkumných pokusů (například regulační pískoviště ILVO spuštěné v květnu 2025)."
+    },
+    "authorisedPpps": {
+      "en-GB": "No commercial PPP is authorised for routine UAS spraying; limited exclusively to experimental trial permits issued by FPS Public Health (SPF Santé Publique / FOD Volksgezondheid).",
+      "pt-PT": "Nenhum produto fitofarmacêutico comercial está autorizado para pulverização corrente por UAS; restrito exclusivamente a autorizações experimentais do FPS Saúde Pública.",
+      "es-ES": "Ningún producto fitosanitario comercial está autorizado para pulverización ordinaria con UAS; limitado exclusivamente a permisos experimentales concedidos por el SPF Salud Pública.",
+      "it-IT": "Nessun prodotto fitosanitario commerciale è autorizzato per l'irrorazione ordinaria con UAS; limitato esclusivamente ai permessi sperimentali rilasciati dall'SPF Salute Pubblica.",
+      "fr-FR": "Aucun produit phytopharmaceutique commercial n'est autorisé pour la pulvérisation courante par UAS ; limité exclusivement aux permis d'essais délivrés par le SPF Santé publique.",
+      "nl-BE": "Geen enkel commercieel gewasbeschermingsmiddel is toegelaten voor reguliere UAS-bespuiting; uitsluitend beperkt tot proefvergunningen afgegeven door de FOD Volksgezondheid.",
+      "pl-PL": "Żaden komercyjny środek ochrony roślin nie jest dopuszczony do rutynowego oprysku z użyciem UAS; ograniczono wyłącznie do zezwoleń badawczych wydawanych przez federalny urząd zdrowia publicznego (SPF Santé Publique / FOD Volksgezondheid).",
+      "el-CY": "Κανένα εμπορικό φυτοπροστατευτικό προϊόν δεν έχει εγκριθεί για συνήθη ψεκασμό με UAS· περιορίζεται αποκλειστικά σε πειραματικές άδειες που εκδίδονται από το Ομοσπονδιακό Υπουργείο Δημόσιας Υγείας.",
+      "cs-CZ": "Žádný komerční přípravek na ochranu rostlin není schválen pro běžný postřik pomocí UAS; omezeno výhradně na pokusná povolení vydaná federálním úřadem veřejného zdraví (SPF Santé Publique / FOD Volksgezondheid)."
+    },
+    "aviationRequirements": {
+      "en-GB": "BCAA / DGLV Specific Category Operational Authorisation (Reg. (EU) 2019/947 · SORA 2.5), UAS operator registration, aviation liability insurance, and skeyes Droneguide geo-zones.",
+      "pt-PT": "Autorização Operacional BCAA / DGLV em Categoria Específica (Reg. (UE) 2019/947 · SORA 2.5), registo de operador UAS, seguro aeronáutico e zonas geográficas skeyes Droneguide.",
+      "es-ES": "Autorización Operacional BCAA / DGLV en Categoría Específica (Reg. (UE) 2019/947 · SORA 2.5), registro de operador UAS, seguro de responsabilidad aeronáutica y geozonas skeyes Droneguide.",
+      "it-IT": "Autorizzazione Operativa BCAA / DGLV in Categoria Specifica (Reg. (UE) 2019/947 · SORA 2.5), registrazione operatore UAS, assicurazione aeronautica e geozone skeyes Droneguide.",
+      "fr-FR": "Autorisation Opérationnelle BCAA / DGLV en Catégorie Spécifique (Règ. (UE) 2019/947 · SORA 2.5), enregistrement d'exploitant UAS, assurance aéronautique et zones géographiques skeyes Droneguide.",
+      "nl-BE": "Operationele Vergunning van BCAA / DGLV in de Specifieke Categorie (Verordening (EU) 2019/947 · SORA 2.5), UAS-exploitantenregistratie, luchtvaartverzekering en skeyes Droneguide-geozones.",
+      "pl-PL": "Zezwolenie Operacyjne BCAA / DGLV w Kategorii Szczególnej (Rozp. (UE) 2019/947 · SORA 2.5), rejestracja operatora UAS, ubezpieczenie lotnicze i strefy geograficzne skeyes Droneguide.",
+      "el-CY": "Επιχειρησιακή Άδεια BCAA / DGLV στην Ειδική Κατηγορία (Καν. (ΕΕ) 2019/947 · SORA 2.5), εγγραφή εκμεταλλευτή UAS, αεροπορική ασφάλιση και γεωγραφικές ζώνες skeyes Droneguide.",
+      "cs-CZ": "Provozní povolení BCAA / DGLV ve specifické kategorii (nařízení (EU) 2019/947 · SORA 2.5), registrace provozovatele UAS, pojištění a zeměpisné zóny skeyes Droneguide."
+    },
+    "applicatorRequirements": {
+      "en-GB": "Specific Category remote pilot competency, valid Belgian phytosanitary licence (Fytolicentie), validated drift-reduction equipment, and strict buffer zones.",
+      "pt-PT": "Competência de piloto remoto em Categoria Específica, licença fitossanitária belga válida (Fytolicentie), equipamento antideriva validado e zonas tampão estritas.",
+      "es-ES": "Competencia de piloto a distancia en Categoría Específica, licencia fitosanitaria belga válida (Fytolicentie), equipo antideriva validado y bandas de seguridad estrictas.",
+      "it-IT": "Competenza di pilota remoto in Categoria Specifica, licenza fitosanitaria belga valida (Fytolicentie), attrezzatura antideriva validata e fasce di rispetto rigorose.",
+      "fr-FR": "Compétence de pilote à distance en Catégorie Spécifique, phytolicence belge valide (Fytolicentie), équipement antidérive validé et zones non traitées (ZNT) strictes.",
+      "nl-BE": "Bekwaamheid als piloot op afstand in de Specifieke Categorie, geldige Belgische Fytolicentie, gevalideerde driftreducerende apparatuur en strikte bufferzones.",
+      "pl-PL": "Kompetencje pilota zdalnego w Kategorii Szczególnej, ważna belgijska licencja fitosanitarna (Fytolicentie), zwalidowany sprzęt antyznoszeniowy i ścisłe strefy buforowe.",
+      "el-CY": "Ικανότητα χειριστή εξ αποστάσεως στην Ειδική Κατηγορία, έγκυρη βελγική φυτοϋγειονομική άδεια (Fytolicentie), επικυρωμένος εξοπλισμός μείωσης διασποράς και αυστηρές ζώνες ανάσχεσης.",
+      "cs-CZ": "Způsobilost dálkově řídícího pilota ve specifické kategorii, platná belgická fytolicence (Fytolicentie), ověřené protiúletové zařízení a přísná ochranná pásma."
+    },
+    "prerequisiteRules": {
+      "commercialAllowed": false,
+      "derogationPathExists": true,
+      "requiresPppAerialLabel": true
+    },
+    "officialUrls": {
+      "phytosanitaryAuthorityName": "FPS Public Health / ILVO",
+      "phytosanitaryPortalUrl": "https://fytoweb.be/",
+      "aviationAuthorityName": "BCAA / DGLV",
+      "aviationPortalUrl": "https://mobilit.belgium.be/nl/luchtvaart/vliegen-met/drones-uas",
+      "geoZonesPortalUrl": "https://map.droneguide.be/",
+      "nationalLegislationUrl": ""
+    },
+    "lastVerifiedDate": "2026-12-12",
+    "verificationStatus": "verified"
+  },
+  {
+    "countryCode": "PL",
+    "isoNameEnGb": "Poland",
+    "scopeGroup": "consortium",
+    "displayName": {
+      "en-GB": "PL · Poland",
+      "pt-PT": "PL · Polónia",
+      "es-ES": "PL · Polonia",
+      "it-IT": "PL · Polonia",
+      "fr-FR": "PL · Pologne",
+      "nl-BE": "PL · Polen",
+      "pl-PL": "PL · Polska",
+      "el-CY": "PL · Πολωνία",
+      "cs-CZ": "PL · Polsko"
+    },
+    "regimeStatus": "restricted",
+    "statusLabel": {
+      "en-GB": "General Aerial Ban · Derogation Only",
+      "pt-PT": "Proibição Geral · Apenas Derrogação",
+      "es-ES": "Prohibición Aérea General · Solo Excepción",
+      "it-IT": "Divieto Aereo Generale · Solo Deroga",
+      "fr-FR": "Interdiction Aérienne Générale · Dérogation Uniquement",
+      "nl-BE": "Algemeen Luchtverbod · Alleen Afwijking",
+      "pl-PL": "Ogólny Zakaz Oprysków Lotniczych · Wyłącznie Odstępstwo",
+      "el-CY": "Γενική Απαγόρευση Εναέριου Ψεκασμού · Μόνο Παρέκκλιση",
+      "cs-CZ": "Obecný zákaz leteckého postřiku · Pouze výjimka"
+    },
+    "legalBasis": {
+      "en-GB": "Act on Plant Protection Products (Ustawa o środkach ochrony roślin) and national implementing regulations transposing Directive 2009/128/EC (Art. 9) and Reg. (EC) No 1107/2009.",
+      "pt-PT": "Lei dos Produtos Fitofarmacêuticos (Ustawa o środkach ochrony roślin) e regulamentos nacionais de transposição da Diretiva 2009/128/CE (Art. 9.º) e do Reg. (CE) n.º 1107/2009.",
+      "es-ES": "Ley de Productos Fitosanitarios (Ustawa o środkach ochrony roślin) y reglamentos nacionales de desarrollo que transponen la Directiva 2009/128/CE (Art. 9) y el Reg. (CE) n.º 1107/2009.",
+      "it-IT": "Legge sui Prodotti Fitosanitari (Ustawa o środkach ochrony roślin) e regolamenti attuativi nazionali di recepimento della Direttiva 2009/128/CE (Art. 9) e del Reg. (CE) n. 1107/2009.",
+      "fr-FR": "Loi sur les Produits Phytopharmaceutiques (Ustawa o środkach ochrony roślin) et règlements nationaux d'application transposant la Directive 2009/128/CE (Art. 9) et le Règ. (CE) n° 1107/2009.",
+      "nl-BE": "Wet op Gewasbeschermingsmiddelen (Ustawa o środkach ochrony roślin) en nationale uitvoeringsbesluiten tot omzetting van Richtlijn 2009/128/EG (Art. 9) en Verordening (EG) nr. 1107/2009.",
+      "pl-PL": "Ustawa o środkach ochrony roślin oraz krajowe rozporządzenia wykonawcze wdrażające Dyrektywę 2009/128/WE (Art. 9) i Rozp. (WE) nr 1107/2009.",
+      "el-CY": "Νόμος περί Φυτοπροστατευτικών Προϊόντων (Ustawa o środkach ochrony roślin) και εθνικοί εκτελεστικοί κανονισμοί ενσωμάτωσης της Οδηγίας 2009/128/ΕΚ (Άρθρο 9) και του Καν. (ΕΚ) αριθ. 1107/2009.",
+      "cs-CZ": "Zákon o přípravcích na ochranu rostlin (Ustawa o środkach ochrony roślin) a vnitrostátní prováděcí předpisy provádějící směrnici 2009/128/ES (čl. 9) a nařízení (ES) č. 1107/2009."
+    },
+    "eligibleScenarios": {
+      "en-GB": "Aerial spraying is prohibited by default; exceptional derogations apply only when no viable ground alternative exists (e.g., forestry or specific emergencies) or for R&D trials.",
+      "pt-PT": "Pulverização aérea proibida por defeito; derrogações excecionais aplicáveis apenas na ausência de alternativa terrestre viável (ex.: silvicultura ou emergências) ou ensaios I&D.",
+      "es-ES": "La pulverización aérea está prohibida por defecto; las excepciones se aplican únicamente cuando no existe alternativa terrestre viable (p. ej., silvicultura o emergencias específicas) o para ensayos de I+D.",
+      "it-IT": "L'irrorazione aerea è vietata in via ordinaria; deroghe eccezionali si applicano solo in assenza di alternative terrestri praticabili (es. selvicoltura o emergenze specifiche) o per prove di R&S.",
+      "fr-FR": "La pulvérisation aérienne est interdite par défaut ; les dérogations exceptionnelles s'appliquent uniquement lorsqu'il n'existe aucune alternative terrestre viable (p. ex. sylviculture ou urgences spécifiques) ou pour des essais de R&D.",
+      "nl-BE": "Luchtbespuiting is standaard verboden; uitzonderlijke afwijkingen gelden enkel wanneer er geen haalbaar grondgebonden alternatief bestaat (bijv. bosbouw of specifieke noodsituaties) of voor O&O-proeven.",
+      "pl-PL": "Opryski agrolotnicze są co do zasady zakazane; wyjątkowe odstępstwa stosuje się wyłącznie w razie braku wykonalnej alternatywy naziemnej (np. leśnictwo lub szczególne sytuacje kryzysowe) albo w badaniach B+R.",
+      "el-CY": "Ο εναέριος ψεκασμός απαγορεύεται εξ ορισμού· εξαιρετικές παρεκκλίσεις ισχύουν μόνο όταν δεν υπάρχει βιώσιμη επίγεια εναλλακτική (π.χ. δασοκομία ή ειδικές έκτακτες ανάγκες) ή για δοκιμές Ε&Α.",
+      "cs-CZ": "Letecký postřik je obecně zakázán; mimořádné výjimky platí pouze tehdy, neexistuje-li schůdná pozemní alternativa (např. lesnictví nebo zvláštní mimořádné situace), nebo pro pokusy VaV."
+    },
+    "authorisedPpps": {
+      "en-GB": "Restricted to PPPs explicitly authorised in the Ministry of Agriculture (MRiRW) register for aerial application; lack of ULV drone labels limits commercial use.",
+      "pt-PT": "Restrito a produtos fitofarmacêuticos expressamente autorizados no registo do Ministério da Agricultura (MRiRW) para aplicação aérea; ausência de rótulos ULV para drones limita o uso comercial.",
+      "es-ES": "Limitado a los productos fitosanitarios autorizados expresamente para aplicación aérea en el registro del Ministerio de Agricultura (MRiRW); la falta de etiquetas ULV para drones limita el uso comercial.",
+      "it-IT": "Limitato ai prodotti fitosanitari espressamente autorizzati per l'applicazione aerea nel registro del Ministero dell'Agricoltura (MRiRW); la mancanza di etichette ULV per droni limita l'uso commerciale.",
+      "fr-FR": "Limité aux produits phytopharmaceutiques expressément autorisés pour l'application aérienne au registre du ministère de l'Agriculture (MRiRW) ; l'absence d'étiquettes ULV pour drones limite l'usage commercial.",
+      "nl-BE": "Beperkt tot gewasbeschermingsmiddelen die in het register van het Ministerie van Landbouw (MRiRW) uitdrukkelijk voor luchttoepassing zijn toegelaten; het ontbreken van ULV-drone-etiketten beperkt commercieel gebruik.",
+      "pl-PL": "Ograniczone do środków ochrony roślin wyraźnie dopuszczonych do zabiegów lotniczych w rejestrze MRiRW; brak etykiet ULV dla dronów ogranicza zastosowanie komercyjne.",
+      "el-CY": "Περιορίζεται σε φυτοπροστατευτικά προϊόντα ρητά εγκεκριμένα για εναέρια εφαρμογή στο μητρώο του Υπουργείου Γεωργίας (MRiRW)· η έλλειψη ετικετών ULV για drones περιορίζει την εμπορική χρήση.",
+      "cs-CZ": "Omezeno na přípravky výslovně schválené pro leteckou aplikaci v registru Ministerstva zemědělství (MRiRW); nedostatek etiket ULV pro drony omezuje komerční využití."
+    },
+    "aviationRequirements": {
+      "en-GB": "ULC (Civil Aviation Authority) Specific Category Operational Authorisation (Reg. (EU) 2019/947 · SORA 2.5), UAS operator registration, insurance, and PANSA DroneTower geo-zones.",
+      "pt-PT": "Autorização Operacional ULC em Categoria Específica (Reg. (UE) 2019/947 · SORA 2.5), registo de operador UAS, seguro de responsabilidade civil e zonas geográficas PANSA DroneTower.",
+      "es-ES": "Autorización Operacional de ULC (Autoridad de Aviación Civil) en Categoría Específica (Reg. (UE) 2019/947 · SORA 2.5), registro de operador UAS, seguro y geozonas PANSA DroneTower.",
+      "it-IT": "Autorizzazione Operativa ULC (Autorità per l'Aviazione Civile) in Categoria Specifica (Reg. (UE) 2019/947 · SORA 2.5), registrazione operatore UAS, assicurazione e geozone PANSA DroneTower.",
+      "fr-FR": "Autorisation Opérationnelle ULC (Autorité de l'Aviation Civile) en Catégorie Spécifique (Règ. (UE) 2019/947 · SORA 2.5), enregistrement d'exploitant UAS, assurance et zones géographiques PANSA DroneTower.",
+      "nl-BE": "Operationele Vergunning van ULC (Burgerluchtvaartautoriteit) in de Specifieke Categorie (Verordening (EU) 2019/947 · SORA 2.5), UAS-exploitantenregistratie, verzekering en PANSA DroneTower-geozones.",
+      "pl-PL": "Zezwolenie Operacyjne ULC (Urząd Lotnictwa Cywilnego) w Kategorii Szczególnej (Rozp. (UE) 2019/947 · SORA 2.5), rejestracja operatora UAS, ubezpieczenie i strefy geograficzne PANSA DroneTower.",
+      "el-CY": "Επιχειρησιακή Άδεια ULC (Αρχή Πολιτικής Αεροπορίας) στην Ειδική Κατηγορία (Καν. (ΕΕ) 2019/947 · SORA 2.5), εγγραφή εκμεταλλευτή UAS, ασφάλιση και γεωγραφικές ζώνες PANSA DroneTower.",
+      "cs-CZ": "Provozní povolení ULC (Úřad pro civilní letectví) ve specifické kategorii (nařízení (EU) 2019/947 · SORA 2.5), registrace provozovatele UAS, pojištění a zeměpisné zóny PANSA DroneTower."
+    },
+    "applicatorRequirements": {
+      "en-GB": "Specific Category remote pilot competency, national phytosanitary applicator training certificate, PIORiN notification, and equipment inspection requirements.",
+      "pt-PT": "Competência de piloto remoto em Categoria Específica, certificado nacional de formação de aplicador fitossanitário, notificação à PIORiN e requisitos de inspeção de equipamento.",
+      "es-ES": "Competencia de piloto a distancia en Categoría Específica, certificado nacional de formación de aplicador fitosanitario, notificación a PIORiN y requisitos de inspección de equipos.",
+      "it-IT": "Competenza di pilota remoto in Categoria Specifica, attestato nazionale di formazione fitosanitaria per applicatori, notifica a PIORiN e requisiti di ispezione delle attrezzature.",
+      "fr-FR": "Compétence de pilote à distance en Catégorie Spécifique, certificat national de formation d'applicateur phytosanitaire, notification à PIORiN et exigences de contrôle du matériel.",
+      "nl-BE": "Bekwaamheid als piloot op afstand in de Specifieke Categorie, nationaal opleidingscertificaat voor fytosanitaire toepassers, melding bij PIORiN en vereisten voor apparatuurkeuring.",
+      "pl-PL": "Kompetencje pilota zdalnego w Kategorii Szczególnej, krajowe zaświadczenie o ukończeniu szkolenia ze stosowania środków ochrony roślin, zgłoszenie do PIORiN oraz wymagania badania sprawności sprzętu.",
+      "el-CY": "Ικανότητα χειριστή εξ αποστάσεως στην Ειδική Κατηγορία, εθνικό πιστοποιητικό κατάρτισης εφαρμοστή φυτοπροστατευτικών, κοινοποίηση στον PIORiN και απαιτήσεις επιθεώρησης εξοπλισμού.",
+      "cs-CZ": "Způsobilost dálkově řídícího pilota ve specifické kategorii, národní osvědčení o odborném školení aplikátora, oznámení úřadu PIORiN a požadavky na kontrolu zařízení."
+    },
+    "prerequisiteRules": {
+      "commercialAllowed": false,
+      "derogationPathExists": true,
+      "requiresPppAerialLabel": true
+    },
+    "officialUrls": {
+      "phytosanitaryAuthorityName": "MRiRW / PIORiN",
+      "phytosanitaryPortalUrl": "https://www.gov.pl/web/piorin",
+      "aviationAuthorityName": "ULC",
+      "aviationPortalUrl": "https://ulc.gov.pl/pl/drony",
+      "geoZonesPortalUrl": "https://dronetower.pl/",
+      "nationalLegislationUrl": ""
+    },
+    "lastVerifiedDate": "2026-12-12",
+    "verificationStatus": "pending_confirmation"
+  },
+  {
+    "countryCode": "CY",
+    "isoNameEnGb": "Cyprus",
+    "scopeGroup": "consortium",
+    "displayName": {
+      "en-GB": "CY · Cyprus",
+      "pt-PT": "CY · Chipre",
+      "es-ES": "CY · Chipre",
+      "it-IT": "CY · Cipro",
+      "fr-FR": "CY · Chypre",
+      "nl-BE": "CY · Cyprus",
+      "pl-PL": "CY · Cypr",
+      "el-CY": "CY · Κύπρος",
+      "cs-CZ": "CY · Kypr"
+    },
+    "regimeStatus": "restricted",
+    "statusLabel": {
+      "en-GB": "General Aerial Ban · Derogation Only",
+      "pt-PT": "Proibição Geral · Apenas Derrogação",
+      "es-ES": "Prohibición Aérea General · Solo Excepción",
+      "it-IT": "Divieto Aereo Generale · Solo Deroga",
+      "fr-FR": "Interdiction Aérienne Générale · Dérogation Uniquement",
+      "nl-BE": "Algemeen Luchtverbod · Alleen Afwijking",
+      "pl-PL": "Ogólny Zakaz Oprysków Lotniczych · Wyłącznie Odstępstwo",
+      "el-CY": "Γενική Απαγόρευση Εναέριου Ψεκασμού · Μόνο Παρέκκλιση",
+      "cs-CZ": "Obecný zákaz leteckého postřiku · Pouze výjimka"
+    },
+    "legalBasis": {
+      "en-GB": "National Plant Protection Products legislation and National Action Plan transposing Directive 2009/128/EC (Art. 9) and Regulation (EC) No 1107/2009.",
+      "pt-PT": "Legislação nacional sobre Produtos Fitofarmacêuticos e Plano de Ação Nacional que transpõem a Diretiva 2009/128/CE (Art. 9.º) e o Regulamento (CE) n.º 1107/2009.",
+      "es-ES": "Legislación nacional sobre Productos Fitosanitarios y Plan de Acción Nacional que transponen la Directiva 2009/128/CE (Art. 9) y el Reglamento (CE) n.º 1107/2009.",
+      "it-IT": "Legislazione nazionale sui Prodotti Fitosanitari e Piano d'Azione Nazionale di recepimento della Direttiva 2009/128/CE (Art. 9) e del Regolamento (CE) n. 1107/2009.",
+      "fr-FR": "Législation nationale sur les Produits Phytopharmaceutiques et Plan d'Action National transposant la Directive 2009/128/CE (Art. 9) et le Règlement (CE) n° 1107/2009.",
+      "nl-BE": "Nationale wetgeving inzake gewasbeschermingsmiddelen en Nationaal Actieplan tot omzetting van Richtlijn 2009/128/EG (Art. 9) en Verordening (EG) nr. 1107/2009.",
+      "pl-PL": "Krajowe przepisy o środkach ochrony roślin oraz Krajowy Plan Działania wdrażające Dyrektywę 2009/128/WE (Art. 9) i Rozporządzenie (WE) nr 1107/2009.",
+      "el-CY": "Εθνική νομοθεσία περί Φυτοπροστατευτικών Προϊόντων και Εθνικό Σχέδιο Δράσης ενσωμάτωσης της Οδηγίας 2009/128/ΕΚ (Άρθρο 9) και του Κανονισμού (ΕΚ) αριθ. 1107/2009.",
+      "cs-CZ": "Vnitrostátní právní předpisy o přípravcích na ochranu rostlin a Národní akční plán provádějící směrnici 2009/128/ES (čl. 9) a nařízení (ES) č. 1107/2009."
+    },
+    "eligibleScenarios": {
+      "en-GB": "Aerial spraying is prohibited by default; strictly limited to exceptional derogations approved by the Department of Agriculture where ground application is unfeasible or for R&D.",
+      "pt-PT": "Pulverização aérea proibida por defeito; estritamente limitada a derrogações excecionais aprovadas pelo Departamento de Agricultura quando a via terrestre é inviável ou para I&D.",
+      "es-ES": "La pulverización aérea está prohibida por defecto; limitada estrictamente a excepciones aprobadas por el Departamento de Agricultura cuando la aplicación terrestre sea inviable o para I+D.",
+      "it-IT": "L'irrorazione aerea è vietata in via ordinaria; strettamente limitata a deroghe eccezionali approvate dal Dipartimento dell'Agricoltura ove l'applicazione terrestre non sia praticabile o per R&S.",
+      "fr-FR": "La pulvérisation aérienne est interdite par défaut ; strictement limitée aux dérogations exceptionnelles approuvées par le Département de l'Agriculture lorsque l'application terrestre est irréalisable ou pour la R&D.",
+      "nl-BE": "Luchtbespuiting is standaard verboden; strikt beperkt tot uitzonderlijke afwijkingen goedgekeurd door het Departement Landbouw wanneer grondtoepassing onuitvoerbaar is of voor O&O.",
+      "pl-PL": "Opryski powietrzne są co do zasady zakazane; ściśle ograniczone do wyjątkowych odstępstw zatwierdzonych przez Departament Rolnictwa, gdy aplikacja naziemna jest niewykonalna, lub do badań B+R.",
+      "el-CY": "Ο εναέριος ψεκασμός απαγορεύεται εξ ορισμού· περιορίζεται αυστηρά σε εξαιρετικές παρεκκλίσεις εγκεκριμένες από το Τμήμα Γεωργίας όταν η επίγεια εφαρμογή είναι ανέφικτη ή για Ε&Α.",
+      "cs-CZ": "Letecký postřik je obecně zakázán; přísně omezen na mimořádné výjimky schválené Ministerstvem zemědělství, pokud je pozemní aplikace neproveditelná, nebo pro VaV."
+    },
+    "authorisedPpps": {
+      "en-GB": "Limited exclusively to PPPs holding explicit aerial application authorisation in the national register of the Department of Agriculture (Ministry of Agriculture).",
+      "pt-PT": "Limitado exclusivamente a produtos fitofarmacêuticos com autorização explícita para aplicação aérea no registo nacional do Departamento de Agricultura.",
+      "es-ES": "Limitado exclusivamente a los productos fitosanitarios con autorización explícita para aplicación aérea en el registro nacional del Departamento de Agricultura (Ministerio de Agricultura).",
+      "it-IT": "Limitato esclusivamente ai prodotti fitosanitari dotati di autorizzazione esplicita all'applicazione aerea nel registro nazionale del Dipartimento dell'Agricoltura (Ministero dell'Agricoltura).",
+      "fr-FR": "Limité exclusivement aux produits phytopharmaceutiques disposant d'une autorisation explicite d'application aérienne au registre national du Département de l'Agriculture (ministère de l'Agriculture).",
+      "nl-BE": "Uitsluitend beperkt tot gewasbeschermingsmiddelen met een expliciete vergunning voor luchttoepassing in het nationale register van het Departement Landbouw (Ministerie van Landbouw).",
+      "pl-PL": "Ograniczone wyłącznie do środków ochrony roślin posiadających wyraźne zezwolenie na aplikację lotniczą w krajowym rejestrze Departamentu Rolnictwa (Ministerstwo Rolnictwa).",
+      "el-CY": "Περιορίζεται αποκλειστικά σε φυτοπροστατευτικά προϊόντα με ρητή έγκριση εναέριας εφαρμογής στο εθνικό μητρώο του Τμήματος Γεωργίας (Υπουργείο Γεωργίας).",
+      "cs-CZ": "Omezeno výhradně na přípravky na ochranu rostlin s výslovným povolením pro leteckou aplikaci v národním registru odboru zemědělství (Ministerstvo zemědělství)."
+    },
+    "aviationRequirements": {
+      "en-GB": "DCA (Department of Civil Aviation) Specific Category Operational Authorisation (Reg. (EU) 2019/947 · SORA 2.5), UAS operator registration, insurance, and national geo-zones.",
+      "pt-PT": "Autorização Operacional DCA (Aviação Civil) em Categoria Específica (Reg. (UE) 2019/947 · SORA 2.5), registo de operador UAS, seguro e zonas geográficas nacionais.",
+      "es-ES": "Autorización Operacional DCA (Departamento de Aviación Civil) en Categoría Específica (Reg. (UE) 2019/947 · SORA 2.5), registro de operador UAS, seguro y geozonas nacionales.",
+      "it-IT": "Autorizzazione Operativa DCA (Dipartimento dell'Aviazione Civile) in Categoria Specifica (Reg. (UE) 2019/947 · SORA 2.5), registrazione operatore UAS, assicurazione e geozone nazionali.",
+      "fr-FR": "Autorisation Opérationnelle DCA (Département de l'Aviation Civile) en Catégorie Spécifique (Règ. (UE) 2019/947 · SORA 2.5), enregistrement d'exploitant UAS, assurance et zones géographiques nationales.",
+      "nl-BE": "Operationele Vergunning van DCA (Departement Burgerluchtvaart) in de Specifieke Categorie (Verordening (EU) 2019/947 · SORA 2.5), UAS-exploitantenregistratie, verzekering en nationale geozones.",
+      "pl-PL": "Zezwolenie Operacyjne DCA (Departament Lotnictwa Cywilnego) w Kategorii Szczególnej (Rozp. (UE) 2019/947 · SORA 2.5), rejestracja operatora UAS, ubezpieczenie i krajowe strefy geograficzne.",
+      "el-CY": "Επιχειρησιακή Άδεια DCA (Τμήμα Πολιτικής Αεροπορίας) στην Ειδική Κατηγορία (Καν. (ΕΕ) 2019/947 · SORA 2.5), εγγραφή εκμεταλλευτή UAS, ασφάλιση και εθνικές γεωγραφικές ζώνες.",
+      "cs-CZ": "Provozní povolení DCA (Úřad pro civilní letectví) ve specifické kategorii (nařízení (EU) 2019/947 · SORA 2.5), registrace provozovatele UAS, pojištění a národní zeměpisné zóny."
+    },
+    "applicatorRequirements": {
+      "en-GB": "Specific Category remote pilot competency, national professional phytosanitary user certificate, prior application plan approval, and drift buffer compliance.",
+      "pt-PT": "Competência de piloto remoto em Categoria Específica, certificado nacional de utilizador profissional de PPP, aprovação prévia do plano de aplicação e cumprimento de zonas tampão.",
+      "es-ES": "Competencia de piloto a distancia en Categoría Específica, certificado nacional de usuario profesional de productos fitosanitarios, aprobación previa del plan de aplicación y cumplimiento de bandas de seguridad.",
+      "it-IT": "Competenza di pilota remoto in Categoria Specifica, certificato nazionale di utilizzatore professionale di prodotti fitosanitari, approvazione preventiva del piano e rispetto delle fasce di rispetto.",
+      "fr-FR": "Compétence de pilote à distance en Catégorie Spécifique, certificat national d'utilisateur professionnel de produits phytopharmaceutiques, approbation préalable du plan et respect des zones non traitées (ZNT).",
+      "nl-BE": "Bekwaamheid als piloot op afstand in de Specifieke Categorie, nationaal certificaat voor professionele gebruiker van gewasbeschermingsmiddelen, voorafgaande goedkeuring van het toepassingsplan en naleving van driftbuffers.",
+      "pl-PL": "Kompetencje pilota zdalnego w Kategorii Szczególnej, krajowe zaświadczenie profesjonalnego użytkownika ŚOR, uprzednie zatwierdzenie planu zabiegu oraz przestrzeganie stref buforowych.",
+      "el-CY": "Ικανότητα χειριστή εξ αποστάσεως στην Ειδική Κατηγορία, εθνικό πιστοποιητικό επαγγελματία χρήστη φυτοπροστατευτικών προϊόντων, προηγούμενη έγκριση σχεδίου εφαρμογής και τήρηση ζωνών ανάσχεσης.",
+      "cs-CZ": "Způsobilost dálkově řídícího pilota ve specifické kategorii, národní osvědčení profesionálního uživatele přípravků, předchozí schválení aplikačního plánu a dodržení ochranných pásem."
+    },
+    "prerequisiteRules": {
+      "commercialAllowed": false,
+      "derogationPathExists": true,
+      "requiresPppAerialLabel": true
+    },
+    "officialUrls": {
+      "phytosanitaryAuthorityName": "Department of Agriculture (MOA)",
+      "phytosanitaryPortalUrl": "https://www.moa.gov.cy/moa/da/da.nsf/",
+      "aviationAuthorityName": "DCA Cyprus",
+      "aviationPortalUrl": "https://www.mcw.gov.cy/mcw/dca/dca.nsf/",
+      "geoZonesPortalUrl": "",
+      "nationalLegislationUrl": ""
+    },
+    "lastVerifiedDate": "2026-12-12",
+    "verificationStatus": "pending_confirmation"
+  },
+  {
+    "countryCode": "CZ",
+    "isoNameEnGb": "Czech Republic",
+    "scopeGroup": "consortium",
+    "displayName": {
+      "en-GB": "CZ · Czech Republic",
+      "pt-PT": "CZ · República Checa",
+      "es-ES": "CZ · República Checa",
+      "it-IT": "CZ · Repubblica Ceca",
+      "fr-FR": "CZ · Tchéquie",
+      "nl-BE": "CZ · Tsjechië",
+      "pl-PL": "CZ · Czechy",
+      "el-CY": "CZ · Τσεχία",
+      "cs-CZ": "CZ · Česká republika"
+    },
+    "regimeStatus": "conditional",
+    "statusLabel": {
+      "en-GB": "Case-by-Case Derogation",
+      "pt-PT": "Derrogação Caso a Caso",
+      "es-ES": "Excepción Caso por Caso",
+      "it-IT": "Deroga Caso per Caso",
+      "fr-FR": "Dérogation au Cas par Cas",
+      "nl-BE": "Afwijking Geval per Geval",
+      "pl-PL": "Odstępstwo Indywidualne",
+      "el-CY": "Παρέκκλιση Κατά Περίπτωση",
+      "cs-CZ": "Výjimka případ od případu"
+    },
+    "legalBasis": {
+      "en-GB": "Phytosanitary Care Act (Zákon č. 326/2004 Sb. o rostlinolékařské péči) and implementing decrees transposing Directive 2009/128/EC (Art. 9) and Reg. (EC) No 1107/2009.",
+      "pt-PT": "Lei dos Cuidados Fitossanitários (Zákon č. 326/2004 Sb.) e decretos de execução que transpõem a Diretiva 2009/128/CE (Art. 9.º) e o Regulamento (CE) n.º 1107/2009.",
+      "es-ES": "Ley de Cuidado Fitosanitario (Zákon č. 326/2004 Sb. o rostlinolékařské péči) y decretos de aplicación que transponen la Directiva 2009/128/CE (Art. 9) y el Reg. (CE) n.º 1107/2009.",
+      "it-IT": "Legge sulla Tutela Fitosanitaria (Zákon č. 326/2004 Sb. o rostlinolékařské péči) e decreti attuativi di recepimento della Direttiva 2009/128/CE (Art. 9) e del Reg. (CE) n. 1107/2009.",
+      "fr-FR": "Loi sur la Protection Phytosanitaire (Zákon č. 326/2004 Sb. o rostlinolékařské péči) et décrets d'application transposant la Directive 2009/128/CE (Art. 9) et le Règ. (CE) n° 1107/2009.",
+      "nl-BE": "Wet op Fytosanitaire Zorg (Zákon č. 326/2004 Sb. o rostlinolékařské péči) en uitvoeringsbesluiten tot omzetting van Richtlijn 2009/128/EG (Art. 9) en Verordening (EG) nr. 1107/2009.",
+      "pl-PL": "Ustawa o Ochronie Fitosanitarnej (Zákon č. 326/2004 Sb. o rostlinolékařské péči) i rozporządzenia wykonawcze wdrażające Dyrektywę 2009/128/WE (Art. 9) i Rozp. (WE) nr 1107/2009.",
+      "el-CY": "Νόμος περί Φυτοϋγειονομικής Φροντίδας (Zákon č. 326/2004 Sb. o rostlinolékařské péči) και εκτελεστικά διατάγματα ενσωμάτωσης της Οδηγίας 2009/128/ΕΚ (Άρθρο 9) και του Καν. (ΕΚ) αριθ. 1107/2009.",
+      "cs-CZ": "Zákon č. 326/2004 Sb., o rostlinolékařské péči, a prováděcí vyhlášky provádějící směrnici 2009/128/ES (čl. 9) a nařízení (ES) č. 1107/2009."
+    },
+    "eligibleScenarios": {
+      "en-GB": "Aerial spraying is prohibited by default; exceptional permits granted by ÚKZÚZ only when ground application is unfeasible (e.g., steep slopes, waterlogged fields) or for R&D.",
+      "pt-PT": "Pulverização aérea proibida por defeito; autorizações excecionais concedidas pelo ÚKZÚZ apenas quando a via terrestre é inviável (encostas, solos encharcados) ou para I&D.",
+      "es-ES": "La pulverización aérea está prohibida por defecto; ÚKZÚZ concede permisos excepcionales únicamente cuando la aplicación terrestre es inviable (p. ej., pendientes pronunciadas, suelos encharcados) o para I+D.",
+      "it-IT": "L'irrorazione aerea è vietata in via ordinaria; permessi eccezionali sono rilasciati da ÚKZÚZ solo quando l'applicazione terrestre non è praticabile (es. pendii ripidi, campi allagati) o per R&S.",
+      "fr-FR": "La pulvérisation aérienne est interdite par défaut ; des permis exceptionnels sont délivrés par l'ÚKZÚZ uniquement lorsque l'application terrestre est irréalisable (p. ex. fortes pentes, parcelles gorgées d'eau) ou pour la R&D.",
+      "nl-BE": "Luchtbespuiting is standaard verboden; uitzonderlijke vergunningen worden door ÚKZÚZ enkel verleend wanneer grondtoepassing onuitvoerbaar is (bijv. steile hellingen, drassige akkers) of voor O&O.",
+      "pl-PL": "Opryski powietrzne są co do zasady zakazane; wyjątkowe zezwolenia wydawane są przez ÚKZÚZ wyłącznie wtedy, gdy aplikacja naziemna jest niewykonalna (np. strome stoki, podmokłe pola) lub do badań B+R.",
+      "el-CY": "Ο εναέριος ψεκασμός απαγορεύεται εξ ορισμού· εξαιρετικές άδειες χορηγούνται από το ÚKZÚZ μόνο όταν η επίγεια εφαρμογή είναι ανέφικτη (π.χ. απότομες κλίσεις, κατακλυσμένα αγροτεμάχια) ή για Ε&Α.",
+      "cs-CZ": "Letecký postřik je obecně zakázán; mimořádná povolení uděluje ÚKZÚZ pouze tehdy, pokud je pozemní aplikace neproveditelná (např. strmé svahy, zamokřené pozemky), nebo pro VaV."
+    },
+    "authorisedPpps": {
+      "en-GB": "Restricted to PPPs explicitly approved for aerial application in the ÚKZÚZ Official Register for the target crop and harmful organism.",
+      "pt-PT": "Restrito a produtos fitofarmacêuticos expressamente aprovados para aplicação aérea no Registo Oficial do ÚKZÚZ para a cultura e inimigo cultural alvo.",
+      "es-ES": "Limitado a los productos fitosanitarios aprobados expresamente para aplicación aérea en el Registro Oficial de ÚKZÚZ para el cultivo y organismo nocivo objetivo.",
+      "it-IT": "Limitato ai prodotti fitosanitari espressamente approvati per l'applicazione aerea nel Registro Ufficiale di ÚKZÚZ per la coltura e l'organismo nocivo bersaglio.",
+      "fr-FR": "Limité aux produits phytopharmaceutiques expressément approuvés pour l'application aérienne au Registre officiel de l'ÚKZÚZ pour la culture et l'organisme nuisible ciblés.",
+      "nl-BE": "Beperkt tot gewasbeschermingsmiddelen die in het officiële ÚKZÚZ-register uitdrukkelijk voor luchttoepassing zijn goedgekeurd voor het doelgewas en schadelijk organisme.",
+      "pl-PL": "Ograniczone do środków ochrony roślin wyraźnie dopuszczonych do aplikacji lotniczej w Oficjalnym Rejestrze ÚKZÚZ dla danej uprawy i organizmu szkodliwego.",
+      "el-CY": "Περιορίζεται σε φυτοπροστατευτικά προϊόντα ρητά εγκεκριμένα για εναέρια εφαρμογή στο Επίσημο Μητρώο του ÚKZÚZ για τη στοχευόμενη καλλιέργεια και επιβλαβή οργανισμό.",
+      "cs-CZ": "Omezeno na přípravky na ochranu rostlin výslovně povolené pro leteckou aplikaci v Úředním registru ÚKZÚZ pro cílovou plodinu a škodlivý organismus."
+    },
+    "aviationRequirements": {
+      "en-GB": "ÚCL (CAA Czech Republic) Specific Category Operational Authorisation (Reg. (EU) 2019/947 · SORA 2.5), UAS operator registration, insurance, and ŘLP DroneMap geo-zones.",
+      "pt-PT": "Autorização Operacional ÚCL em Categoria Específica (Reg. (UE) 2019/947 · SORA 2.5), registo de operador UAS, seguro de responsabilidade civil e zonas geográficas ŘLP DroneMap.",
+      "es-ES": "Autorización Operacional de ÚCL (Autoridad de Aviación Civil checa) en Categoría Específica (Reg. (UE) 2019/947 · SORA 2.5), registro de operador UAS, seguro y geozonas ŘLP DroneMap.",
+      "it-IT": "Autorizzazione Operativa ÚCL (CAA Repubblica Ceca) in Categoria Specifica (Reg. (UE) 2019/947 · SORA 2.5), registrazione operatore UAS, assicurazione e geozone ŘLP DroneMap.",
+      "fr-FR": "Autorisation Opérationnelle ÚCL (CAA Tchéquie) en Catégorie Spécifique (Règ. (UE) 2019/947 · SORA 2.5), enregistrement d'exploitant UAS, assurance et zones ŘLP DroneMap.",
+      "nl-BE": "Operationele Vergunning van ÚCL (Tsjechische luchtvaartautoriteit) in de Specifieke Categorie (Verordening (EU) 2019/947 · SORA 2.5), UAS-exploitantenregistratie, verzekering en ŘLP DroneMap-geozones.",
+      "pl-PL": "Zezwolenie Operacyjne ÚCL (Urząd Lotnictwa Cywilnego Czech) w Kategorii Szczególnej (Rozp. (UE) 2019/947 · SORA 2.5), rejestracja operatora UAS, ubezpieczenie i strefy ŘLP DroneMap.",
+      "el-CY": "Επιχειρησιακή Άδεια ÚCL (ΥΠΑ Τσεχίας) στην Ειδική Κατηγορία (Καν. (ΕΕ) 2019/947 · SORA 2.5), εγγραφή εκμεταλλευτή UAS, ασφάλιση και γεωγραφικές ζώνες ŘLP DroneMap.",
+      "cs-CZ": "Provozní povolení ÚCL ve specifické kategorii (nařízení (EU) 2019/947 · SORA 2.5), registrace provozovatele UAS, pojištění a zeměpisné zóny ŘLP DroneMap."
+    },
+    "applicatorRequirements": {
+      "en-GB": "Specific Category remote pilot competency, national phytosanitary qualification certificate, prior ÚKZÚZ notification, and strict water/residential buffer zones.",
+      "pt-PT": "Competência de piloto remoto em Categoria Específica, certificado nacional de habilitação fitossanitária, notificação prévia ao ÚKZÚZ e zonas tampão estritas.",
+      "es-ES": "Competencia de piloto a distancia en Categoría Específica, certificado nacional de cualificación fitosanitaria, notificación previa a ÚKZÚZ y bandas de seguridad estrictas respecto a aguas y viviendas.",
+      "it-IT": "Competenza di pilota remoto in Categoria Specifica, certificato nazionale di qualificazione fitosanitaria, notifica preventiva a ÚKZÚZ e rigorose fasce di rispetto da acque e abitazioni.",
+      "fr-FR": "Compétence de pilote à distance en Catégorie Spécifique, certificat national de qualification phytosanitaire, notification préalable à l'ÚKZÚZ et zones non traitées (ZNT) strictes par rapport aux eaux et habitations.",
+      "nl-BE": "Bekwaamheid als piloot op afstand in de Specifieke Categorie, nationaal fytosanitair kwalificatiecertificaat, voorafgaande melding aan ÚKZÚZ en strikte water-/woonbufferzones.",
+      "pl-PL": "Kompetencje pilota zdalnego w Kategorii Szczególnej, krajowy certyfikat kwalifikacji fitosanitarnych, uprzednie zgłoszenie do ÚKZÚZ oraz ścisłe strefy buforowe dla wód i zabudowań.",
+      "el-CY": "Ικανότητα χειριστή εξ αποστάσεως στην Ειδική Κατηγορία, εθνικό πιστοποιητικό φυτοϋγειονομικών προσόντων, προηγούμενη κοινοποίηση στον ÚKZÚZ και αυστηρές ζώνες ανάσχεσης υδάτων/κατοικιών.",
+      "cs-CZ": "Způsobilost dálkově řídícího pilota ve specifické kategorii, národní osvědčení o odborné způsobilosti pro nakládání s přípravky, předchozí oznámení ÚKZÚZ a přísná ochranná pásma vod a obydlí."
+    },
+    "prerequisiteRules": {
+      "commercialAllowed": true,
+      "derogationPathExists": true,
+      "requiresPppAerialLabel": true
+    },
+    "officialUrls": {
+      "phytosanitaryAuthorityName": "MZe / ÚKZÚZ",
+      "phytosanitaryPortalUrl": "https://ukzuz.gov.cz/",
+      "aviationAuthorityName": "ÚCL",
+      "aviationPortalUrl": "https://www.caa.gov.cz/en/unmanned-aircraft/",
+      "geoZonesPortalUrl": "https://dronview.rlp.cz/",
+      "nationalLegislationUrl": ""
+    },
+    "lastVerifiedDate": "2026-12-12",
+    "verificationStatus": "pending_confirmation"
+  },
+  {
+    "countryCode": "DE",
+    "isoNameEnGb": "Germany",
+    "scopeGroup": "benchmark",
+    "displayName": {
+      "en-GB": "DE · Germany",
+      "pt-PT": "DE · Alemanha",
+      "es-ES": "DE · Alemania",
+      "it-IT": "DE · Germania",
+      "fr-FR": "DE · Allemagne",
+      "nl-BE": "DE · Duitsland",
+      "pl-PL": "DE · Niemcy",
+      "el-CY": "DE · Γερμανία",
+      "cs-CZ": "DE · Německo"
+    },
+    "regimeStatus": "conditional",
+    "statusLabel": {
+      "en-GB": "Steep-Slope & Forestry Derogation",
+      "pt-PT": "Derrogação Encosta & Floresta",
+      "es-ES": "Excepción Pendiente Pronunciada y Silvicultura",
+      "it-IT": "Deroga Pendii Ripidi e Selvicoltura",
+      "fr-FR": "Dérogation Forte Pente et Sylviculture",
+      "nl-BE": "Afwijking Steile Hellingen & Bosbouw",
+      "pl-PL": "Odstępstwo dla Stromych Zboczy i Leśnictwa",
+      "el-CY": "Παρέκκλιση Απότομων Κλίσεων & Δασοκομίας",
+      "cs-CZ": "Výjimka pro strmé svahy a lesnictví"
+    },
+    "legalBasis": {
+      "en-GB": "Plant Protection Act (Pflanzenschutzgesetz § 18), Aviation Regulation (LuftVO § 21h), and BVL Prescription NZ184 transposing Directive 2009/128/EC.",
+      "pt-PT": "Lei de Proteção das Plantas (Pflanzenschutzgesetz § 18), Regulamento Aéreo (LuftVO § 21h) e Prescrição BVL NZ184 (Diretiva 2009/128/CE).",
+      "es-ES": "Ley de Protección Vegetal (Pflanzenschutzgesetz § 18), Reglamento de Tráfico Aéreo (LuftVO § 21h) y Prescripción BVL NZ184 que transponen la Directiva 2009/128/CE.",
+      "it-IT": "Legge sulla Protezione delle Piante (Pflanzenschutzgesetz § 18), Regolamento Aeronautico (LuftVO § 21h) e Prescrizione BVL NZ184 di recepimento della Direttiva 2009/128/CE.",
+      "fr-FR": "Loi sur la Protection des Végétaux (Pflanzenschutzgesetz § 18), Règlement Aérien (LuftVO § 21h) et Prescription BVL NZ184 transposant la Directive 2009/128/CE.",
+      "nl-BE": "Wet op de Gewasbescherming (Pflanzenschutzgesetz § 18), Luchtvaartverordening (LuftVO § 21h) en BVL-voorschrift NZ184 tot omzetting van Richtlijn 2009/128/EG.",
+      "pl-PL": "Ustawa o Ochronie Roślin (Pflanzenschutzgesetz § 18), Rozporządzenie Lotnicze (LuftVO § 21h) oraz Przepis BVL NZ184 wdrażające Dyrektywę 2009/128/WE.",
+      "el-CY": "Νόμος περί Προστασίας Φυτών (Pflanzenschutzgesetz § 18), Κανονισμός Αεροπορίας (LuftVO § 21h) και Προδιαγραφή BVL NZ184 ενσωμάτωσης της Οδηγίας 2009/128/ΕΚ.",
+      "cs-CZ": "Zákon o ochraně rostlin (Pflanzenschutzgesetz § 18), letecké nařízení (LuftVO § 21h) a předpis BVL NZ184 provádějící směrnici 2009/128/ES."
+    },
+    "eligibleScenarios": {
+      "en-GB": "General aerial ban; derogations limited to steep-slope viticulture (Steillagenweinbau >=30% slope) and specific forestry canopies.",
+      "pt-PT": "Proibição aérea geral; derrogações limitadas à viticultura de encosta íngreme (Steillagenweinbau >=30% declive) e copas florestais específicas.",
+      "es-ES": "Prohibición aérea general; excepciones limitadas a la viticultura en pendiente pronunciada (Steillagenweinbau >=30 % de pendiente) y masas forestales específicas.",
+      "it-IT": "Divieto aereo generale; deroghe limitate alla viticoltura su pendii ripidi (Steillagenweinbau pendenza >=30%) e a specifiche coperture forestali.",
+      "fr-FR": "Interdiction aérienne générale ; dérogations limitées à la viticulture en forte pente (Steillagenweinbau pente >=30 %) et à certains couverts forestiers spécifiques.",
+      "nl-BE": "Algemeen luchtverbod; afwijkingen beperkt tot wijnbouw op steile hellingen (Steillagenweinbau >=30% helling) en specifieke boskronen.",
+      "pl-PL": "Ogólny zakaz oprysków lotniczych; odstępstwa ograniczone do uprawy winorośli na stromych zboczach (Steillagenweinbau nachylenie >=30%) oraz wybranych koron drzew leśnych.",
+      "el-CY": "Γενική απαγόρευση εναέριου ψεκασμού· παρεκκλίσεις περιορισμένες στην αμπελουργία απότομων κλίσεων (Steillagenweinbau κλίση >=30%) και σε ειδικές δασικές κόμες.",
+      "cs-CZ": "Obecný zákaz leteckého postřiku; výjimky omezeny na vinohradnictví na strmých svazích (Steillagenweinbau sklon >=30 %) a vybrané lesní porosty."
+    },
+    "authorisedPpps": {
+      "en-GB": "Restricted to fungicides specifically approved by BVL with prescription NZ184 and linked to drone/nozzle models listed in the official JKI DAPS database.",
+      "pt-PT": "Restrito a fungicidas expressamente aprovados pelo BVL com prescrição NZ184 e vinculados a modelos de drone/bicos inscritos na base oficial JKI DAPS.",
+      "es-ES": "Limitado a fungicidas aprobados específicamente por BVL con prescripción NZ184 y vinculados a modelos de dron y boquillas inscritos en la base oficial JKI DAPS.",
+      "it-IT": "Limitato ai fungicidi specificamente approvati dal BVL con prescrizione NZ184 e abbinati a modelli di droni e ugelli iscritti nella banca dati ufficiale JKI DAPS.",
+      "fr-FR": "Limité aux fongicides spécifiquement approuvés par le BVL avec la prescription NZ184 et associés aux modèles de drones/buses inscrits dans la base officielle JKI DAPS.",
+      "nl-BE": "Beperkt tot fungiciden die specifiek door BVL zijn goedgekeurd met voorschrift NZ184 en gekoppeld aan drone-/dopmodellen in de officiële JKI DAPS-databank.",
+      "pl-PL": "Ograniczone do fungicydów zatwierdzonych specjalnie przez BVL z przepisem NZ184 i powiązanych z modelami dronów/rozpylaczy wpisanymi do oficjalnej bazy JKI DAPS.",
+      "el-CY": "Περιορίζεται σε μυκητοκτόνα ειδικά εγκεκριμένα από το BVL με την προδιαγραφή NZ184 και συνδεδεμένα με μοντέλα drone/ακροφυσίων της επίσημης βάσης δεδομένων JKI DAPS.",
+      "cs-CZ": "Omezeno na fungicidy výslovně schválené úřadem BVL s předpisem NZ184 a vázané na modely dronů/trysek zapsané v oficiální databázi JKI DAPS."
+    },
+    "aviationRequirements": {
+      "en-GB": "LBA / Federal State (Länder) Specific Category Operational Authorisation (Reg. (EU) 2019/947 · SORA 2.5), operator registration, insurance, and dipul geo-zones.",
+      "pt-PT": "Autorização Operacional LBA / Estados Federados (Länder) em Categoria Específica (Reg. (UE) 2019/947 · SORA 2.5), registo de operador, seguro e zonas dipul.",
+      "es-ES": "Autorización Operacional de LBA / Estados Federados (Länder) en Categoría Específica (Reg. (UE) 2019/947 · SORA 2.5), registro de operador, seguro y geozonas dipul.",
+      "it-IT": "Autorizzazione Operativa LBA / Stati Federati (Länder) in Categoria Specifica (Reg. (UE) 2019/947 · SORA 2.5), registrazione operatore, assicurazione e geozone dipul.",
+      "fr-FR": "Autorisation Opérationnelle LBA / États fédérés (Länder) en Catégorie Spécifique (Règ. (UE) 2019/947 · SORA 2.5), enregistrement d'exploitant, assurance et zones géographiques dipul.",
+      "nl-BE": "Operationele Vergunning van LBA / deelstaten (Länder) in de Specifieke Categorie (Verordening (EU) 2019/947 · SORA 2.5), exploitantenregistratie, verzekering en dipul-geozones.",
+      "pl-PL": "Zezwolenie Operacyjne LBA / krajów związkowych (Länder) w Kategorii Szczególnej (Rozp. (UE) 2019/947 · SORA 2.5), rejestracja operatora, ubezpieczenie i strefy geograficzne dipul.",
+      "el-CY": "Επιχειρησιακή Άδεια LBA / Ομόσπονδων Κρατιδίων (Länder) στην Ειδική Κατηγορία (Καν. (ΕΕ) 2019/947 · SORA 2.5), εγγραφή εκμεταλλευτή, ασφάλιση και γεωγραφικές ζώνες dipul.",
+      "cs-CZ": "Provozní povolení LBA / spolkových zemí (Länder) ve specifické kategorii (nařízení (EU) 2019/947 · SORA 2.5), registrace provozovatele, pojištění a zeměpisné zóny dipul."
+    },
+    "applicatorRequirements": {
+      "en-GB": "Specific Category remote pilot competency, plant protection competence certificate (Sachkundenachweis), JKI-listed drone/nozzle setup, and visual observer.",
+      "pt-PT": "Competência de piloto remoto em Categoria Específica, certificado de habilitação fitossanitária (Sachkundenachweis), drone/bicos inscritos no JKI e observador visual.",
+      "es-ES": "Competencia de piloto a distancia en Categoría Específica, certificado de competencia fitosanitaria (Sachkundenachweis), configuración dron/boquillas inscrita en JKI y observador visual.",
+      "it-IT": "Competenza di pilota remoto in Categoria Specifica, attestato di competenza fitosanitaria (Sachkundenachweis), configurazione drone/ugelli iscritta al JKI e osservatore visivo.",
+      "fr-FR": "Compétence de pilote à distance en Catégorie Spécifique, certificat de compétence phytosanitaire (Sachkundenachweis), configuration drone/buses inscrite au JKI et observateur visuel.",
+      "nl-BE": "Bekwaamheid als piloot op afstand in de Specifieke Categorie, bekwaamheidscertificaat gewasbescherming (Sachkundenachweis), door JKI geregistreerde drone-/dopconfiguratie en visuele waarnemer.",
+      "pl-PL": "Kompetencje pilota zdalnego w Kategorii Szczególnej, świadectwo kwalifikacji w zakresie ochrony roślin (Sachkundenachweis), konfiguracja drona/rozpylaczy wpisana do wykazu JKI oraz obserwator wzrokowy.",
+      "el-CY": "Ικανότητα χειριστή εξ αποστάσεως στην Ειδική Κατηγορία, πιστοποιητικό επάρκειας φυτοπροστασίας (Sachkundenachweis), διάταξη drone/ακροφυσίων καταχωρισμένη στο JKI και οπτικός παρατηρητής.",
+      "cs-CZ": "Způsobilost dálkově řídícího pilota ve specifické kategorii, osvědčení odborné způsobilosti v ochraně rostlin (Sachkundenachweis), sestava dronu/trysek zapsaná v JKI a vizuální pozorovatel."
+    },
+    "prerequisiteRules": {
+      "commercialAllowed": true,
+      "derogationPathExists": true,
+      "requiresPppAerialLabel": true
+    },
+    "officialUrls": {
+      "phytosanitaryAuthorityName": "BVL / JKI",
+      "phytosanitaryPortalUrl": "https://www.bvl.bund.de/SharedDocs/Fachmeldungen/04_pflanzenschutzmittel/2021/2021_05_26_Fa_Drohnen.html",
+      "aviationAuthorityName": "LBA / dipul",
+      "aviationPortalUrl": "https://www.lba.de/DE/Drohnen/Drohnen_node.html",
+      "geoZonesPortalUrl": "https://www.dipul.de/",
+      "nationalLegislationUrl": "https://www.gesetze-im-internet.de/pflschg_2012/__18.html"
+    },
+    "lastVerifiedDate": "2026-12-12",
+    "verificationStatus": "verified"
+  },
+  {
+    "countryCode": "CH",
+    "isoNameEnGb": "Switzerland",
+    "scopeGroup": "benchmark",
+    "displayName": {
+      "en-GB": "CH · Switzerland",
+      "pt-PT": "CH · Suíça",
+      "es-ES": "CH · Suiza",
+      "it-IT": "CH · Svizzera",
+      "fr-FR": "CH · Suisse",
+      "nl-BE": "CH · Zwitserland",
+      "pl-PL": "CH · Szwajcaria",
+      "el-CY": "CH · Ελβετία",
+      "cs-CZ": "CH · Švýcarsko"
+    },
+    "regimeStatus": "structured",
+    "statusLabel": {
+      "en-GB": "Operational Type-Approval Framework",
+      "pt-PT": "Quadro Operacional Homologado",
+      "es-ES": "Marco Operacional con Homologación de Tipo",
+      "it-IT": "Quadro Operativo con Omologazione di Tipo",
+      "fr-FR": "Cadre Opérationnel d'Homologation de Type",
+      "nl-BE": "Operationeel Kader met Typegoedkeuring",
+      "pl-PL": "Operacyjne Ramy Homologacji Typu",
+      "el-CY": "Επιχειρησιακό Πλαίσιο Έγκρισης Τύπου",
+      "cs-CZ": "Provozní rámec typového schválení"
+    },
+    "legalBasis": {
+      "en-GB": "Plant Protection Products Ordinance (OPPh / PSMV), Direct Payments Ordinance (OPD), and FOCA/BAZL Directive SPRAY (non-EU European benchmark since 2019).",
+      "pt-PT": "Ordenança sobre Produtos Fitofarmacêuticos (OPPh / PSMV), Ordenança Pagamentos Diretos (OPD) e Diretiva FOCA/BAZL SPRAY (referência europeia não-UE desde 2019).",
+      "es-ES": "Ordenanza sobre Productos Fitosanitarios (OPPh / PSMV), Ordenanza sobre Pagos Directos (OPD) y Directiva FOCA/BAZL SPRAY (referencia europea extracomunitaria desde 2019).",
+      "it-IT": "Ordinanza sui Prodotti Fitosanitari (OPPh / PSMV), Ordinanza sui Pagamenti Diretti (OPD) e Direttiva FOCA/BAZL SPRAY (riferimento europeo extra-UE dal 2019).",
+      "fr-FR": "Ordonnance sur les Produits Phytosanitaires (OPPh / PSMV), Ordonnance sur les Paiements Directs (OPD) et Directive FOCA/BAZL SPRAY (référence européenne hors UE depuis 2019).",
+      "nl-BE": "Verordening Gewasbeschermingsmiddelen (OPPh / PSMV), Verordening Rechtstreekse Betalingen (OPD) en Richtlijn FOCA/BAZL SPRAY (niet-EU Europese referentie sinds 2019).",
+      "pl-PL": "Rozporządzenie o Środkach Ochrony Roślin (OPPh / PSMV), Rozporządzenie o Płatnościach Bezpośrednich (OPD) oraz Dyrektywa FOCA/BAZL SPRAY (europejski punkt odniesienia spoza UE od 2019 r.).",
+      "el-CY": "Διάταγμα περί Φυτοπροστατευτικών Προϊόντων (OPPh / PSMV), Διάταγμα Άμεσων Ενισχύσεων (OPD) και Οδηγία FOCA/BAZL SPRAY (ευρωπαϊκό σημείο αναφοράς εκτός ΕΕ από το 2019).",
+      "cs-CZ": "Nařízení o přípravcích na ochranu rostlin (OPPh / PSMV), nařízení o přímých platbách (OPD) a směrnice FOCA/BAZL SPRAY (mimounijní evropský referenční rámec od roku 2019)."
+    },
+    "eligibleScenarios": {
+      "en-GB": "Commercially operational across steep-slope vineyards, orchards, and arable crops using Agroscope-certified spraying UAS models (plus cantonal local-notice rules).",
+      "pt-PT": "Operacional comercialmente em vinhas de encosta, pomares e culturas arvenses com modelos de drones certificados pela Agroscope (com regras cantonais de notificação).",
+      "es-ES": "Operativo comercialmente en viñedos en pendiente pronunciada, frutales y cultivos herbáceos utilizando modelos UAS de pulverización certificados por Agroscope (con normas cantonales de aviso local).",
+      "it-IT": "Operativo commercialmente in vigneti su pendii ripidi, frutteti e colture seminative con modelli UAS da irrorazione certificati da Agroscope (oltre alle norme cantonali di preavviso locale).",
+      "fr-FR": "Opérationnel à titre commercial dans les vignobles en forte pente, les vergers et les grandes cultures au moyen de modèles d'UAS de pulvérisation certifiés par Agroscope (avec règles cantonales d'avis local).",
+      "nl-BE": "Commercieel operationeel in wijngaarden op steile hellingen, boomgaarden en akkerbouwgewassen met door Agroscope gecertificeerde spuit-UAS-modellen (plus kantonale lokale meldingsregels).",
+      "pl-PL": "Komercyjnie funkcjonujący w winnicach na stromych zboczach, sadach i uprawach polowych z wykorzystaniem modeli UAS certyfikowanych przez Agroscope (z kantonalnymi zasadami powiadamiania lokalnego).",
+      "el-CY": "Επιχειρησιακό σε εμπορική βάση σε αμπελώνες απότομων κλίσεων, οπωρώνες και αροτραίες καλλιέργειες με μοντέλα ψεκαστικών UAS πιστοποιημένα από την Agroscope (συν καντονιακούς κανόνες τοπικής ειδοποίησης).",
+      "cs-CZ": "Komerčně v provozu ve vinicích na strmých svazích, v sadech a na polních plodinách při použití postřikových UAS modelů certifikovaných organizací Agroscope (plus kantonální pravidla místního hlášení)."
+    },
+    "authorisedPpps": {
+      "en-GB": "All ground-authorised PPPs approved for the target crop may be applied with certified drones in vineyards and orchards, subject to label and buffer rules.",
+      "pt-PT": "Todos os produtos fitofarmacêuticos terrestres autorizados para a cultura-alvo podem ser aplicados por drones homologados em vinha e pomar, salvo restrições de rótulo.",
+      "es-ES": "Todos los productos fitosanitarios autorizados para aplicación terrestre en el cultivo objetivo pueden aplicarse con drones certificados en viñedos y frutales, sujetos a las normas de etiqueta y bandas de seguridad.",
+      "it-IT": "Tutti i prodotti fitosanitari autorizzati a terra per la coltura bersaglio possono essere applicati con droni certificati in vigneti e frutteti, nel rispetto di etichetta e fasce di rispetto.",
+      "fr-FR": "Tous les produits phytopharmaceutiques homologués au sol pour la culture cible peuvent être appliqués par drones certifiés en viticulture et arboriculture, sous réserve des règles d'étiquetage et de zones non traitées (ZNT).",
+      "nl-BE": "Alle voor grondtoepassing toegelaten gewasbeschermingsmiddelen voor het doelgewas mogen met gecertificeerde drones worden toegepast in wijngaarden en boomgaarden, behoudens etiket- en bufferregels.",
+      "pl-PL": "Wszystkie środki ochrony roślin dopuszczone do aplikacji naziemnej w danej uprawie mogą być stosowane certyfikowanymi dronami w winnicach i sadach, z zastrzeżeniem zapisów etykiety i stref buforowych.",
+      "el-CY": "Όλα τα εγκεκριμένα για επίγεια χρήση φυτοπροστατευτικά προϊόντα για τη στοχευόμενη καλλιέργεια μπορούν να εφαρμόζονται με πιστοποιημένα drones σε αμπελώνες και οπωρώνες, υπό τους όρους της ετικέτας και των ζωνών ανάσχεσης.",
+      "cs-CZ": "Všechny přípravky schválené pro pozemní aplikaci v cílové plodině lze aplikovat certifikovanými drony ve vinicích a sadech při dodržení podmínek etikety a ochranných pásem."
+    },
+    "aviationRequirements": {
+      "en-GB": "FOCA / BAZL Specific Category Operational Authorisation (EASA-aligned SORA framework), UAS operator registration, insurance, and Swiss geo-zones.",
+      "pt-PT": "Autorização Operacional FOCA / BAZL em Categoria Específica (quadro SORA alinhado com a EASA), registo de operador UAS, seguro e zonas geográficas suíças.",
+      "es-ES": "Autorización Operacional de FOCA / BAZL en Categoría Específica (marco SORA alineado con EASA), registro de operador UAS, seguro y geozonas suizas.",
+      "it-IT": "Autorizzazione Operativa FOCA / BAZL in Categoria Specifica (quadro SORA allineato all'EASA), registrazione operatore UAS, assicurazione e geozone svizzere.",
+      "fr-FR": "Autorisation Opérationnelle FOCA / BAZL en Catégorie Spécifique (cadre SORA aligné sur l'EASA), enregistrement d'exploitant UAS, assurance et zones géographiques suisses.",
+      "nl-BE": "Operationele Vergunning van FOCA / BAZL in de Specifieke Categorie (op EASA afgestemd SORA-kader), UAS-exploitantenregistratie, verzekering en Zwitserse geozones.",
+      "pl-PL": "Zezwolenie Operacyjne FOCA / BAZL w Kategorii Szczególnej (ramy SORA zharmonizowane z EASA), rejestracja operatora UAS, ubezpieczenie i szwajcarskie strefy geograficzne.",
+      "el-CY": "Επιχειρησιακή Άδεια FOCA / BAZL στην Ειδική Κατηγορία (πλαίσιο SORA ευθυγραμμισμένο με την EASA), εγγραφή εκμεταλλευτή UAS, ασφάλιση και ελβετικές γεωγραφικές ζώνες.",
+      "cs-CZ": "Provozní povolení FOCA / BAZL ve specifické kategorii (rámec SORA sladěný s EASA), registrace provozovatele UAS, pojištění a švýcarské zeměpisné zóny."
+    },
+    "applicatorRequirements": {
+      "en-GB": "Specific Category remote pilot competency, Swiss pesticide application permit, Agroscope drift/downwash type-approval, and mandatory 3-year equipment inspection.",
+      "pt-PT": "Competência de piloto remoto em Categoria Específica, licença suíça de aplicador de PF, homologação Agroscope de deriva/downwash e inspeção periódica a cada 3 anos.",
+      "es-ES": "Competencia de piloto a distancia en Categoría Específica, permiso suizo de aplicación de plaguicidas, homologación de tipo Agroscope sobre deriva y downwash, e inspección obligatoria de equipos cada 3 años.",
+      "it-IT": "Competenza di pilota remoto in Categoria Specifica, autorizzazione svizzera all'uso dei prodotti fitosanitari, omologazione di tipo Agroscope su deriva/downwash e controllo obbligatorio triennale delle attrezzature.",
+      "fr-FR": "Compétence de pilote à distance en Catégorie Spécifique, permis suisse d'emploi des produits phytosanitaires, homologation de type Agroscope dérive/downwash et contrôle triennal obligatoire du matériel.",
+      "nl-BE": "Bekwaamheid als piloot op afstand in de Specifieke Categorie, Zwitserse spuitlicentie, Agroscope-typegoedkeuring voor drift/downwash en verplichte driejaarlijkse apparatuurkeuring.",
+      "pl-PL": "Kompetencje pilota zdalnego w Kategorii Szczególnej, szwajcarskie zezwolenie na stosowanie pestycydów, homologacja typu Agroscope w zakresie znoszenia i strumienia zaśmigłowego oraz obowiązkowy przegląd sprzętu co 3 lata.",
+      "el-CY": "Ικανότητα χειριστή εξ αποστάσεως στην Ειδική Κατηγορία, ελβετική άδεια εφαρμογής φυτοπροστατευτικών, έγκριση τύπου Agroscope για διασπορά/καθοδική ροή και υποχρεωτική τριετής επιθεώρηση εξοπλισμού.",
+      "cs-CZ": "Způsobilost dálkově řídícího pilota ve specifické kategorii, švýcarské povolení k aplikaci přípravků, typové schválení Agroscope pro úlet a sestupný proud a povinná tříletá kontrola zařízení."
+    },
+    "prerequisiteRules": {
+      "commercialAllowed": true,
+      "derogationPathExists": true,
+      "requiresPppAerialLabel": false
+    },
+    "officialUrls": {
+      "phytosanitaryAuthorityName": "FOAG (BLW) / Agroscope",
+      "phytosanitaryPortalUrl": "https://www.blw.admin.ch/en/plant-protection-products",
+      "aviationAuthorityName": "FOCA (BAZL)",
+      "aviationPortalUrl": "https://www.bazl.admin.ch/en/spray-en",
+      "geoZonesPortalUrl": "https://map.geo.admin.ch/",
+      "nationalLegislationUrl": "https://www.fedlex.admin.ch/"
+    },
+    "lastVerifiedDate": "2026-12-12",
+    "verificationStatus": "verified"
+  }
+]

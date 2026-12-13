@@ -1,0 +1,8 @@
+{
+  "name": "RENOVATE Drone Spraying Hub",
+  "description": "EU Law, Omnibus X Compliance, EASA SORA 2.5, and Precision Viticulture Drone Spraying Hub for the Horizon Europe RENOVATE Consortium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

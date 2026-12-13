@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "proj-efsa-oecd",
+    "category": "efsa_oecd",
+    "shortName": "EFSA · OECD",
+    "period": "2021–2022",
+    "entityRole": "scientific_body",
+    "entityName": "European Food Safety Authority (EFSA) & OECD Drone Subgroup",
+    "title": {
+      "en-GB": "Scientific Assessment of Unmanned Aerial Spraying Systems & Regulatory Data Gaps",
+      "pt-PT": "Avaliação Científica de Sistemas de Pulverização Aérea Não Tripulados & Lacunas de Dados",
+      "es-ES": "Evaluación Científica de Sistemas de Pulverización Aérea No Tripulados y Lagunas de Datos Reglamentarios",
+      "it-IT": "Valutazione Scientifica dei Sistemi Aerei a Pilotaggio Remoto per Irrorazione e Lacune nei Dati Normativi",
+      "fr-FR": "Évaluation Scientifique des Systèmes Aériens sans Pilote de Pulvérisation et Lacunes Réglementaires",
+      "nl-BE": "Wetenschappelijke Beoordeling van Onbemande Luchtspuitsystemen & Lacunes in Regelgevende Gegevens",
+      "pl-PL": "Ocena Naukowa Bezzałogowych Powietrznych Systemów Opryskiwania i Luki w Danych Regulacyjnych",
+      "el-CY": "Επιστημονική Αξιολόγηση Μη Επανδρωμένων Εναέριων Συστημάτων Ψεκασμού & Κενά Κανονιστικών Δεδομένων",
+      "cs-CZ": "Vědecké posouzení bezpilotních leteckých postřikových systémů a mezery v regulačních údajích"
+    },
+    "focus": {
+      "en-GB": "Environmental Risk Assessment, Operator Exposure & Spray Drift Models",
+      "pt-PT": "Avaliação de Risco Ambiental, Exposição do Operador & Modelos de Deriva",
+      "es-ES": "Evaluación de Riesgo Ambiental, Exposición del Operador y Modelos de Deriva",
+      "it-IT": "Valutazione del Rischio Ambientale, Esposizione dell'Operatore e Modelli di Deriva",
+      "fr-FR": "Évaluation des Risques Environnementaux, Exposition de l'Opérateur et Modèles de Dérive",
+      "nl-BE": "Milieurisicobeoordeling, Blootstelling van de Gebruiker & Driftmodellen",
+      "pl-PL": "Ocena Ryzyka Środowiskowego, Narażenie Operatora i Modele Znoszenia Cieczy",
+      "el-CY": "Αξιολόγηση Περιβαλλοντικού Κινδύνου, Έκθεση Χειριστή & Μοντέλα Διασποράς",
+      "cs-CZ": "Hodnocení environmentálních rizik, expozice obsluhy a modely úletu postřiku"
+    },
+    "crops": {
+      "en-GB": "All Agricultural & Horticultural Crops (EU Risk Framework)",
+      "pt-PT": "Todas as Culturas Agrícolas e Hortícolas (Quadro de Risco UE)",
+      "es-ES": "Todos los Cultivos Agrícolas y Hortícolas (Marco de Riesgo de la UE)",
+      "it-IT": "Tutte le Colture Agricole e Orticole (Quadro di Rischio UE)",
+      "fr-FR": "Toutes les Cultures Agricoles et Horticoles (Cadre d'Évaluation des Risques UE)",
+      "nl-BE": "Alle Land- en Tuinbouwgewassen (EU-Risicokader)",
+      "pl-PL": "Wszystkie Uprawy Rolnicze i Ogrodnicze (Unijne Ramy Oceny Ryzyka)",
+      "el-CY": "Όλες οι Γεωργικές και Κηπευτικές Καλλιέργειες (Πλαίσιο Κινδύνου ΕΕ)",
+      "cs-CZ": "Všechny zemědělské a zahradnické plodiny (rámec hodnocení rizik EU)"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Current EU pesticide exposure and drift models (EFSA Journal 2022) were calibrated for ground sprayers and manned aircraft, lacking harmonised UAS rotor-downwash drift curves across crop canopies.",
+        "pt-PT": "Os atuais modelos europeus de exposição e deriva (EFSA Journal 2022) foram calibrados para pulverizadores terrestres e aeronaves tripuladas, faltando curvas harmonizadas de deriva para UAS.",
+        "es-ES": "Los actuales modelos europeos de exposición y deriva de plaguicidas (EFSA Journal 2022) se calibraron para pulverizadores terrestres y aeronaves tripuladas, careciendo de curvas armonizadas de deriva inducida por el flujo descendente de los rotores de UAS en cubiertas vegetales.",
+        "it-IT": "Gli attuali modelli UE di esposizione e deriva dei pesticidi (EFSA Journal 2022) sono stati calibrati per irroratrici terrestri e aeromobili con pilota, risultando privi di curve armonizzate di deriva da downwash dei rotori UAS sulle chiome colturali.",
+        "fr-FR": "Les modèles européens actuels d'exposition aux pesticides et de dérive (EFSA Journal 2022) ont été calibrés pour des pulvérisateurs terrestres et des aéronefs habités, sans courbes harmonisées de dérive liée au flux descendant des rotors d'UAS sur les couverts végétaux.",
+        "nl-BE": "De huidige EU-modellen voor blootstelling aan gewasbeschermingsmiddelen en drift (EFSA Journal 2022) zijn gekalibreerd voor veldspuiten en bemande luchtvaartuigen, waardoor geharmoniseerde driftcurves voor rotordownwash van UAS boven gewasbladerdaken ontbreken.",
+        "pl-PL": "Obecne unijne modele narażenia na pestycydy i znoszenia (EFSA Journal 2022) skalibrowano dla opryskiwaczy naziemnych oraz statków powietrznych załogowych i brakuje w nich zharmonizowanych krzywych znoszenia wywołanego strumieniem zaśmigłowym UAS nad łanem.",
+        "el-CY": "Τα ισχύοντα ενωσιακά μοντέλα έκθεσης και διασποράς φυτοπροστατευτικών προϊόντων (EFSA Journal 2022) βαθμονομήθηκαν για επίγειους ψεκαστήρες και επανδρωμένα αεροσκάφη, χωρίς εναρμονισμένες καμπύλες διασποράς από καθοδικό ρεύμα στροφείων UAS σε κόμες καλλιεργειών.",
+        "cs-CZ": "Stávající modely EU pro expozici pesticidům a úlet postřiku (EFSA Journal 2022) byly kalibrovány pro pozemní postřikovače a pilotovaná letadla a postrádají harmonizované křivky úletu způsobeného sestupným prouděním rotorů UAS v porostech."
+      },
+      {
+        "en-GB": "OECD Series on Pesticides No. 105 recommends multi-site field trials, standardised nozzle/droplet protocols, and harmonised environmental fate data to support regulatory evaluations.",
+        "pt-PT": "A Série sobre Pesticidas n.º 105 da OCDE recomenda ensaios multi-local, protocolos normalizados de bicos/gotas e dados harmonizados de destino ambiental para apoiar a avaliação regulamentar.",
+        "es-ES": "La Serie sobre Plaguicidas n.º 105 de la OECD recomienda ensayos de campo en múltiples emplazamientos, protocolos normalizados de boquillas y gotas, y datos armonizados de destino ambiental para respaldar las evaluaciones reglamentarias.",
+        "it-IT": "La Serie sui Pesticidi n. 105 dell'OECD raccomanda prove in campo multi-sito, protocolli standardizzati per ugelli e gocce e dati armonizzati sul destino ambientale a supporto delle valutazioni normative.",
+        "fr-FR": "La Série sur les Pesticides n° 105 de l'OECD recommande des essais au champ multi-sites, des protocoles normalisés relatifs aux buses et aux gouttelettes ainsi que des données harmonisées sur le devenir environnemental afin d'étayer les évaluations réglementaires.",
+        "nl-BE": "OECD Series on Pesticides nr. 105 beveelt veldproeven op meerdere locaties, gestandaardiseerde dop- en druppelprotocollen en geharmoniseerde gegevens over het gedrag in het milieu aan ter ondersteuning van regelgevende beoordelingen.",
+        "pl-PL": "Seria OECD dotycząca pestycydów nr 105 zaleca wielostanowiskowe badania polowe, znormalizowane protokoły dotyczące rozpylaczy i kropel oraz zharmonizowane dane o losach w środowisku na potrzeby ocen regulacyjnych.",
+        "el-CY": "Η Σειρά OECD για τα Φυτοφάρμακα αρ. 105 συνιστά πολυτοπικές δοκιμές πεδίου, τυποποιημένα πρωτόκολλα ακροφυσίων/σταγονιδίων και εναρμονισμένα δεδομένα περιβαλλοντικής τύχης για την υποστήριξη κανονιστικών αξιολογήσεων.",
+        "cs-CZ": "Publikace OECD Series on Pesticides č. 105 doporučuje polní pokusy na více lokalitách, standardizované protokoly pro trysky a kapky a harmonizovaná data o osudu v životním prostředí na podporu regulačních hodnocení."
+      }
+    ],
+    "doiOrUrl": "https://www.efsa.europa.eu/en/efsajournal/pub/7032",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-iso-23117",
+    "category": "iso_standard",
+    "shortName": "ISO 23117-1/-2",
+    "period": "2023–2025",
+    "entityRole": "standard_body",
+    "entityName": "ISO/TC 23/SC 6/WG 25 (International Organization for Standardization)",
+    "title": {
+      "en-GB": "Environmental Requirements & Field Test Methods for Unmanned Aerial Spraying Systems",
+      "pt-PT": "Requisitos Ambientais & Métodos de Ensaio em Campo para Sistemas de Pulverização UAS",
+      "es-ES": "Requisitos Ambientales y Métodos de Ensayo en Campo para Sistemas de Pulverización Aérea No Tripulados",
+      "it-IT": "Requisiti Ambientali e Metodi di Prova in Campo per Sistemi Aerei a Pilotaggio Remoto per Irrorazione",
+      "fr-FR": "Exigences Environnementales et Méthodes d'Essai au Champ pour les Systèmes Aériens sans Pilote de Pulvérisation",
+      "nl-BE": "Milieu-eisen & Veldtestmethoden voor Onbemande Luchtspuitsystemen",
+      "pl-PL": "Wymagania Środowiskowe i Metody Badań Polowych dla Bezzałogowych Powietrznych Systemów Opryskiwania",
+      "el-CY": "Περιβαλλοντικές Απαιτήσεις & Μέθοδοι Δοκιμών Πεδίου για Μη Επανδρωμένα Εναέρια Συστήματα Ψεκασμού",
+      "cs-CZ": "Environmentální požadavky a metody polních zkoušek bezpilotních leteckých postřikových systémů"
+    },
+    "focus": {
+      "en-GB": "Standardised Spray Drift & Swath Deposition Measurement Protocols",
+      "pt-PT": "Protocolos Normalizados de Medição de Deriva & Uniformidade de Deposição",
+      "es-ES": "Protocolos Normalizados de Medición de Deriva y Uniformidad de Deposición en Franja",
+      "it-IT": "Protocolli Standardizzati per la Misurazione della Deriva e dell'Uniformità di Deposizione",
+      "fr-FR": "Protocoles Normalisés de Mesure de la Dérive et de l'Uniformité de Dépôt sur la Largeur de Travail",
+      "nl-BE": "Gestandaardiseerde Meetprotocollen voor Spuitdrift & Werkbreedte-afzetting",
+      "pl-PL": "Znormalizowane Protokoły Pomiaru Znoszenia i Równomierności Naniesienia w Pasie Roboczym",
+      "el-CY": "Τυποποιημένα Πρωτόκολλα Μέτρησης Διασποράς & Ομοιομορφίας Απόθεσης Ζώνης",
+      "cs-CZ": "Standardizované protokoly měření úletu postřiku a rovnoměrnosti depozice v záběru"
+    },
+    "crops": {
+      "en-GB": "All Crops (Equipment & Field Testing Standard)",
+      "pt-PT": "Todas as Culturas (Norma de Equipamento & Ensaio em Campo)",
+      "es-ES": "Todos los Cultivos (Norma de Equipos y Ensayos en Campo)",
+      "it-IT": "Tutte le Colture (Norma su Attrezzature e Prove in Campo)",
+      "fr-FR": "Toutes les Cultures (Norme relative aux Équipements et Essais au Champ)",
+      "nl-BE": "Alle Gewassen (Norm voor Apparatuur & Veldtests)",
+      "pl-PL": "Wszystkie Uprawy (Norma dla Sprzętu i Badań Polowych)",
+      "el-CY": "Όλες οι Καλλιέργειες (Πρότυπο Εξοπλισμού & Δοκιμών Πεδίου)",
+      "cs-CZ": "Všechny plodiny (norma pro zařízení a polní zkoušky)"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Objective: Establishes internationally harmonised environmental design requirements and field test protocols specifically engineered for Unmanned Aerial Spraying Systems (UASS) to support regulatory evaluation and equipment approval.",
+        "pt-PT": "Objetivo: Estabelece requisitos ambientais de conceção e protocolos de ensaio em campo harmonizados internacionalmente para Sistemas de Pulverização Aérea Não Tripulados (UASS), apoiando a avaliação regulamentar e a homologação.",
+        "es-ES": "Objetivo: Establece requisitos ambientales de diseño y protocolos de ensayo en campo armonizados internacionalmente para los Sistemas de Pulverización Aérea No Tripulados (UASS) con el fin de respaldar la evaluación reglamentaria y la homologación de equipos.",
+        "it-IT": "Obiettivo: Stabilisce requisiti ambientali di progettazione e protocolli di prova in campo armonizzati a livello internazionale, specificamente concepiti per i Sistemi Aerei a Pilotaggio Remoto per Irrorazione (UASS) a supporto della valutazione normativa e dell'omologazione.",
+        "fr-FR": "Objectif : Établit des exigences environnementales de conception et des protocoles d'essai au champ harmonisés au niveau international, spécifiquement conçus pour les systèmes aériens sans pilote de pulvérisation (UASS) afin d'appuyer l'évaluation réglementaire et l'homologation des équipements.",
+        "nl-BE": "Doelstelling: Stelt internationaal geharmoniseerde milieuontwerpeisen en veldtestprotocollen vast die specifiek zijn ontwikkeld voor onbemande luchtspuitsystemen (UASS) ter ondersteuning van regelgevende beoordelingen en apparatuurgoedkeuring.",
+        "pl-PL": "Cel: Ustanawia zharmonizowane w skali międzynarodowej wymagania środowiskowe w zakresie projektowania oraz protokoły badań polowych opracowane specjalnie dla bezzałogowych powietrznych systemów opryskiwania (UASS) w celu wsparcia oceny regulacyjnej i homologacji sprzętu.",
+        "el-CY": "Στόχος: Καθορίζει διεθνώς εναρμονισμένες περιβαλλοντικές απαιτήσεις σχεδιασμού και πρωτόκολλα δοκιμών πεδίου ειδικά για Μη Επανδρωμένα Εναέρια Συστήματα Ψεκασμού (UASS), υποστηρίζοντας την κανονιστική αξιολόγηση και την έγκριση εξοπλισμού.",
+        "cs-CZ": "Cíl: Stanovuje mezinárodně harmonizované environmentální konstrukční požadavky a protokoly polních zkoušek speciálně navržené pro bezpilotní letecké postřikové systémy (UASS) na podporu regulačního hodnocení a schvalování zařízení."
+      },
+      {
+        "en-GB": "Tests & Verification: Specifies downwind ground fallout collectors, airborne vertical drift mast measurements, swath deposition uniformity profiling, and strict meteorological boundary conditions (wind speed, temperature, relative humidity) during flight passes.",
+        "pt-PT": "Ensaios e Verificação: Especifica coletores de deposição no solo a sotavento, mastros verticais de deriva aérea, medição da uniformidade transversal da faixa de deposição e limites meteorológicos estritos (vento, temperatura, humidade relativa) durante os voos.",
+        "es-ES": "Ensayos y Verificación: Especifica colectores de deposición en el suelo a sotavento, mediciones en mástiles verticales de deriva aérea, perfiles de uniformidad de deposición en franja y condiciones límite meteorológicas estrictas (velocidad del viento, temperatura y humedad relativa) durante las pasadas de vuelo.",
+        "it-IT": "Test e Verifica: Specifica collettori di deposizione al suolo sottovento, misurazioni su piloni verticali per la deriva aerea, profilatura dell'uniformità di deposizione sulla fascia trattata e rigorose condizioni limite meteorologiche (velocità del vento, temperatura, umidità relativa) durante i passaggi di volo.",
+        "fr-FR": "Essais et Vérification : Spécifie des collecteurs de dépôt au sol sous le vent, des mesures de dérive aérienne sur mâts verticaux, le profilage de l'uniformité de dépôt sur la largeur de travail et des conditions limites météorologiques strictes (vitesse du vent, température, humidité relative) lors des passages en vol.",
+        "nl-BE": "Tests en Verificatie: Specificeert benedenwindse grondafzettingscollectoren, verticale meetmasten voor luchtdrift, profilering van de uniformiteit over de werkbreedte en strikte meteorologische randvoorwaarden (windsnelheid, temperatuur, relatieve luchtvochtigheid) tijdens vluchtpassages.",
+        "pl-PL": "Badania i Weryfikacja: Określa kolektory opadu na grunt po stronie zawietrznej, pomiary znoszenia powietrznego na masztach pionowych, profilowanie równomierności naniesienia w pasie roboczym oraz ścisłe warunki brzegowe meteorologiczne (prędkość wiatru, temperatura, wilgotność względna) podczas przelotów.",
+        "el-CY": "Δοκιμές και Επαλήθευση: Προδιαγράφει συλλέκτες εναπόθεσης στο έδαφος υπήνεμα, μετρήσεις εναέριας διασποράς σε κατακόρυφους ιστούς, αποτύπωση ομοιομορφίας απόθεσης ζώνης και αυστηρές μετεωρολογικές οριακές συνθήκες (ταχύτητα ανέμου, θερμοκρασία, σχετική υγρασία) κατά τις διελεύσεις πτήσης.",
+        "cs-CZ": "Zkoušky a ověřování: Specifikuje závětrné pozemní kolektory spadu, měření úletu v ovzduší na svislých stožárech, profilování rovnoměrnosti depozice v záběru a přísné meteorologické okrajové podmínky (rychlost větru, teplota, relativní vlhkost) během letových přeletů."
+      }
+    ],
+    "doiOrUrl": "https://www.iso.org/standard/74600.html",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-iso-23665",
+    "category": "iso_standard",
+    "shortName": "ISO 23665",
+    "period": "2021",
+    "entityRole": "standard_body",
+    "entityName": "ISO/TC 20/SC 16 (International Organization for Standardization)",
+    "title": {
+      "en-GB": "Training for Personnel Involved in Unmanned Aircraft Systems (UAS) Operations",
+      "pt-PT": "Formação para Pessoal Envolvido em Operações com Sistemas de Aeronaves Não Tripuladas",
+      "es-ES": "Formación para el Personal Implicado en Operaciones con Sistemas de Aeronaves No Tripuladas (UAS)",
+      "it-IT": "Formazione per il Personale Coinvolto nelle Operazioni con Sistemi Aeromobili a Pilotaggio Remoto (UAS)",
+      "fr-FR": "Formation du Personnel Impliqué dans les Opérations de Systèmes d'Aéronefs sans Pilote (UAS)",
+      "nl-BE": "Opleiding voor Personeel Betrokken bij Operaties met Onbemande Luchtvaartuigsystemen (UAS)",
+      "pl-PL": "Szkolenie Personelu Zaangażowanego w Operacje z Użyciem Bezzałogowych Systemów Powietrznych (UAS)",
+      "el-CY": "Εκπαίδευση Προσωπικού που Εμπλέκεται σε Επιχειρήσεις Συστημάτων Μη Επανδρωμένων Αεροσκαφών (UAS)",
+      "cs-CZ": "Výcvik personálu zapojeného do provozu bezpilotních leteckých systémů (UAS)"
+    },
+    "focus": {
+      "en-GB": "Remote Pilot & Operational Support Personnel Competency Framework",
+      "pt-PT": "Quadro de Competências para Pilotos Remotos & Pessoal de Apoio Operacional",
+      "es-ES": "Marco de Competencias para Pilotos a Distancia y Personal de Apoyo Operacional",
+      "it-IT": "Quadro delle Competenze per Piloti Remoti e Personale di Supporto Operativo",
+      "fr-FR": "Cadre de Compétences des Pilotes à Distance et du Personnel de Soutien Opérationnel",
+      "nl-BE": "Competentiekader voor Piloten op Afstand & Operationeel Ondersteunend Personeel",
+      "pl-PL": "Ramy Kompetencji dla Pilotów Bezzałogowych Statków Powietrznych i Personelu Wsparcia Operacyjnego",
+      "el-CY": "Πλαίσιο Ικανοτήτων Χειριστών εξ Αποστάσεως & Προσωπικού Επιχειρησιακής Υποστήριξης",
+      "cs-CZ": "Rámec kompetencí dálkově řídících pilotů a personálu provozní podpory"
+    },
+    "crops": {
+      "en-GB": "All UAS Operational Domains (Including Agricultural Spraying)",
+      "pt-PT": "Todos os Domínios Operacionais UAS (Incluindo Pulverização Agrícola)",
+      "es-ES": "Todos los Dominios Operacionales UAS (Incluida la Pulverización Agrícola)",
+      "it-IT": "Tutti i Domini Operativi UAS (Inclusa l'Irrorazione Agricola)",
+      "fr-FR": "Tous les Domaines Opérationnels UAS (Y Compris la Pulvérisation Agricole)",
+      "nl-BE": "Alle Operationele UAS-Domeinen (Inclusief Agrarische Bespuiting)",
+      "pl-PL": "Wszystkie Domeny Operacyjne UAS (W Tym Opryski Rolnicze)",
+      "el-CY": "Όλοι οι Επιχειρησιακοί Τομείς UAS (Συμπεριλαμβανομένου του Γεωργικού Ψεκασμού)",
+      "cs-CZ": "Všechny provozní oblasti UAS (včetně zemědělského postřikování)"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Objective: Defines structured competency and training standards for remote pilots and operational support personnel involved in professional UAS operations beyond baseline leisure/open-category rules.",
+        "pt-PT": "Objetivo: Define normas estruturadas de competência e formação para pilotos remotos e pessoal de apoio operacional envolvidos em operações profissionais com UAS além das regras base da categoria aberta.",
+        "es-ES": "Objetivo: Define normas estructuradas de competencia y formación para pilotos a distancia y personal de apoyo operacional implicados en operaciones profesionales con UAS más allá de las reglas básicas de la categoría abierta.",
+        "it-IT": "Obiettivo: Definisce standard strutturati di competenza e formazione per piloti remoti e personale di supporto operativo coinvolti in operazioni professionali con UAS al di là delle regole di base della categoria aperta.",
+        "fr-FR": "Objectif : Définit des normes structurées de compétence et de formation pour les pilotes à distance et le personnel de soutien opérationnel intervenant dans des opérations professionnelles d'UAS au-delà des règles de base de la catégorie ouverte.",
+        "nl-BE": "Doelstelling: Bepaalt gestandaardiseerde competentie- en opleidingsnormen voor piloten op afstand en operationeel ondersteunend personeel bij professionele UAS-operaties buiten de basisregels van de open categorie.",
+        "pl-PL": "Cel: Określa ustrukturyzowane normy kompetencji i szkolenia dla pilotów zdalnych oraz personelu wsparcia operacyjnego uczestniczących w profesjonalnych operacjach UAS wykraczających poza podstawowe zasady kategorii otwartej.",
+        "el-CY": "Στόχος: Καθορίζει δομημένα πρότυπα ικανοτήτων και εκπαίδευσης για χειριστές εξ αποστάσεως και προσωπικό επιχειρησιακής υποστήριξης που συμμετέχουν σε επαγγελματικές επιχειρήσεις UAS πέραν των βασικών κανόνων της ανοικτής κατηγορίας.",
+        "cs-CZ": "Cíl: Definuje strukturované standardy způsobilosti a výcviku pro dálkově řídící piloty a personál provozní podpory zapojené do profesionálního provozu UAS nad rámec základních pravidel otevřené kategorie."
+      },
+      {
+        "en-GB": "Tests & Assessment: Specifies theoretical knowledge modules, practical flight-skill assessments, emergency-procedure verification, and operational logbook standards complementing EASA Specific Category authorisations.",
+        "pt-PT": "Ensaios e Avaliação: Especifica módulos de conhecimentos teóricos, provas práticas de perícia de voo, verificação de procedimentos de emergência e requisitos de registo operacional que complementam as autorizações em Categoria Específica EASA.",
+        "es-ES": "Ensayos y Evaluación: Especifica módulos de conocimientos teóricos, evaluaciones prácticas de destreza en vuelo, verificación de procedimientos de emergencia y normas de libro de registro operacional que complementan las autorizaciones en Categoría Específica de la EASA.",
+        "it-IT": "Test e Valutazione: Specifica moduli di conoscenze teoriche, valutazioni pratiche delle capacità di volo, verifica delle procedure di emergenza e standard per i registri operativi a complemento delle autorizzazioni nella Categoria Specifica EASA.",
+        "fr-FR": "Essais et Évaluation : Spécifie des modules de connaissances théoriques, des évaluations pratiques des compétences de vol, la vérification des procédures d'urgence et des exigences relatives au carnet de vol opérationnel complétant les autorisations en catégorie spécifique de l'EASA.",
+        "nl-BE": "Tests en Beoordeling: Specificeert modules voor theoretische kennis, praktijktoetsen voor vliegvaardigheden, verificatie van noodprocedures en normen voor operationele logboeken ter aanvulling van EASA-vergunningen in de specifieke categorie.",
+        "pl-PL": "Badania i Ocena: Określa moduły wiedzy teoretycznej, praktyczną ocenę umiejętności pilotażu, weryfikację procedur awaryjnych oraz standardy dzienników operacyjnych uzupełniające zezwolenia w kategorii szczególnej EASA.",
+        "el-CY": "Δοκιμές και Αξιολόγηση: Προδιαγράφει ενότητες θεωρητικών γνώσεων, πρακτικές αξιολογήσεις πτητικών δεξιοτήτων, επαλήθευση διαδικασιών έκτακτης ανάγκης και πρότυπα επιχειρησιακού ημερολογίου που συμπληρώνουν τις εγκρίσεις της Ειδικής Κατηγορίας EASA.",
+        "cs-CZ": "Zkoušky a hodnocení: Specifikuje moduly teoretických znalostí, praktické posouzení letových dovedností, ověřování nouzových postupů a standardy provozního deníku doplňující oprávnění EASA ve specifické kategorii."
+      }
+    ],
+    "doiOrUrl": "https://www.iso.org/standard/83175.html",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-jki-lfz",
+    "category": "projects",
+    "shortName": "JKI · LFZ (Drohne)",
+    "period": "2021–2029",
+    "entityRole": "coordinator",
+    "entityName": "Julius Kühn-Institut — JKI (Institute for Application Technology in Plant Protection, Germany)",
+    "title": {
+      "en-GB": "Technical Type-Approval (Guideline 4-1.2) & Flight Parameter Research for Spraying UAS",
+      "pt-PT": "Homologação Técnica (Diretriz 4-1.2) & Investigação de Parâmetros de Voo para UAS",
+      "es-ES": "Homologación Técnica de Tipo (Directriz 4-1.2) e Investigación de Parámetros de Vuelo para UAS de Pulverización",
+      "it-IT": "Omologazione Tecnica di Tipo (Linea Guida 4-1.2) e Ricerca sui Parametri di Volo per UAS da Irrorazione",
+      "fr-FR": "Homologation Technique de Type (Ligne Directrice 4-1.2) et Recherche sur les Paramètres de Vol des UAS de Pulvérisation",
+      "nl-BE": "Technische Typegoedkeuring (Richtlijn 4-1.2) & Onderzoek naar Vluchtparameters voor Spuit-UAS",
+      "pl-PL": "Techniczna Homologacja Typu (Wytyczna 4-1.2) i Badania Parametrów Lotu dla Opryskowych UAS",
+      "el-CY": "Τεχνική Έγκριση Τύπου (Κατευθυντήρια Γραμμή 4-1.2) & Έρευνα Παραμέτρων Πτήσης για Ψεκαστικά UAS",
+      "cs-CZ": "Technické schválení typu (směrnice 4-1.2) a výzkum letových parametrů pro postřikové UAS"
+    },
+    "focus": {
+      "en-GB": "Equipment Type-Approval, Droplet Spectrum, Rotary Atomisers & Drift Mitigation",
+      "pt-PT": "Homologação de Equipamentos, Espectro de Gotas, Atomizadores Rotativos & Mitigação de Deriva",
+      "es-ES": "Homologación de Equipos, Espectro de Gotas, Atomizadores Rotativos y Mitigación de Deriva",
+      "it-IT": "Omologazione delle Attrezzature, Spettro Dimensionale delle Gocce, Atomizzatori Rotativi e Mitigazione della Deriva",
+      "fr-FR": "Homologation des Équipements, Spectre de Gouttelettes, Buse Rotative et Atténuation de la Dérive",
+      "nl-BE": "Typegoedkeuring van Apparatuur, Druppelspectrum, Roterende Verstuivers & Driftbeperking",
+      "pl-PL": "Homologacja Typu Sprzętu, Spektrum Kropel, Rozpylacze Rotacyjne i Ograniczanie Znoszenia",
+      "el-CY": "Έγκριση Τύπου Εξοπλισμού, Φάσμα Σταγονιδίων, Περιστροφικοί Εκνεφωτές & Μετριασμός Διασποράς",
+      "cs-CZ": "Typové schválení zařízení, spektrum kapek, rotační atomizéry a zmírňování úletu"
+    },
+    "crops": {
+      "en-GB": "Steep-Slope Viticulture & Specialty Crops",
+      "pt-PT": "Viticultura de Encosta Íngreme & Culturas Especiais",
+      "es-ES": "Viticultura en Pendiente Pronunciada y Cultivos Especializados",
+      "it-IT": "Viticoltura su Pendii Ripidi e Colture Specialistiche",
+      "fr-FR": "Viticulture en Forte Pente et Cultures Spécialisées",
+      "nl-BE": "Wijnbouw op Steile Hellingen & Speciale Teelten",
+      "pl-PL": "Uprawa Winorośli na Stromych Zboczach i Uprawy Specjalistyczne",
+      "el-CY": "Αμπελουργία Απότομων Κλίσεων & Ειδικές Καλλιέργειες",
+      "cs-CZ": "Vinohradnictví na strmých svazích a speciální plodiny"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Established JKI Guideline 4-1.2 and the official DAPS register evaluating spraying UAS (up to 150 kg MTOM) for drift reduction and suitability in steep-slope viticulture.",
+        "pt-PT": "Estabeleceu a Diretriz JKI 4-1.2 e o registo oficial DAPS que avalia sistemas UAS (até 150 kg MTOM) quanto à redução de deriva e aptidão em viticultura de encosta.",
+        "es-ES": "Estableció la Directriz JKI 4-1.2 y el registro oficial DAPS para evaluar los UAS de pulverización (hasta 150 kg de MTOM) en cuanto a reducción de deriva e idoneidad en viticultura de pendiente pronunciada.",
+        "it-IT": "Ha istituito la Linea Guida JKI 4-1.2 e il registro ufficiale DAPS per la valutazione degli UAS da irrorazione (fino a 150 kg MTOM) in termini di riduzione della deriva e idoneità nella viticoltura su pendii ripidi.",
+        "fr-FR": "A établi la ligne directrice JKI 4-1.2 et le registre officiel DAPS évaluant les UAS de pulvérisation (jusqu'à 150 kg de MTOM) pour la réduction de la dérive et leur aptitude en viticulture en forte pente.",
+        "nl-BE": "Stelde JKI-richtlijn 4-1.2 en het officiële DAPS-register op voor de beoordeling van spuit-UAS (tot 150 kg MTOM) op driftreductie en geschiktheid in wijnbouw op steile hellingen.",
+        "pl-PL": "Ustanowił wytyczną JKI 4-1.2 oraz oficjalny rejestr DAPS oceniający opryskowe UAS (do 150 kg MTOM) pod kątem ograniczania znoszenia i przydatności w uprawie winorośli na stromych zboczach.",
+        "el-CY": "Θέσπισε την Κατευθυντήρια Γραμμή JKI 4-1.2 και το επίσημο μητρώο DAPS για την αξιολόγηση ψεκαστικών UAS (έως 150 kg MTOM) ως προς τη μείωση της διασποράς και την καταλληλότητα στην αμπελουργία απότομων κλίσεων.",
+        "cs-CZ": "Zavedl směrnici JKI 4-1.2 a oficiální registr DAPS hodnotící postřikové UAS (do 150 kg MTOM) z hlediska snižování úletu a vhodnosti pro vinohradnictví na strmých svazích."
+      },
+      {
+        "en-GB": "Multi-year LFZ (Drohne) programme (2024–2029) investigates flight parameters, rotary atomisers, and droplet spectra to expand evidence-based operational criteria.",
+        "pt-PT": "O programa plurianual LFZ (Drohne) (2024–2029) investiga parâmetros de voo, atomizadores rotativos e espectros de gotas para alargar critérios operacionais baseados em evidência.",
+        "es-ES": "El programa plurianual LFZ (Drohne) (2024–2029) investiga parámetros de vuelo, atomizadores rotativos y espectros de gotas para ampliar los criterios operacionales basados en la evidencia.",
+        "it-IT": "Il programma pluriennale LFZ (Drohne) (2024–2029) studia i parametri di volo, gli atomizzatori rotativi e gli spettri dimensionali delle gocce per ampliare i criteri operativi basati su evidenze scientifiche.",
+        "fr-FR": "Le programme pluriannuel LFZ (Drohne) (2024–2029) étudie les paramètres de vol, les atomiseurs rotatifs et les spectres de gouttelettes afin d'élargir les critères opérationnels fondés sur des preuves scientifiques.",
+        "nl-BE": "Het meerjarige LFZ (Drohne)-programma (2024–2029) onderzoekt vluchtparameters, roterende verstuivers en druppelspectra om op wetenschappelijk bewijs gebaseerde operationele criteria uit te breiden.",
+        "pl-PL": "Wieloletni program LFZ (Drohne) (2024–2029) bada parametry lotu, rozpylacze rotacyjne oraz spektra kropel w celu rozszerzenia kryteriów operacyjnych opartych na dowodach naukowych.",
+        "el-CY": "Το πολυετές πρόγραμμα LFZ (Drohne) (2024–2029) διερευνά παραμέτρους πτήσης, περιστροφικούς εκνεφωτές και φάσματα σταγονιδίων για τη διεύρυνση επιχειρησιακών κριτηρίων βασισμένων σε επιστημονικά δεδομένα.",
+        "cs-CZ": "Víceletý program LFZ (Drohne) (2024–2029) zkoumá letové parametry, rotační atomizéry a spektra kapek s cílem rozšířit provozní kritéria podložená vědeckými důkazy."
+      }
+    ],
+    "doiOrUrl": "https://daps.julius-kuehn.de/komplettVerlustminderung/suche",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-agroscope",
+    "category": "projects",
+    "shortName": "Agroscope · SPRAY",
+    "period": "2019–2026",
+    "entityRole": "coordinator",
+    "entityName": "Agroscope & Swiss Inter-Agency Working Group (FOAG/BLW · FOCA/BAZL, Switzerland)",
+    "title": {
+      "en-GB": "Operational Type-Approval Testing & Site-Specific Spot-Spraying with UAS",
+      "pt-PT": "Ensaios de Homologação Operacional & Pulverização Localizada (Spot-Spraying) com UAS",
+      "es-ES": "Ensayos de Homologación Operacional y Pulverización Localizada (Spot-Spraying) con UAS",
+      "it-IT": "Test di Omologazione Operativa e Irrorazione Localizzata (Spot-Spraying) con UAS",
+      "fr-FR": "Essais d'Homologation Opérationnelle et Pulvérisation Localisée (Spot-Spraying) par UAS",
+      "nl-BE": "Operationele Typegoedkeuringstests & Plaatsspecifieke Spot-Spraying met UAS",
+      "pl-PL": "Operacyjne Badania Homologacyjne i Miejscowe Opryskiwanie Punktowe (Spot-Spraying) z Użyciem UAS",
+      "el-CY": "Δοκιμές Επιχειρησιακής Έγκρισης Τύπου & Στοχευμένη Τοπική Εφαρμογή (Spot-Spraying) με UAS",
+      "cs-CZ": "Provozní typové zkoušky a místně specifický bodový postřik (spot-spraying) pomocí UAS"
+    },
+    "focus": {
+      "en-GB": "Downwash Airflow Measurement, Drift Buffers & Precision Weed/Canopy Control",
+      "pt-PT": "Medição de Fluxo Downwash, Zonas Tampão de Deriva & Controlo Localizado",
+      "es-ES": "Medición del Flujo Downwash, Bandas de Seguridad y Control de Precisión en Malas Hierbas y Cubierta",
+      "it-IT": "Misurazione del Flusso Downwash, Fasce di Rispetto e Controllo di Precisione di Infestanti e Chioma",
+      "fr-FR": "Mesure du Flux Downwash, Zones Non Traitées (ZNT) et Maîtrise de Précision des Adventices et du Couvert",
+      "nl-BE": "Meting van Downwash-luchtstroom, Driftbufferzones & Precisiebestrijding van Onkruid en Gewas",
+      "pl-PL": "Pomiar Strumienia Zaśmigłowego (Downwash), Strefy Buforowe i Precyzyjne Zwalczanie Chwastów oraz Ochrona Korony",
+      "el-CY": "Μέτρηση Καθοδικής Ροής Αέρα (Downwash), Ζώνες Ανάσχεσης Διασποράς & Έλεγχος Ακριβείας Ζιζανίων/Κόμης",
+      "cs-CZ": "Měření sestupného proudění (downwash), ochranných pásem úletu a přesné regulace plevelů i porostu"
+    },
+    "crops": {
+      "en-GB": "Viticulture, Orchards & Arable Crops",
+      "pt-PT": "Vinha, Pomares & Culturas Arvenses",
+      "es-ES": "Viticultura, Frutales y Cultivos Herbáceos Extensivos",
+      "it-IT": "Viticoltura, Frutteti e Colture Seminative",
+      "fr-FR": "Viticulture, Vergers et Grandes Cultures",
+      "nl-BE": "Wijnbouw, Boomgaarden & Akkerbouwgewassen",
+      "pl-PL": "Winorośl, Sady i Uprawy Polowe",
+      "el-CY": "Αμπελουργία, Οπωρώνες & Αροτραίες Καλλιέργειες",
+      "cs-CZ": "Vinohradnictví, sady a polní plodiny"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Developed Europe's first operational UAS type-approval protocol based on downwash airflow and field drift testing, establishing 5 m residential buffers for certified drones in vineyards and orchards.",
+        "pt-PT": "Desenvolveu o primeiro protocolo operacional europeu de homologação de UAS baseado em medição de fluxo downwash e deriva em campo, fixando zonas tampão de 5 m em vinha e pomar.",
+        "es-ES": "Desarrolló el primer protocolo operacional europeo de homologación de UAS basado en mediciones de flujo downwash y deriva en campo, estableciendo bandas de seguridad residenciales de 5 m para drones certificados en viñedos y frutales.",
+        "it-IT": "Ha sviluppato il primo protocollo operativo europeo di omologazione degli UAS basato sulla misurazione del flusso downwash e sulle prove di deriva in campo, stabilendo fasce di rispetto residenziali di 5 m per i droni certificati in vigneti e frutteti.",
+        "fr-FR": "A élaboré le premier protocole opérationnel européen d'homologation d'UAS fondé sur la mesure du flux downwash et des essais de dérive au champ, fixant des zones non traitées (ZNT) résidentielles de 5 m pour les drones certifiés en viticulture et arboriculture.",
+        "nl-BE": "Ontwikkelde Europa's eerste operationele UAS-typegoedkeuringsprotocol op basis van downwash-luchtstroommetingen en velddrifttests, met een woonbufferzone van 5 m voor gecertificeerde drones in wijngaarden en boomgaarden.",
+        "pl-PL": "Opracował pierwszy w Europie operacyjny protokół homologacji UAS oparty na pomiarach strumienia zaśmigłowego i badaniach polowych znoszenia, ustanawiając 5-metrowe strefy buforowe przy zabudowaniach dla certyfikowanych dronów w winnicach i sadach.",
+        "el-CY": "Ανέπτυξε το πρώτο ευρωπαϊκό επιχειρησιακό πρωτόκολλο έγκρισης τύπου UAS βάσει μετρήσεων καθοδικής ροής αέρα και δοκιμών διασποράς πεδίου, θεσπίζοντας ζώνες ανάσχεσης 5 m από κατοικημένες περιοχές για πιστοποιημένα drones σε αμπελώνες και οπωρώνες.",
+        "cs-CZ": "Vyvinul první evropský provozní protokol typového schválení UAS založený na měření sestupného proudění a polních zkouškách úletu, jenž stanovil 5m ochranná pásma od obytných zón pro certifikované drony ve vinicích a sadech."
+      },
+      {
+        "en-GB": "Demonstrated targeted site-specific weed control (spot-spraying) reducing herbicide volume while maintaining crop protection efficacy.",
+        "pt-PT": "Demonstrou o controlo localizado de infestantes (spot-spraying), reduzindo o volume de herbicida aplicado mantendo a eficácia fitossanitária.",
+        "es-ES": "Demostró el control localizado específico de malas hierbas (spot-spraying), reduciendo el volumen de herbicida manteniendo la eficacia fitosanitaria.",
+        "it-IT": "Ha dimostrato il controllo mirato e sito-specifico delle infestanti (spot-spraying), riducendo il volume di erbicida e mantenendo l'efficacia fitosanitaria.",
+        "fr-FR": "A démontré l'efficacité du désherbage ciblé localisé (spot-spraying), réduisant le volume d'herbicide tout en préservant l'efficacité phytosanitaire.",
+        "nl-BE": "Toonde gerichte plaatsspecifieke onkruidbestrijding (spot-spraying) aan, waarbij het herbicidevolume daalde met behoud van gewasbeschermingseffectiviteit.",
+        "pl-PL": "Wykazał skuteczność precyzyjnego, miejscowego zwalczania chwastów (spot-spraying), zmniejszając zużycie herbicydów przy zachowaniu efektywności ochrony roślin.",
+        "el-CY": "Κατέδειξε στοχευμένο τοπικό έλεγχο ζιζανίων (spot-spraying), μειώνοντας τον όγκο ζιζανιοκτόνου διατηρώντας παράλληλα τη φυτοπροστατευτική αποτελεσματικότητα.",
+        "cs-CZ": "Prokázal cílenou místně specifickou regulaci plevelů (spot-spraying), která snižuje objem herbicidů při zachování účinnosti ochrany rostlin."
+      }
+    ],
+    "doiOrUrl": "https://www.bazl.admin.ch/en/spray-en",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-ilvo-sandbox",
+    "category": "projects",
+    "shortName": "ILVO · Sandbox",
+    "period": "2024–2026",
+    "entityRole": "coordinator",
+    "entityName": "Flanders Research Institute for Agriculture, Fisheries and Food — ILVO (Belgium)",
+    "title": {
+      "en-GB": "Regulatory Sandbox & Explainable AI (XAI) Site-Specific Drone Spraying",
+      "pt-PT": "Regulatory Sandbox & Pulverização Localizada por Drone com IA Explicável (XAI)",
+      "es-ES": "Entorno Controlado de Pruebas (Regulatory Sandbox) y Pulverización Localizada por Dron con IA Explicable (XAI)",
+      "it-IT": "Regulatory Sandbox e Irrorazione Sito-Specifica con Droni basata su IA Spiegabile (XAI)",
+      "fr-FR": "Bac à Sable Réglementaire et Pulvérisation Localisée par Drone avec IA Explicable (XAI)",
+      "nl-BE": "Regelgevende Sandbox & Plaatsspecifieke Dronebespuiting met Verklaarbare AI (XAI)",
+      "pl-PL": "Piaskownica Regulacyjna oraz Miejscowy Oprysk Dronem z Wyjaśnialną AI (XAI)",
+      "el-CY": "Ρυθμιστικό Πεδίο Δοκιμών (Regulatory Sandbox) & Στοχευμένος Ψεκασμός με Drone και Επεξηγήσιμη ΤΝ (XAI)",
+      "cs-CZ": "Regulační pískoviště a místně specifický postřik dronem s vysvětlitelnou AI (XAI)"
+    },
+    "focus": {
+      "en-GB": "Controlled Regulatory Testing, Dynamic Drift Buffers & Real-Time Prescription Maps",
+      "pt-PT": "Testagem Regulamentar Controlada, Zonas Tampão Dinâmicas & Mapas de Prescrição em Tempo Real",
+      "es-ES": "Ensayos Reglamentarios Controlados, Bandas de Seguridad Dinámicas y Mapas de Prescripción en Tiempo Real",
+      "it-IT": "Sperimentazione Normativa Controllata, Fasce di Rispetto Dinamiche e Mappe di Prescrizione in Tempo Reale",
+      "fr-FR": "Essais Réglementaires Contrôlés, Zones Non Traitées (ZNT) Dynamiques et Cartes de Prescription en Temps Réel",
+      "nl-BE": "Gecontroleerde Regelgevende Testomgeving, Dynamische Driftbuffers & Realtime Taakkaarten",
+      "pl-PL": "Kontrolowane Testy Regulacyjne, Dynamiczne Strefy Buforowe i Mapy Aplikacji w Czasie Rzeczywistym",
+      "el-CY": "Ελεγχόμενες Κανονιστικές Δοκιμές, Δυναμικές Ζώνες Ανάσχεσης & Χάρτες Συνταγογράφησης Πραγματικού Χρόνου",
+      "cs-CZ": "Řízené regulační testování, dynamická ochranná pásma a aplikační mapy v reálném čase"
+    },
+    "crops": {
+      "en-GB": "Arable Crops & Specialty Horticulture",
+      "pt-PT": "Culturas Arvenses & Horticultura Especializada",
+      "es-ES": "Cultivos Herbáceos Extensivos y Horticultura Especializada",
+      "it-IT": "Colture Seminative e Orticoltura Specialistica",
+      "fr-FR": "Grandes Cultures et Horticulture Spécialisée",
+      "nl-BE": "Akkerbouwgewassen & Gespecialiseerde Tuinbouw",
+      "pl-PL": "Uprawy Polowe i Ogrodnictwo Specjalistyczne",
+      "el-CY": "Αροτραίες Καλλιέργειες & Εξειδικευμένη Κηπευτική",
+      "cs-CZ": "Polní plodiny a specializované zahradnictví"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Operates Belgium's federal Regulatory Sandbox (authorised May 2025) to generate empirical drift, exposure, and buffer-zone datasets for EU regulatory working groups.",
+        "pt-PT": "Opera a Regulatory Sandbox federal da Bélgica (autorizada em maio de 2025) para gerar dados empíricos de deriva, exposição e zonas tampão para grupos de trabalho da UE.",
+        "es-ES": "Opera el entorno controlado de pruebas federal de Bélgica (autorizado en mayo de 2025) para generar conjuntos de datos empíricos sobre deriva, exposición y bandas de seguridad destinados a grupos de trabajo reglamentarios de la UE.",
+        "it-IT": "Gestisce la Regulatory Sandbox federale del Belgio (autorizzata nel maggio 2025) per produrre set di dati empirici su deriva, esposizione e fasce di rispetto a supporto dei gruppi di lavoro normativi dell'UE.",
+        "fr-FR": "Gère le bac à sable réglementaire fédéral belge (autorisé en mai 2025) afin de produire des jeux de données empiriques sur la dérive, l'exposition et les zones non traitées (ZNT) pour les groupes de travail réglementaires de l'UE.",
+        "nl-BE": "Beheert de federale regelgevende sandbox van België (goedgekeurd in mei 2025) om empirische gegevenssets over drift, blootstelling en bufferzones te genereren voor regelgevende werkgroepen van de EU.",
+        "pl-PL": "Prowadzi belgijską federalną piaskownicę regulacyjną (zatwierdzoną w maju 2025 r.) w celu gromadzenia empirycznych zbiorów danych dotyczących znoszenia, narażenia i stref buforowych dla unijnych grup roboczych.",
+        "el-CY": "Λειτουργεί το ομοσπονδιακό Ρυθμιστικό Πεδίο Δοκιμών του Βελγίου (εγκρίθηκε τον Μάιο 2025) για την παραγωγή εμπειρικών συνόλων δεδομένων διασποράς, έκθεσης και ζωνών ανάσχεσης για τις κανονιστικές ομάδες εργασίας της ΕΕ.",
+        "cs-CZ": "Provozuje federální regulační pískoviště v Belgii (schválené v květnu 2025) za účelem získání empirických datových souborů o úletu, expozici a ochranných pásmech pro regulační pracovní skupiny EU."
+      },
+      {
+        "en-GB": "Integrated drone sensing with Explainable AI (XAI) and real-time prescription mapping for site-specific weed control, reducing herbicide use by up to 80% while preserving yield.",
+        "pt-PT": "Integrou deteção por drone com IA explicável (XAI) e mapas de prescrição em tempo real para controlo localizado de infestantes, reduzindo até 80% o uso de herbicidas sem perda de rendimento.",
+        "es-ES": "Integró teledetección por dron con IA explicable (XAI) y mapas de prescripción en tiempo real para el control localizado de malas hierbas, reduciendo el uso de herbicidas hasta un 80 % sin pérdida de rendimiento.",
+        "it-IT": "Ha integrato il telerilevamento da drone con IA spiegabile (XAI) e mappatura prescrittiva in tempo reale per il diserbo sito-specifico, riducendo l'impiego di erbicidi fino all'80% senza compromettere la resa.",
+        "fr-FR": "A intégré la télédétection par drone à l'IA explicable (XAI) et à la cartographie de prescription en temps réel pour le désherbage localisé, réduisant jusqu'à 80 % l'usage d'herbicides tout en préservant le rendement.",
+        "nl-BE": "Integreerde dronedetectie met verklaarbare AI (XAI) en realtime taakkaarten voor plaatsspecifieke onkruidbestrijding, waardoor het herbicidegebruik tot 80% daalde met behoud van gewasopbrengst.",
+        "pl-PL": "Zintegrował teledetekcję dronową z wyjaśnialną sztuczną inteligencją (XAI) i mapowaniem aplikacji w czasie rzeczywistym na potrzeby miejscowego zwalczania chwastów, ograniczając zużycie herbicydów nawet o 80% przy zachowaniu plonu.",
+        "el-CY": "Ενσωμάτωσε τηλεπισκόπηση με drone, επεξηγήσιμη ΤΝ (XAI) και χαρτογράφηση συνταγογράφησης πραγματικού χρόνου για τοπικό έλεγχο ζιζανίων, μειώνοντας τη χρήση ζιζανιοκτόνων έως 80% διατηρώντας την απόδοση.",
+        "cs-CZ": "Integroval snímání z dronu s vysvětlitelnou AI (XAI) a tvorbou aplikačních map v reálném čase pro místně specifickou regulaci plevelů, čímž snížil spotřebu herbicidů až o 80 % při zachování výnosu."
+      }
+    ],
+    "doiOrUrl": "https://ilvo.vlaanderen.be/en",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-pulvedrone",
+    "category": "projects",
+    "shortName": "Pulvédrone",
+    "period": "2021–2024",
+    "entityRole": "coordinator",
+    "entityName": "IFV (Institut Français de la Vigne et du Vin) · INRAE · CTIFL (France)",
+    "title": {
+      "en-GB": "Evaluation of Drone Spraying Safety, Drift & Efficacy on Steep Slopes",
+      "pt-PT": "Avaliação da Segurança, Deriva & Eficácia da Pulverização por Drone em Encostas",
+      "es-ES": "Evaluación de la Seguridad, Deriva y Eficacia de la Pulverización con Dron en Pendientes Pronunciadas",
+      "it-IT": "Valutazione della Sicurezza, Deriva ed Efficacia dell'Irrorazione con Droni su Pendii Ripidi",
+      "fr-FR": "Évaluation de la Sécurité, de la Dérive et de l'Efficacité de la Pulvérisation par Drone en Forte Pente",
+      "nl-BE": "Evaluatie van Veiligheid, Drift & Werkzaamheid van Dronebespuiting op Steile Hellingen",
+      "pl-PL": "Ocena Bezpieczeństwa, Znoszenia i Skuteczności Oprysków Dronem na Stromych Zboczach",
+      "el-CY": "Αξιολόγηση Ασφάλειας, Διασποράς & Αποτελεσματικότητας Ψεκασμού με Drone σε Απότομες Κλίσεις",
+      "cs-CZ": "Hodnocení bezpečnosti, úletu a účinnosti postřiku dronem na strmých svazích"
+    },
+    "focus": {
+      "en-GB": "Steep-Slope Safety (>30% Gradient), Operator Exposure & Canopy Deposition",
+      "pt-PT": "Segurança em Encosta (>30% Declive), Exposição do Operador & Deposição na Copa",
+      "es-ES": "Seguridad en Pendiente (>30 % de Inclinación), Exposición del Operador y Deposición en Copa",
+      "it-IT": "Sicurezza su Pendii (>30% di Pendenza), Esposizione dell'Operatore e Deposizione nella Chioma",
+      "fr-FR": "Sécurité en Forte Pente (>30 % de Pente), Exposition de l'Opérateur et Dépôt dans la Canopée",
+      "nl-BE": "Veiligheid op Steile Hellingen (>30% Helling), Blootstelling van de Gebruiker & Bladerdakafzetting",
+      "pl-PL": "Bezpieczeństwo na Stromych Zboczach (>30% Nachylenia), Narażenie Operatora i Depozycja w Koronie",
+      "el-CY": "Ασφάλεια σε Απότομες Κλίσεις (>30% Κλίση), Έκθεση Χειριστή & Απόθεση στο Φύλλωμα",
+      "cs-CZ": "Bezpečnost na strmých svazích (sklon >30 %), expozice obsluhy a depozice v porostu"
+    },
+    "crops": {
+      "en-GB": "Viticulture & Orchards",
+      "pt-PT": "Vinha & Pomares",
+      "es-ES": "Viticultura y Frutales",
+      "it-IT": "Viticoltura e Frutteti",
+      "fr-FR": "Viticulture et Vergers",
+      "nl-BE": "Wijnbouw & Boomgaarden",
+      "pl-PL": "Winorośl i Sady",
+      "el-CY": "Αμπελουργία & Οπωρώνες",
+      "cs-CZ": "Vinohradnictví a sady"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Eliminates tractor rollover hazards and substantially reduces operator dermal and inhalation exposure on steep slopes (>30%) compared with manual backpack spraying.",
+        "pt-PT": "Elimina o risco de capotamento de tratores e reduz substancialmente a exposição dérmica e inalatória do operador em encostas (>30%) face à pulverização dorsal manual.",
+        "es-ES": "Elimina el riesgo de vuelco de tractores y reduce sustancialmente la exposición dérmica e inhalatoria del operador en pendientes pronunciadas (>30 %) en comparación con la pulverización manual con mochila.",
+        "it-IT": "Elimina il rischio di ribaltamento dei trattori e riduce sostanzialmente l'esposizione cutanea e inalatoria dell'operatore su pendii ripidi (>30%) rispetto all'irrorazione manuale a spalla.",
+        "fr-FR": "Élimine les risques de renversement de tracteur et réduit sensiblement l'exposition cutanée et respiratoire de l'opérateur en forte pente (>30 %) par rapport à la pulvérisation manuelle à dos.",
+        "nl-BE": "Neemt het kantelgevaar van tractoren weg en vermindert de dermale en inhalatoire blootstelling van de gebruiker op steile hellingen (>30%) aanzienlijk in vergelijking met handmatige rugspuiten.",
+        "pl-PL": "Eliminuje ryzyko wywrócenia ciągnika i znacząco zmniejsza narażenie skórne oraz inhalacyjne operatora na stromych zboczach (>30%) w porównaniu z ręcznym opryskiem plecakowym.",
+        "el-CY": "Εξαλείφει τον κίνδυνο ανατροπής ελκυστήρων και μειώνει ουσιαστικά τη δερματική και εισπνευστική έκθεση του χειριστή σε απότομες κλίσεις (>30%) σε σύγκριση με τον χειρωνακτικό ψεκασμό πλάτης.",
+        "cs-CZ": "Odstraňuje riziko převrácení traktorů a výrazně snižuje dermální i inhalační expozici obsluhy na strmých svazích (>30 %) oproti ručním zádovým postřikovačům."
+      },
+      {
+        "en-GB": "Documented a top-to-bottom canopy deposition gradient in dense vineyards (lower inner-bunch exposure than ground airblast sprayers), substantiating French Law 2025-365.",
+        "pt-PT": "Documentou um gradiente de deposição topo-base em vinhas densas (menor exposição interna dos cachos face a atomizadores terrestres), fundamentando a Lei francesa 2025-365.",
+        "es-ES": "Documentó un gradiente de deposición de arriba abajo en la copa de viñedos densos (menor alcance en racimos interiores frente a atomizadores hidroneumáticos terrestres), fundamentando la Ley francesa 2025-365.",
+        "it-IT": "Ha documentato un gradiente di deposizione dall'alto verso il basso nei vigneti densi (minore copertura interna dei grappoli rispetto agli atomizzatori terrestri), a supporto della Legge francese 2025-365.",
+        "fr-FR": "A mis en évidence un gradient de dépôt du sommet vers la base dans les vignobles denses (pénétration moindre au cœur des grappes que les pulvérisateurs à jet porté terrestres), étayant la loi française n° 2025-365.",
+        "nl-BE": "Documenteerde een afzettingsgradiënt van boven naar beneden in dichte wijngaarden (lagere bedekking binnen in de trossen dan bij grondgebonden nevelspuiten), ter onderbouwing van de Franse wet 2025-365.",
+        "pl-PL": "Udokumentował gradient depozycji od góry ku dołowi korony w gęstych winnicach (mniejsze pokrycie wewnętrznych gron niż przy naziemnych opryskiwaczach sadowniczych z wentylatorem), co stanowiło podstawę dla francuskiej ustawy 2025-365.",
+        "el-CY": "Τεκμηρίωσε διαβάθμιση απόθεσης από την κορυφή προς τη βάση σε πυκνούς αμπελώνες (χαμηλότερη εσωτερική κάλυψη σταφυλιών έναντι επίγειων νεφελοψεκαστήρων), τεκμηριώνοντας τον γαλλικό Νόμο 2025-365.",
+        "cs-CZ": "Zdokumentoval gradient depozice od vrcholu k bázi porostu v hustých vinicích (nižší pokryvnost uvnitř hroznů než u pozemních rosičů), čímž podložil francouzský zákon č. 2025-365."
+      }
+    ],
+    "doiOrUrl": "https://www.vignevin.com/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-3e-uavspray",
+    "category": "projects",
+    "shortName": "3E-UAVspray",
+    "period": "2022–2025",
+    "entityRole": "coordinator",
+    "entityName": "University of Turin — UNITO (DISAFA, Italy)",
+    "title": {
+      "en-GB": "Operator Exposure & Downy Mildew Control in Heroic Viticulture",
+      "pt-PT": "Exposição do Operador & Controlo do Míldio em Viticultura Heroica",
+      "es-ES": "Exposición del Operador y Control del Mildiu en Viticultura Heroica",
+      "it-IT": "Esposizione dell'Operatore e Controllo della Peronospora in Viticoltura Eroica",
+      "fr-FR": "Exposition de l'Opérateur et Lutte contre le Mildiou en Viticulture Héroïque",
+      "nl-BE": "Blootstelling van de Gebruiker & Bestrijding van Valse Meeldauw in Heroïsche Wijnbouw",
+      "pl-PL": "Narażenie Operatora i Zwalczanie Mączniaka Rzekomego w Heroicznej Uprawie Winorośli",
+      "el-CY": "Έκθεση Χειριστή & Έλεγχος Περονοσπόρου στην Ηρωική Αμπελουργία",
+      "cs-CZ": "Expozice obsluhy a ochrana proti plísni révové v heroickém vinohradnictví"
+    },
+    "focus": {
+      "en-GB": "Heroic Steep-Slope Application, Hydraulic Optimisation & Operator Exposure",
+      "pt-PT": "Aplicação em Encosta Heroica, Otimização Hidráulica & Exposição do Operador",
+      "es-ES": "Aplicación en Pendiente Heroica, Optimización Hidráulica y Exposición del Operador",
+      "it-IT": "Applicazione in Viticoltura Eroica su Pendio, Ottimizzazione Idraulica ed Esposizione dell'Operatore",
+      "fr-FR": "Application en Pente Héroïque, Optimisation Hydraulique et Exposition de l'Opérateur",
+      "nl-BE": "Toepassing op Steile Hellingen, Hydraulische Optimalisatie & Blootstelling van de Gebruiker",
+      "pl-PL": "Aplikacja na Stromych Zboczach, Optymalizacja Hydrauliczna i Narażenie Operatora",
+      "el-CY": "Εφαρμογή σε Ηρωικές Κλίσεις, Υδραυλική Βελτιστοποίηση & Έκθεση Χειριστή",
+      "cs-CZ": "Aplikace na extrémně strmých svazích, hydraulická optimalizace a expozice obsluhy"
+    },
+    "crops": {
+      "en-GB": "Viticulture",
+      "pt-PT": "Vinha",
+      "es-ES": "Viticultura",
+      "it-IT": "Viticoltura",
+      "fr-FR": "Viticulture",
+      "nl-BE": "Wijnbouw",
+      "pl-PL": "Winorośl",
+      "el-CY": "Αμπελουργία",
+      "cs-CZ": "Vinohradnictví"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Measured UASS operator exposure 61 times lower than manual application methods in steep-slope heroic viticulture where conventional tractors cannot operate.",
+        "pt-PT": "Mediu uma exposição do operador 61 vezes inferior aos métodos manuais em viticultura heroica de encosta onde tratores convencionais não operam.",
+        "es-ES": "Midió una exposición del operador de UASS 61 veces menor que la de los métodos de aplicación manual en viticultura heroica en pendiente donde no pueden operar tractores convencionales.",
+        "it-IT": "Ha misurato un'esposizione dell'operatore UASS 61 volte inferiore rispetto ai metodi manuali nella viticoltura eroica su pendii ripidi dove i trattori convenzionali non possono operare.",
+        "fr-FR": "A mesuré une exposition de l'opérateur UASS 61 fois inférieure à celle des méthodes d'application manuelles en viticulture héroïque en forte pente là où les tracteurs conventionnels ne peuvent pas intervenir.",
+        "nl-BE": "Mat een 61 keer lagere blootstelling van de UASS-gebruiker dan bij handmatige toepassingsmethoden in heroïsche wijnbouw op steile hellingen waar conventionele tractoren niet kunnen rijden.",
+        "pl-PL": "Wykazał 61-krotnie niższe narażenie operatora UASS w porównaniu z metodami ręcznymi w heroicznej uprawie winorośli na stromych zboczach, gdzie konwencjonalne ciągniki nie mogą pracować.",
+        "el-CY": "Μέτρησε έκθεση χειριστή UASS 61 φορές χαμηλότερη από τις χειρωνακτικές μεθόδους εφαρμογής στην ηρωική αμπελουργία απότομων κλίσεων όπου δεν μπορούν να επιχειρήσουν συμβατικοί ελκυστήρες.",
+        "cs-CZ": "Naměřil 61krát nižší expozici obsluhy UASS oproti ručním metodám aplikace v heroickém vinohradnictví na strmých svazích, kde konvenční traktory nemohou pracovat."
+      },
+      {
+        "en-GB": "Showed that despite lower physical leaf coverage (<10%), optimised narrow-angle nozzles achieved Downy Mildew control comparable to airblast sprayers in late growth stages.",
+        "pt-PT": "Demonstrou que, apesar de menor cobertura foliar física (<10%), bicos otimizados de ângulo estreito atingiram controlo de míldio comparável a atomizadores em estádios tardios.",
+        "es-ES": "Demostró que, pese a una menor cobertura foliar física (<10 %), las boquillas optimizadas de ángulo estrecho lograron un control del mildiu comparable al de los atomizadores hidroneumáticos en fases tardías del cultivo.",
+        "it-IT": "Ha dimostrato che, nonostante una minore copertura fogliare fisica (<10%), gli ugelli ottimizzati ad angolo stretto hanno ottenuto un controllo della peronospora comparabile agli atomizzatori nelle fasi fenologiche avanzate.",
+        "fr-FR": "A montré que malgré une couverture foliaire physique plus faible (<10 %), des buses optimisées à angle étroit assuraient une maîtrise du mildiou comparable à celle des pulvérisateurs à jet porté aux stades végétatifs tardifs.",
+        "nl-BE": "Toonde aan dat geoptimaliseerde smalle-hoekdoppen ondanks een lagere fysieke bladbedekking (<10%) een vergelijkbare bestrijding van valse meeldauw bereikten als nevelspuiten in latere groeistadia.",
+        "pl-PL": "Wykazał, że pomimo mniejszego fizycznego pokrycia liści (<10%) zoptymalizowane rozpylacze wąskokątne zapewniły zwalczanie mączniaka rzekomego porównywalne z opryskiwaczami wentylatorowymi w późnych fazach rozwojowych.",
+        "el-CY": "Κατέδειξε ότι παρά τη χαμηλότερη φυσική κάλυψη φύλλων (<10%), τα βελτιστοποιημένα ακροφύσια στενής γωνίας πέτυχαν έλεγχο του περονοσπόρου συγκρίσιμο με επίγειους νεφελοψεκαστήρες σε όψιμα στάδια ανάπτυξης.",
+        "cs-CZ": "Prokázal, že i přes nižší fyzické pokrytí listů (<10 %) dosáhly optimalizované úzkoúhlé trysky v pozdních růstových fázích srovnatelné ochrany proti plísni révové jako rosiče."
+      }
+    ],
+    "doiOrUrl": "https://www.3e-uavspray.unito.it/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-icaerus",
+    "category": "projects",
+    "shortName": "ICAERUS",
+    "period": "2022–2026",
+    "entityRole": "coordinator",
+    "entityName": "Agricultural University of Athens — AUA (Horizon Europe Consortium)",
+    "title": {
+      "en-GB": "Multi-Crop Drift Mitigation & Flight Parameter Calibration",
+      "pt-PT": "Mitigação de Deriva Multi-Cultura & Calibração de Parâmetros de Voo",
+      "es-ES": "Mitigación de la Deriva Multicultivo y Calibración de Parámetros de Vuelo",
+      "it-IT": "Mitigazione della Deriva Multicoltura e Calibrazione dei Parametri di Volo",
+      "fr-FR": "Atténuation de la Dérive Multiculture et Calibrage des Paramètres de Vol",
+      "nl-BE": "Driftbeperking in Meerdere Gewassen & Kalibratie van Vluchtparameters",
+      "pl-PL": "Ograniczanie Znoszenia w Wielu Uprawach i Kalibracja Parametrów Lotu",
+      "el-CY": "Μετριασμός Διασποράς σε Πολλαπλές Καλλιέργειες & Βαθμονόμηση Παραμέτρων Πτήσης",
+      "cs-CZ": "Zmírňování úletu u více plodin a kalibrace letových parametrů"
+    },
+    "focus": {
+      "en-GB": "Multi-Crop Biological Efficacy, Drift Attenuation & Flight Calibration",
+      "pt-PT": "Eficácia Biológica Multi-Cultura, Atenuação de Deriva & Calibração de Voo",
+      "es-ES": "Eficacia Biológica Multicultivo, Atenuación de Deriva y Calibración de Vuelo",
+      "it-IT": "Efficacia Biologica Multicoltura, Attenuazione della Deriva e Calibrazione del Volo",
+      "fr-FR": "Efficacité Biologique Multiculture, Atténuation de la Dérive et Calibrage du Vol",
+      "nl-BE": "Biologische Werkzaamheid in Meerdere Gewassen, Driftreductie & Vluchtkalibratie",
+      "pl-PL": "Skuteczność Biologiczna w Wielu Uprawach, Tłumienie Znoszenia i Kalibracja Lotu",
+      "el-CY": "Βιολογική Αποτελεσματικότητα σε Πολλαπλές Καλλιέργειες, Εξασθένηση Διασποράς & Βαθμονόμηση Πτήσης",
+      "cs-CZ": "Biologická účinnost u více plodin, omezení úletu a kalibrace letu"
+    },
+    "crops": {
+      "en-GB": "Vineyards, Olive Groves, Maize, Rice & Wheat",
+      "pt-PT": "Vinha, Olival, Milho, Arroz & Trigo",
+      "es-ES": "Viñedo, Olivar, Maíz, Arroz y Trigo",
+      "it-IT": "Vigneti, Oliveti, Mais, Riso e Frumento",
+      "fr-FR": "Vignobles, Oliveraies, Maïs, Riz et Blé",
+      "nl-BE": "Wijngaarden, Olijfgaarden, Maïs, Rijst & Tarwe",
+      "pl-PL": "Winnice, Gaje Oliwne, Kukurydza, Ryż i Pszenica",
+      "el-CY": "Αμπελώνες, Ελαιώνες, Αραβόσιτος, Ρύζι & Σιτάρι",
+      "cs-CZ": "Vinice, olivové háje, kukuřice, rýže a pšenice"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Multi-crop trials demonstrated high biological efficacy (90% vs. 85% conventional reference in maize) when flight height (2.5 m) and speed (1 m/s) were calibrated.",
+        "pt-PT": "Ensaios multi-cultura demonstraram elevada eficácia biológica (90% vs. 85% referência convencional em milho) com calibração rigorosa de altura (2,5 m) e velocidade (1 m/s).",
+        "es-ES": "Los ensayos multicultivo demostraron una elevada eficacia biológica (90 % frente al 85 % de la referencia convencional en maíz) al calibrar la altura (2,5 m) y la velocidad de vuelo (1 m/s).",
+        "it-IT": "Le prove multicoltura hanno dimostrato un'elevata efficacia biologica (90% rispetto all'85% del riferimento convenzionale su mais) previa calibrazione dell'altezza (2,5 m) e della velocità di volo (1 m/s).",
+        "fr-FR": "Les essais multicultures ont mis en évidence une efficacité biologique élevée (90 % contre 85 % pour la référence conventionnelle sur maïs) lorsque la hauteur (2,5 m) et la vitesse de vol (1 m/s) étaient calibrées.",
+        "nl-BE": "Veldproeven in meerdere gewassen toonden een hoge biologische werkzaamheid aan (90% vs. 85% conventionele referentie in maïs) wanneer vlieghoogte (2,5 m) en snelheid (1 m/s) werden gekalibreerd.",
+        "pl-PL": "Badania w wielu uprawach wykazały wysoką skuteczność biologiczną (90% wobec 85% dla konwencjonalnego odniesienia w kukurydzy) przy skalibrowaniu wysokości lotu (2,5 m) i prędkości (1 m/s).",
+        "el-CY": "Πολυκαλλιεργητικές δοκιμές κατέδειξαν υψηλή βιολογική αποτελεσματικότητα (90% έναντι 85% της συμβατικής αναφοράς στον αραβόσιτο) όταν βαθμονομήθηκαν το ύψος πτήσης (2,5 m) και η ταχύτητα (1 m/s).",
+        "cs-CZ": "Víceplodinové pokusy prokázaly vysokou biologickou účinnost (90 % oproti 85 % u konvenční reference v kukuřici) při kalibraci výšky letu (2,5 m) a rychlosti (1 m/s)."
+      },
+      {
+        "en-GB": "Field drift measurements indicated airborne drift is substantially attenuated beyond 10 m downwind when anti-drift nozzles and low-altitude profiles are maintained.",
+        "pt-PT": "Medições em campo indicaram que a deriva aérea é substancialmente atenuada a partir de 10 m a sotavento mantendo bicos antideriva e baixa altitude.",
+        "es-ES": "Las mediciones de deriva en campo indicaron que la deriva aérea se atenúa sustancialmente más allá de 10 m a sotavento cuando se mantienen boquillas antideriva y perfiles de baja altura.",
+        "it-IT": "Le misurazioni di deriva in campo hanno indicato che la deriva aerea si attenua sostanzialmente oltre i 10 m sottovento mantenendo ugelli antideriva e profili di volo a bassa quota.",
+        "fr-FR": "Les mesures de dérive au champ ont montré que la dérive aérienne s'atténue nettement au-delà de 10 m sous le vent lorsque des buses antidérive et des profils à basse altitude sont maintenus.",
+        "nl-BE": "Velddriftmetingen gaven aan dat luchtdrift aanzienlijk afneemt voorbij 10 m benedenwinds bij gebruik van driftreducerende doppen en vliegprofielen op lage hoogte.",
+        "pl-PL": "Pomiary polowe wykazały, że znoszenie powietrzne ulega znacznemu osłabieniu powyżej 10 m po stronie zawietrznej przy stosowaniu rozpylaczy antyznoszeniowych i profili lotu na niskiej wysokości.",
+        "el-CY": "Οι μετρήσεις διασποράς πεδίου έδειξαν ότι η αερομεταφερόμενη διασπορά εξασθενεί ουσιαστικά πέραν των 10 m υπήνεμα όταν διατηρούνται ακροφύσια κατά της διασποράς και προφίλ χαμηλού ύψους.",
+        "cs-CZ": "Polní měření úletu ukázala, že vzdušný úlet je výrazně tlumen za hranicí 10 m po větru při použití protiúletových trysek a nízkoletových profilů."
+      }
+    ],
+    "doiOrUrl": "https://icaerus.eu/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-go-phytodron",
+    "category": "projects",
+    "shortName": "GO PhytoDron",
+    "period": "2021–2024",
+    "entityRole": "coordinator",
+    "entityName": "AEPLA & Spanish Supra-Autonomous Operational Group (Spain)",
+    "title": {
+      "en-GB": "Multidisciplinary Field Assessment for Ground-Aerial Regulatory Equivalence",
+      "pt-PT": "Avaliação Multidisciplinar em Campo para Equivalência Regulamentar",
+      "es-ES": "Evaluación Multidisciplinar en Campo para la Equivalencia Reglamentaria Terrestre-Aérea",
+      "it-IT": "Valutazione Multidisciplinare in Campo per l'Equivalenza Normativa Terrestre-Aerea",
+      "fr-FR": "Évaluation Multidisciplinaire au Champ pour l'Équivalence Réglementaire Terrestre-Aérienne",
+      "nl-BE": "Multidisciplinaire Veldbeoordeling voor Regelgevende Gelijkwaardigheid Tussen Grond en Lucht",
+      "pl-PL": "Multidyscyplinarna Ocena Polowa na Rzecz Regulacyjnej Równoważności Aplikacji Naziemnej i Powietrznej",
+      "el-CY": "Πολυεπιστημονική Αξιολόγηση Πεδίου για Κανονιστική Ισοδυναμία Επίγειας-Εναέριας Εφαρμογής",
+      "cs-CZ": "Multidisciplinární polní hodnocení pro regulační rovnocennost pozemní a letecké aplikace"
+    },
+    "focus": {
+      "en-GB": "Efficacy, Crop Residues, Human Exposure & Spot/Band Spraying",
+      "pt-PT": "Eficácia, Resíduos, Exposição Humana & Aplicação Localizada/Bandas",
+      "es-ES": "Eficacia, Residuos en Cultivo, Exposición Humana y Pulverización Localizada o en Bandas",
+      "it-IT": "Efficacia, Residui sulle Colture, Esposizione Umana e Irrorazione Localizzata o a Bande",
+      "fr-FR": "Efficacité, Résidus sur Cultures, Exposition Humaine et Pulvérisation Localisée ou en Bandes",
+      "nl-BE": "Werkzaamheid, Gewasresiduen, Menselijke Blootstelling & Spot-/Rijenbespuiting",
+      "pl-PL": "Skuteczność, Pozostałości w Plonie, Narażenie Ludzi oraz Zabieg Punktowy i Pasowy",
+      "el-CY": "Αποτελεσματικότητα, Υπολείμματα Καλλιεργειών, Ανθρώπινη Έκθεση & Τοπικός/Ζωνικός Ψεκασμός",
+      "cs-CZ": "Účinnost, rezidua v plodinách, expozice osob a bodový či pásový postřik"
+    },
+    "crops": {
+      "en-GB": "Citrus, Olive Groves, Vineyards & Arable Crops",
+      "pt-PT": "Citrinos, Olival, Vinha & Culturas Arvenses",
+      "es-ES": "Cítricos, Olivar, Viñedo y Cultivos Herbáceos Extensivos",
+      "it-IT": "Agrumi, Oliveti, Vigneti e Colture Seminative",
+      "fr-FR": "Agrumes, Oliveraies, Vignobles et Grandes Cultures",
+      "nl-BE": "Citrus, Olijfgaarden, Wijngaarden & Akkerbouwgewassen",
+      "pl-PL": "Cytrusy, Gaje Oliwne, Winnice i Uprawy Polowe",
+      "el-CY": "Εσπεριδοειδή, Ελαιώνες, Αμπελώνες & Αροτραίες Καλλιέργειες",
+      "cs-CZ": "Citrusy, olivové háje, vinice a polní plodiny"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Generated multidisciplinary field datasets on efficacy, crop residues, surface water, and operator/bystander exposure to support regulatory equivalence with ground sprayers.",
+        "pt-PT": "Gerou conjuntos de dados multidisciplinares em campo sobre eficácia, resíduos, águas superficiais e exposição humana para apoiar a equivalência regulamentar com pulverizadores terrestres.",
+        "es-ES": "Generó conjuntos de datos multidisciplinares en campo sobre eficacia, residuos en cultivo, aguas superficiales y exposición de operadores y transeúntes para respaldar la equivalencia reglamentaria con pulverizadores terrestres.",
+        "it-IT": "Ha generato serie di dati multidisciplinari in campo su efficacia, residui colturali, acque superficiali ed esposizione di operatori e astanti a supporto dell'equivalenza normativa rispetto alle irroratrici terrestri.",
+        "fr-FR": "A produit des jeux de données multidisciplinaires au champ sur l'efficacité, les résidus sur cultures, les eaux de surface et l'exposition des opérateurs et des riverains afin d'appuyer l'équivalence réglementaire avec les pulvérisateurs terrestres.",
+        "nl-BE": "Genereerde multidisciplinaire velddatasets over werkzaamheid, gewasresiduen, oppervlaktewater en blootstelling van gebruikers en omstanders ter ondersteuning van regelgevende gelijkwaardigheid met veldspuiten.",
+        "pl-PL": "Dostarczył multidyscyplinarne polowe zbiory danych dotyczące skuteczności, pozostałości w uprawach, wód powierzchniowych oraz narażenia operatorów i osób postronnych w celu potwierdzenia równoważności regulacyjnej z opryskiwaczami naziemnymi.",
+        "el-CY": "Παρείχε πολυεπιστημονικά σύνολα δεδομένων πεδίου για την αποτελεσματικότητα, τα υπολείμματα καλλιεργειών, τα επιφανειακά ύδατα και την έκθεση χειριστών/παρευρισκομένων προς υποστήριξη της κανονιστικής ισοδυναμίας με επίγειους ψεκαστήρες.",
+        "cs-CZ": "Vytvořil multidisciplinární soubory polních dat o účinnosti, reziduích v plodinách, povrchových vodách a expozici obsluhy i okolních osob na podporu regulační rovnocennosti s pozemními postřikovači."
+      },
+      {
+        "en-GB": "Validated targeted spot-spraying (4–10 L/ha) and band treatments (6–8 L/ha) using air-induction anti-drift nozzles across woody and arable crops.",
+        "pt-PT": "Validou tratamentos localizados (4–10 L/ha) e em bandas (6–8 L/ha) com bicos de indução de ar antideriva em culturas lenhosas e arvenses.",
+        "es-ES": "Validó tratamientos localizados (4–10 L/ha) y en bandas (6–8 L/ha) mediante boquillas antideriva de inyección de aire en cultivos leñosos y herbáceos.",
+        "it-IT": "Ha validato trattamenti localizzati mirati (4–10 L/ha) e applicazioni a bande (6–8 L/ha) con ugelli antideriva a iniezione d'aria in colture arboree ed erbacee.",
+        "fr-FR": "A validé des traitements localisés (4–10 L/ha) et en bandes (6–8 L/ha) à l'aide de buses antidérive à injection d'air sur des cultures pérennes et des grandes cultures.",
+        "nl-BE": "Valideerde gerichte spot-spraying (4–10 L/ha) en rijenbehandelingen (6–8 L/ha) met driftreducerende luchtinjectiedoppen in houtige en akkerbouwgewassen.",
+        "pl-PL": "Zwalidował ukierunkowany zabieg punktowy (4–10 L/ha) oraz zabiegi pasowe (6–8 L/ha) z użyciem eżektorowych rozpylaczy antyznoszeniowych w uprawach drzewiastych i polowych.",
+        "el-CY": "Επικύρωσε στοχευμένες τοπικές εφαρμογές (4–10 L/ha) και ζωνικές εφαρμογές (6–8 L/ha) με ακροφύσια έγχυσης αέρα μείωσης διασποράς σε δενδρώδεις και αροτραίες καλλιέργειες.",
+        "cs-CZ": "Validoval cílený bodový postřik (4–10 l/ha) a pásovou aplikaci (6–8 l/ha) pomocí injektorových protiúletových trysek u dřevin i polních plodin."
+      }
+    ],
+    "doiOrUrl": "https://gophytodron.es/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-drive-safe",
+    "category": "projects",
+    "shortName": "DRIVE-SAFE",
+    "period": "2026–2029",
+    "entityRole": "coordinator",
+    "entityName": "Universitat Politècnica de Catalunya — UPC (UMA) & University of Zaragoza — UNIZAR (Spain)",
+    "title": {
+      "en-GB": "Safe, Efficient & Adjusted Variable-Rate Drone Spraying",
+      "pt-PT": "Pulverização Segura, Eficiente e Ajustada a Taxa Variável com Drones",
+      "es-ES": "Pulverización Segura, Eficiente y Ajustada a Dosis Variable con Drones",
+      "it-IT": "Irrorazione Sicura, Efficiente e Regolata a Dose Variabile con Droni",
+      "fr-FR": "Pulvérisation Sûre, Efficace et Ajustée à Dose Variable par Drone",
+      "nl-BE": "Veilige, Efficiënte & Aangepaste Variabele-Dosering Dronebespuiting",
+      "pl-PL": "Bezpieczne, Wydajne i Precyzyjnie Dostosowane Opryskiwanie Dronem ze Zmienną Dawką",
+      "el-CY": "Ασφαλής, Αποδοτικός & Προσαρμοσμένος Ψεκασμός Μεταβλητής Δόσης με Drones",
+      "cs-CZ": "Bezpečný, efektivní a přizpůsobený postřik dronem s variabilní dávkou"
+    },
+    "focus": {
+      "en-GB": "Variable-Rate UASS Application, Canopy Deposition & Operational Safety",
+      "pt-PT": "Aplicação a Taxa Variável com UASS, Deposição na Copa & Segurança Operacional",
+      "es-ES": "Aplicación a Dosis Variable con UASS, Deposición en Copa y Seguridad Operacional",
+      "it-IT": "Applicazione a Dose Variabile con UASS, Deposizione nella Chioma e Sicurezza Operativa",
+      "fr-FR": "Application à Dose Variable par UASS, Dépôt dans la Canopée et Sécurité Opérationnelle",
+      "nl-BE": "Variabele-Dosering UASS-Toepassing, Bladerdakafzetting & Operationele Veiligheid",
+      "pl-PL": "Aplikacja UASS ze Zmienną Dawką, Depozycja w Koronie i Bezpieczeństwo Operacyjne",
+      "el-CY": "Εφαρμογή Μεταβλητής Δόσης UASS, Απόθεση στο Φύλλωμα & Επιχειρησιακή Ασφάλεια",
+      "cs-CZ": "Aplikace UASS s variabilní dávkou, depozice v porostu a provozní bezpečnost"
+    },
+    "crops": {
+      "en-GB": "Low-Growing Arable Crops, Vineyards & Olive Groves",
+      "pt-PT": "Culturas Arvenses Baixas, Vinha & Olival",
+      "es-ES": "Cultivos Herbáceos de Porte Bajo, Viñedo y Olivar",
+      "it-IT": "Colture Seminative a Basso Sviluppo, Vigneti e Oliveti",
+      "fr-FR": "Grandes Cultures Basses, Vignobles et Oliveraies",
+      "nl-BE": "Laaggroeiende Akkerbouwgewassen, Wijngaarden & Olijfgaarden",
+      "pl-PL": "Niskie Uprawy Polowe, Winnice i Gaje Oliwne",
+      "el-CY": "Χαμηλές Αροτραίες Καλλιέργειες, Αμπελώνες & Ελαιώνες",
+      "cs-CZ": "Nízké polní plodiny, vinice a olivové háje"
+    },
+    "publishedFindings": [],
+    "doiOrUrl": "https://uma.upc.edu/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-wur-precision",
+    "category": "projects",
+    "shortName": "WUR · Precision UAS",
+    "period": "2019–2025",
+    "entityRole": "coordinator",
+    "entityName": "Wageningen University & Research — WUR (Netherlands)",
+    "title": {
+      "en-GB": "Sensor-Guided Spot-Spraying & Protected-Crop UAS Application",
+      "pt-PT": "Pulverização Localizada Guiada por Sensores & Aplicação com UAS em Culturas Protegidas",
+      "es-ES": "Pulverización Localizada Guiada por Sensores y Aplicación con UAS en Cultivos Protegidos",
+      "it-IT": "Irrorazione Localizzata Guidata da Sensori e Applicazione con UAS in Colture Protette",
+      "fr-FR": "Pulvérisation Localisée Guidée par Capteurs et Application par UAS sous Abris",
+      "nl-BE": "Sensorgestuurde Spot-Spraying & UAS-Toepassing in Beschermde Teelten",
+      "pl-PL": "Miejscowe Opryskiwanie Kierowane Czujnikami i Aplikacja UAS w Uprawach Pod Osłonami",
+      "el-CY": "Τοπική Εφαρμογή Καθοδηγούμενη από Αισθητήρες & Εφαρμογή UAS σε Προστατευόμενες Καλλιέργειες",
+      "cs-CZ": "Senzorem řízený bodový postřik a aplikace UAS v chráněných kulturách"
+    },
+    "focus": {
+      "en-GB": "Site-Specific Weed Spot-Spraying, Drift Reduction & Greenhouse Spraying",
+      "pt-PT": "Pulverização Localizada de Infestantes, Redução de Deriva & Aplicação em Estufas",
+      "es-ES": "Pulverización Localizada de Malas Hierbas, Reducción de Deriva y Aplicación en Invernaderos",
+      "it-IT": "Diserbo Localizzato Sito-Specifico, Riduzione della Deriva e Irrorazione in Serra",
+      "fr-FR": "Désherbage Localisé Ciblé, Réduction de la Dérive et Pulvérisation sous Serre",
+      "nl-BE": "Plaatsspecifieke Onkruidbespuiting, Driftreductie & Kasbespuiting",
+      "pl-PL": "Miejscowe Zwalczanie Chwastów, Ograniczanie Znoszenia i Opryski Szklarniowe",
+      "el-CY": "Στοχευμένη Τοπική Εφαρμογή Ζιζανιοκτονίας, Μείωση Διασποράς & Ψεκασμός σε Θερμοκήπια",
+      "cs-CZ": "Místně specifické ničení plevelů, snižování úletu a postřik ve sklenících"
+    },
+    "crops": {
+      "en-GB": "Arable Crops & Protected Horticulture (Greenhouses)",
+      "pt-PT": "Culturas Arvenses & Horticultura Protegida (Estufas)",
+      "es-ES": "Cultivos Herbáceos Extensivos y Horticultura Protegida (Invernaderos)",
+      "it-IT": "Colture Seminative e Orticoltura Protetta (Serre)",
+      "fr-FR": "Grandes Cultures et Horticulture Protégée (Serres)",
+      "nl-BE": "Akkerbouwgewassen & Beschermde Tuinbouw (Serres)",
+      "pl-PL": "Uprawy Polowe i Ogrodnictwo Pod Osłonami (Szklarnie)",
+      "el-CY": "Αροτραίες Καλλιέργειες & Προστατευόμενη Κηπευτική (Θερμοκήπια)",
+      "cs-CZ": "Polní plodiny a chráněné zahradnictví (skleníky)"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Evaluated sensor- and map-guided site-specific spot-spraying with UAS in arable fields to target weed patches while minimising off-target drift across surface-water networks.",
+        "pt-PT": "Avaliou a pulverização localizada (spot-spraying) guiada por sensores e mapas com UAS em culturas arvenses para tratar focos de infestantes minimizando a deriva sobre águas superficiais.",
+        "es-ES": "Evaluó la pulverización localizada guiada por sensores y mapas con UAS en campos herbáceos para tratar rodales de malas hierbas minimizando la deriva fuera del objetivo sobre redes de aguas superficiales.",
+        "it-IT": "Ha valutato l'irrorazione localizzata guidata da sensori e mappe con UAS in pieno campo per colpire i focolai di infestanti riducendo al minimo la deriva fuori bersaglio sulle reti idriche superficiali.",
+        "fr-FR": "A évalué la pulvérisation localisée guidée par capteurs et cartes avec UAS en grandes cultures pour cibler les foyers d'adventices tout en minimisant la dérive hors cible vers les réseaux d'eaux de surface.",
+        "nl-BE": "Evalueerde sensor- en kaartgestuurde plaatsspecifieke spot-spraying met UAS op akkerbouwpercelen om onkruidhaarden aan te pakken en drift buiten het doelgebied naar oppervlaktewaternetwerken te minimaliseren.",
+        "pl-PL": "Ocenił kierowane czujnikami i mapami miejscowe opryskiwanie punktowe z użyciem UAS na polach uprawnych w celu zwalczania skupisk chwastów przy jednoczesnym minimalizowaniu znoszenia poza cel nad siecią wód powierzchniowych.",
+        "el-CY": "Αξιολόγησε τον τοπικό ψεκασμό με UAS καθοδηγούμενο από αισθητήρες και χάρτες σε αροτραίες καλλιέργειες για την αντιμετώπιση εστιών ζιζανίων ελαχιστοποιώντας τη διασπορά εκτός στόχου σε δίκτυα επιφανειακών υδάτων.",
+        "cs-CZ": "Vyhodnotil senzory a mapami řízený místně specifický bodový postřik pomocí UAS na polích za účelem cíleného zásahu ohnisek plevelů při minimalizaci úletu mimo cíl nad sítí povrchových vod."
+      },
+      {
+        "en-GB": "Investigated controlled UAS spraying protocols in protected greenhouse environments to reduce operator exposure during crop protection treatments.",
+        "pt-PT": "Investigou protocolos controlados de pulverização com UAS em ambientes protegidos de estufa para reduzir a exposição do operador durante tratamentos fitossanitários.",
+        "es-ES": "Investigó protocolos controlados de pulverización con UAS en entornos protegidos de invernadero para reducir la exposición del operador durante los tratamientos fitosanitarios.",
+        "it-IT": "Ha studiato protocolli controllati di irrorazione con UAS in ambienti protetti di serra per ridurre l'esposizione dell'operatore durante i trattamenti fitosanitari.",
+        "fr-FR": "A étudié des protocoles contrôlés de pulvérisation par UAS en environnement protégé de serre afin de réduire l'exposition de l'opérateur lors des traitements phytosanitaires.",
+        "nl-BE": "Onderzocht gecontroleerde UAS-spuitprotocollen in beschermde kasomgevingen om de blootstelling van de gebruiker tijdens gewasbeschermingsbehandelingen te verminderen.",
+        "pl-PL": "Zbadał kontrolowane protokoły oprysków UAS w chronionych środowiskach szklarniowych w celu ograniczenia narażenia operatora podczas zabiegów ochrony roślin.",
+        "el-CY": "Διερεύνησε ελεγχόμενα πρωτόκολλα ψεκασμού UAS σε προστατευόμενα περιβάλλοντα θερμοκηπίων για τη μείωση της έκθεσης του χειριστή κατά τις φυτοπροστατευτικές επεμβάσεις.",
+        "cs-CZ": "Zkoumal řízené protokoly postřiku pomocí UAS v chráněném prostředí skleníků s cílem snížit expozici obsluhy během ošetření na ochranu rostlin."
+      }
+    ],
+    "doiOrUrl": "https://www.wur.nl/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-zhaw-downwash",
+    "category": "projects",
+    "shortName": "ZHAW · Steep-Slope UAS",
+    "period": "2020–2025",
+    "entityRole": "coordinator",
+    "entityName": "Zurich University of Applied Sciences — ZHAW (Centre for Aviation & IUNR, Switzerland)",
+    "title": {
+      "en-GB": "Rotor Downwash Aerodynamics & Flight Trajectory Optimisation on Steep Slopes",
+      "pt-PT": "Aerodinâmica do Fluxo Downwash & Otimização de Trajetória de Voo em Encostas",
+      "es-ES": "Aerodinámica del Flujo Downwash del Rotor y Optimización de Trayectorias de Vuelo en Pendientes Pronunciadas",
+      "it-IT": "Aerodinamica del Flusso Downwash dei Rotori e Ottimizzazione delle Traiettorie di Volo su Pendii Ripidi",
+      "fr-FR": "Aérodynamique du Flux Downwash des Rotors et Optimisation des Trajectoires de Vol en Forte Pente",
+      "nl-BE": "Aerodynamica van Rotor-Downwash & Optimalisatie van Vluchttrajecten op Steile Hellingen",
+      "pl-PL": "Aerodynamika Strumienia Zaśmigłowego Rotorów i Optymalizacja Trajektorii Lotu na Stromych Zboczach",
+      "el-CY": "Αεροδυναμική Καθοδικής Ροής Στροφείων & Βελτιστοποίηση Τροχιάς Πτήσης σε Απότομες Κλίσεις",
+      "cs-CZ": "Aerodynamika sestupného proudění rotorů a optimalizace letových trajektorií na strmých svazích"
+    },
+    "focus": {
+      "en-GB": "Rotor Downwash Dynamics, Droplet Dispersion & Terrain-Following Trajectories",
+      "pt-PT": "Dinâmica de Fluxo Downwash, Dispersão de Gotas & Trajetórias de Seguimento de Terreno",
+      "es-ES": "Dinámica del Flujo Downwash del Rotor, Dispersión de Gotas y Trayectorias de Seguimiento del Terreno",
+      "it-IT": "Dinamica del Flusso Downwash dei Rotori, Dispersione delle Gocce e Traiettorie di Seguimento del Terreno",
+      "fr-FR": "Dynamique du Flux Downwash des Rotors, Dispersion des Gouttelettes et Trajectoires de Suivi de Terrain",
+      "nl-BE": "Dynamica van Rotor-Downwash, Druppelverspreiding & Terreinvolgende Trajecten",
+      "pl-PL": "Dynamika Strumienia Zaśmigłowego Rotorów, Dyspersja Kropel i Trajektorie Śledzenia Terenu",
+      "el-CY": "Δυναμική Καθοδικής Ροής Στροφείων, Διασπορά Σταγονιδίων & Τροχιές Ακολούθησης Εδάφους",
+      "cs-CZ": "Dynamika sestupného proudění rotorů, disperze kapek a trajektorie kopírování terénu"
+    },
+    "crops": {
+      "en-GB": "Steep-Slope Viticulture",
+      "pt-PT": "Viticultura de Encosta Íngreme",
+      "es-ES": "Viticultura en Pendiente Pronunciada",
+      "it-IT": "Viticoltura su Pendii Ripidi",
+      "fr-FR": "Viticulture en Forte Pente",
+      "nl-BE": "Wijnbouw op Steile Hellingen",
+      "pl-PL": "Uprawa Winorośli na Stromych Zboczach",
+      "el-CY": "Αμπελουργία Απότομων Κλίσεων",
+      "cs-CZ": "Vinohradnictví na strmých svazích"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Analysed multi-rotor downwash airflow and droplet dispersion across stepped vineyard rows, supporting Agroscope and Swiss federal operational approval criteria.",
+        "pt-PT": "Analisou o fluxo aerodinâmico dos rotores (downwash) e a dispersão de gotas em vinhas em socalcos, apoiando os critérios suíços de homologação operacional da Agroscope.",
+        "es-ES": "Analizó el flujo de aire descendente multirotor (downwash) y la dispersión de gotas en hileras de viñedo en terrazas, respaldando los criterios de aprobación operacional de Agroscope y las autoridades federales suizas.",
+        "it-IT": "Ha analizzato il flusso d'aria downwash multirotore e la dispersione delle gocce nei filari di vigneto a terrazze, supportando i criteri operativi di omologazione di Agroscope e delle autorità federali svizzere.",
+        "fr-FR": "A analysé le flux d'air descendant multirotor (downwash) et la dispersion des gouttelettes dans les rangs de vignes en terrasses, appuyant les critères fédéraux suisses d'homologation opérationnelle d'Agroscope.",
+        "nl-BE": "Analyseerde de multirotor-downwashluchtstroom en druppelverspreiding over geterrasseerde wijngaardrijen ter ondersteuning van de operationele goedkeuringscriteria van Agroscope en de Zwitserse federale overheid.",
+        "pl-PL": "Przeanalizował wielowirnikowy strumień zaśmigłowy (downwash) oraz dyspersję kropel w tarasowych rzędach winorośli, wspierając kryteria operacyjnego dopuszczenia stosowane przez Agroscope i szwajcarskie władze federalne.",
+        "el-CY": "Ανέλυσε την καθοδική ροή αέρα πολλαπλών στροφείων και τη διασπορά σταγονιδίων σε αναβαθμίδες αμπελώνων, υποστηρίζοντας τα κριτήρια επιχειρησιακής έγκρισης της Agroscope και των ελβετικών ομοσπονδιακών αρχών.",
+        "cs-CZ": "Analyzoval sestupné proudění vícerotorového UAS a rozptyl kapek nad terasovitými řádky vinic, čímž podpořil provozní schvalovací kritéria organizace Agroscope a švýcarských federálních úřadů."
+      },
+      {
+        "en-GB": "Demonstrated that terrain-following flight trajectory optimisation maintains uniform canopy clearance and reduces turbulent drift rebound on steep gradients.",
+        "pt-PT": "Demonstrou que a otimização da trajetória de voo com seguimento de terreno mantém distância uniforme à copa e reduz o ressalto turbulento de deriva em encostas declivosas.",
+        "es-ES": "Demostró que la optimización de trayectorias de vuelo con seguimiento del terreno mantiene una distancia uniforme sobre la copa y reduce el rebote turbulento de deriva en pendientes pronunciadas.",
+        "it-IT": "Ha dimostrato che l'ottimizzazione della traiettoria di volo con inseguimento del terreno mantiene una distanza uniforme dalla chioma e riduce il rimbalzo turbolento della deriva su forti pendenze.",
+        "fr-FR": "A démontré que l'optimisation de la trajectoire de vol en suivi de terrain maintient une garde uniforme au couvert végétal et réduit le rebond turbulent de dérive sur fortes pentes.",
+        "nl-BE": "Toonde aan dat optimalisatie van terreinvolgende vluchttrajecten een uniforme hoogte boven het bladerdak behoudt en turbulente driftterugkaatsing op steile hellingen vermindert.",
+        "pl-PL": "Wykazał, że optymalizacja trajektorii lotu ze śledzeniem ukształtowania terenu utrzymuje stały prześwit nad koroną i ogranicza turbulentne odbicie znoszenia na stromych spadkach.",
+        "el-CY": "Κατέδειξε ότι η βελτιστοποίηση τροχιάς πτήσης με παρακολούθηση ανάγλυφου διατηρεί ομοιόμορφη απόσταση από το φύλλωμα και μειώνει την τυρβώδη αναπήδηση διασποράς σε απότομες κλίσεις.",
+        "cs-CZ": "Prokázal, že optimalizace letové trajektorie s kopírováním terénu udržuje rovnoměrnou světlou výšku nad porostem a omezuje turbulentní odraz úletu na strmých svazích."
+      }
+    ],
+    "doiOrUrl": "https://www.zhaw.ch/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-go-dronsafe",
+    "category": "projects",
+    "shortName": "GO DRONSafe",
+    "period": "2022–2024",
+    "entityRole": "coordinator",
+    "entityName": "Spanish Supra-Autonomous Operational Group (EAFRD / MAPA, Spain)",
+    "title": {
+      "en-GB": "Operational Safety & Airspace Interoperability for Agricultural UAS",
+      "pt-PT": "Segurança Operacional & Interoperabilidade no Espaço Aéreo para UAS Agrícolas",
+      "es-ES": "Seguridad Operacional e Interoperabilidad en el Espacio Aéreo para UAS Agrícolas",
+      "it-IT": "Sicurezza Operativa e Interoperabilità nello Spazio Aereo per UAS Agricoli",
+      "fr-FR": "Sécurité Opérationnelle et Interopérabilité dans l'Espace Aérien pour les UAS Agricoles",
+      "nl-BE": "Operationele Veiligheid & Luchtruiminteroperabiliteit voor Agrarische UAS",
+      "pl-PL": "Bezpieczeństwo Operacyjne i Interoperacyjność w Przestrzeni Powietrznej dla Rolniczych UAS",
+      "el-CY": "Επιχειρησιακή Ασφάλεια & Διαλειτουργικότητα Εναέριου Χώρου για Γεωργικά UAS",
+      "cs-CZ": "Provozní bezpečnost a interoperabilita vzdušného prostoru pro zemědělské UAS"
+    },
+    "focus": {
+      "en-GB": "Aeronautical Risk Mitigation, SORA Procedures & Airspace Interoperability",
+      "pt-PT": "Mitigação de Risco Aeronáutico, Procedimentos SORA & Interoperabilidade",
+      "es-ES": "Mitigación del Riesgo Aeronáutico, Procedimientos SORA e Interoperabilidad en el Espacio Aéreo",
+      "it-IT": "Mitigazione del Rischio Aeronautico, Procedure SORA e Interoperabilità nello Spazio Aereo",
+      "fr-FR": "Atténuation du Risque Aéronautique, Procédures SORA et Interopérabilité dans l'Espace Aérien",
+      "nl-BE": "Beperking van Luchtvaartrisico's, SORA-Procedures & Luchtruiminteroperabiliteit",
+      "pl-PL": "Ograniczanie Ryzyka Lotniczego, Procedury SORA i Interoperacyjność Przestrzeni Powietrznej",
+      "el-CY": "Μετριασμός Αεροναυτικού Κινδύνου, Διαδικασίες SORA & Διαλειτουργικότητα Εναέριου Χώρου",
+      "cs-CZ": "Zmírňování leteckých rizik, postupy SORA a interoperabilita vzdušného prostoru"
+    },
+    "crops": {
+      "en-GB": "All Agricultural Operations (Operational Safety Framework)",
+      "pt-PT": "Todas as Operações Agrícolas (Quadro de Segurança Operacional)",
+      "es-ES": "Todas las Operaciones Agrícolas (Marco de Seguridad Operacional)",
+      "it-IT": "Tutte le Operazioni Agricole (Quadro di Sicurezza Operativa)",
+      "fr-FR": "Toutes les Opérations Agricoles (Cadre de Sécurité Opérationnelle)",
+      "nl-BE": "Alle Landbouwactiviteiten (Operationeel Veiligheidskader)",
+      "pl-PL": "Wszystkie Operacje Rolnicze (Ramy Bezpieczeństwa Operacyjnego)",
+      "el-CY": "Όλες οι Γεωργικές Εργασίες (Πλαίσιο Επιχειρησιακής Ασφάλειας)",
+      "cs-CZ": "Všechny zemědělské operace (rámec provozní bezpečnosti)"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Developed standardised operational safety protocols, pre-flight risk checklists, and airspace coordination procedures for agricultural UAS operations in rural environments.",
+        "pt-PT": "Desenvolveu protocolos normalizados de segurança operacional, listas de verificação pré-voo e procedimentos de coordenação no espaço aéreo para operações agrícolas com UAS.",
+        "es-ES": "Desarrolló protocolos normalizados de seguridad operacional, listas de comprobación de riesgo prevuelo y procedimientos de coordinación del espacio aéreo para operaciones agrícolas con UAS en entornos rurales.",
+        "it-IT": "Ha sviluppato protocolli standardizzati di sicurezza operativa, checklist di valutazione del rischio pre-volo e procedure di coordinamento dello spazio aereo per operazioni agricole con UAS in contesti rurali.",
+        "fr-FR": "A élaboré des protocoles normalisés de sécurité opérationnelle, des listes de vérification des risques avant vol et des procédures de coordination de l'espace aérien pour les opérations agricoles par UAS en milieu rural.",
+        "nl-BE": "Ontwikkelde gestandaardiseerde operationele veiligheidsprotocollen, risicochecklists vóór de vlucht en procedures voor luchtruimcoördinatie bij agrarische UAS-operaties in landelijke gebieden.",
+        "pl-PL": "Opracował znormalizowane protokoły bezpieczeństwa operacyjnego, listy kontrolne ryzyka przed lotem oraz procedury koordynacji przestrzeni powietrznej dla operacji rolniczych z udziałem UAS na obszarach wiejskich.",
+        "el-CY": "Ανέπτυξε τυποποιημένα πρωτόκολλα επιχειρησιακής ασφάλειας, λίστες ελέγχου κινδύνου προ πτήσης και διαδικασίες συντονισμού εναέριου χώρου για γεωργικές επιχειρήσεις UAS σε αγροτικά περιβάλλοντα.",
+        "cs-CZ": "Vypracoval standardizované protokoly provozní bezpečnosti, předletové kontrolní seznamy rizik a postupy koordinace vzdušného prostoru pro zemědělský provoz UAS ve venkovském prostředí."
+      },
+      {
+        "en-GB": "Complements agronomic efficacy trials (such as GO PhytoDron) by addressing EASA Specific Category operational safety and operator training requirements.",
+        "pt-PT": "Complementa ensaios de eficácia agronómica (como o GO PhytoDron) ao abordar os requisitos de segurança operacional em Categoria Específica EASA e formação de operadores.",
+        "es-ES": "Complementa los ensayos de eficacia agronómica (como GO PhytoDron) al abordar los requisitos de seguridad operacional en Categoría Específica de la EASA y la formación de operadores.",
+        "it-IT": "Integra le prove di efficacia agronomica (come GO PhytoDron) affrontando i requisiti di sicurezza operativa nella Categoria Specifica EASA e la formazione degli operatori.",
+        "fr-FR": "Complète les essais d'efficacité agronomique (tels que GO PhytoDron) en traitant les exigences de sécurité opérationnelle en catégorie spécifique de l'EASA et de formation des opérateurs.",
+        "nl-BE": "Vult agronomische werkzaamheidsproeven (zoals GO PhytoDron) aan door in te gaan op de operationele veiligheids- en opleidingseisen binnen de specifieke categorie van EASA.",
+        "pl-PL": "Uzupełnia badania skuteczności agronomicznej (takie jak GO PhytoDron), uwzględniając wymogi bezpieczeństwa operacyjnego w kategorii szczególnej EASA oraz szkolenie operatorów.",
+        "el-CY": "Συμπληρώνει τις δοκιμές αγρονομικής αποτελεσματικότητας (όπως το GO PhytoDron) καλύπτοντας τις απαιτήσεις επιχειρησιακής ασφάλειας της Ειδικής Κατηγορίας EASA και εκπαίδευσης χειριστών.",
+        "cs-CZ": "Doplňuje pokusy agronomické účinnosti (například GO PhytoDron) řešením požadavků na provozní bezpečnost ve specifické kategorii EASA a na výcvik provozovatelů."
+      }
+    ],
+    "doiOrUrl": "https://www.mapa.gob.es/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-dlr-ivi-geisenheim",
+    "category": "projects",
+    "shortName": "DLR · IVI · Geisenheim",
+    "period": "2020–2024",
+    "entityRole": "coordinator",
+    "entityName": "DLR · Fraunhofer IVI · Hochschule Geisenheim University · JKI (Germany)",
+    "title": {
+      "en-GB": "Interdisciplinary Assessment of Agricultural UAS Integration & Safety",
+      "pt-PT": "Avaliação Interdisciplinar da Integração & Segurança de UAS na Agricultura",
+      "es-ES": "Evaluación Interdisciplinar de la Integración y Seguridad de los UAS Agrícolas",
+      "it-IT": "Valutazione Interdisciplinare dell'Integrazione e Sicurezza degli UAS Agricoli",
+      "fr-FR": "Évaluation Interdisciplinaire de l'Intégration et de la Sécurité des UAS Agricoles",
+      "nl-BE": "Interdisciplinaire Beoordeling van Integratie & Veiligheid van Agrarische UAS",
+      "pl-PL": "Interdyscyplinarna Ocena Integracji i Bezpieczeństwa Rolniczych UAS",
+      "el-CY": "Διεπιστημονική Αξιολόγηση Ενσωμάτωσης & Ασφάλειας Γεωργικών UAS",
+      "cs-CZ": "Interdisciplinární hodnocení integrace a bezpečnosti zemědělských UAS"
+    },
+    "focus": {
+      "en-GB": "Airspace Integration, Flight Safety & Steep-Slope Viticulture Operations",
+      "pt-PT": "Integração no Espaço Aéreo, Segurança de Voo & Viticultura de Encosta",
+      "es-ES": "Integración en el Espacio Aéreo, Seguridad de Vuelo y Operaciones en Viticultura de Pendiente",
+      "it-IT": "Integrazione nello Spazio Aereo, Sicurezza del Volo e Operazioni in Viticoltura su Pendio",
+      "fr-FR": "Intégration dans l'Espace Aérien, Sécurité des Vols et Opérations Viticoles en Forte Pente",
+      "nl-BE": "Luchtruimintegratie, Vliegveiligheid & Wijnbouwoperaties op Steile Hellingen",
+      "pl-PL": "Integracja z Przestrzenią Powietrzną, Bezpieczeństwo Lotów i Operacje w Winnicach na Stromych Zboczach",
+      "el-CY": "Ενσωμάτωση στον Εναέριο Χώρο, Ασφάλεια Πτήσεων & Εργασίες σε Αμπελουργία Απότομων Κλίσεων",
+      "cs-CZ": "Integrace do vzdušného prostoru, bezpečnost letů a provoz ve vinicích na strmých svazích"
+    },
+    "crops": {
+      "en-GB": "Viticulture & Specialty Crops",
+      "pt-PT": "Vinha & Culturas Especiais",
+      "es-ES": "Viticultura y Cultivos Especializados",
+      "it-IT": "Viticoltura e Colture Specialistiche",
+      "fr-FR": "Viticulture et Cultures Spécialisées",
+      "nl-BE": "Wijnbouw & Speciale Teelten",
+      "pl-PL": "Winorośl i Uprawy Specjalistyczne",
+      "el-CY": "Αμπελουργία & Ειδικές Καλλιέργειες",
+      "cs-CZ": "Vinohradnictví a speciální plodiny"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Jointly evaluated flight control systems, operational safety, and regulatory integration pathways for agricultural spraying drones in steep-slope viticulture.",
+        "pt-PT": "Avaliou em conjunto sistemas de controlo de voo, segurança operacional e vias de integração regulamentar para drones de pulverização agrícola em viticultura de encosta.",
+        "es-ES": "Evaluó conjuntamente sistemas de control de vuelo, seguridad operacional y vías de integración reglamentaria para drones de pulverización agrícola en viticultura de pendiente pronunciada.",
+        "it-IT": "Ha valutato congiuntamente sistemi di controllo del volo, sicurezza operativa e percorsi di integrazione normativa per i droni agricoli da irrorazione nella viticoltura su pendii ripidi.",
+        "fr-FR": "A évalué conjointement les systèmes de commande de vol, la sécurité opérationnelle et les voies d'intégration réglementaire des drones de pulvérisation agricole en viticulture en forte pente.",
+        "nl-BE": "Beoordeelde gezamenlijk vluchtcontrolesystemen, operationele veiligheid en regelgevende integratietrajecten voor agrarische spuitdrones in wijnbouw op steile hellingen.",
+        "pl-PL": "Wspólnie ocenił systemy sterowania lotem, bezpieczeństwo operacyjne oraz ścieżki integracji regulacyjnej dla rolniczych dronów opryskowych w uprawie winorośli na stromych zboczach.",
+        "el-CY": "Αξιολόγησε από κοινού συστήματα ελέγχου πτήσης, επιχειρησιακή ασφάλεια και οδούς κανονιστικής ενσωμάτωσης για γεωργικά drones ψεκασμού στην αμπελουργία απότομων κλίσεων.",
+        "cs-CZ": "Společně zhodnotil systémy řízení letu, provozní bezpečnost a cesty regulační integrace pro zemědělské postřikové drony ve vinohradnictví na strmých svazích."
+      },
+      {
+        "en-GB": "Provided technical recommendations bridging civil aviation oversight (LBA/DFS) and plant protection equipment approval (JKI).",
+        "pt-PT": "Forneceu recomendações técnicas articulando a supervisão da aviação civil (LBA/DFS) e a homologação de equipamentos fitossanitários (JKI).",
+        "es-ES": "Aportó recomendaciones técnicas que vinculan la supervisión de la aviación civil (LBA/DFS) y la homologación de equipos fitosanitarios (JKI).",
+        "it-IT": "Ha fornito raccomandazioni tecniche di raccordo tra la vigilanza dell'aviazione civile (LBA/DFS) e l'omologazione delle attrezzature fitosanitarie (JKI).",
+        "fr-FR": "A formulé des recommandations techniques assurant la liaison entre la supervision de l'aviation civile (LBA/DFS) et l'homologation des équipements phytosanitaires (JKI).",
+        "nl-BE": "Leverde technische aanbevelingen die de brug slaan tussen toezicht door de burgerluchtvaart (LBA/DFS) en de goedkeuring van gewasbeschermingsapparatuur (JKI).",
+        "pl-PL": "Przedstawił zalecenia techniczne łączące nadzór lotnictwa cywilnego (LBA/DFS) oraz homologację sprzętu do ochrony roślin (JKI).",
+        "el-CY": "Παρείχε τεχνικές συστάσεις που γεφυρώνουν την εποπτεία πολιτικής αεροπορίας (LBA/DFS) και την έγκριση εξοπλισμού φυτοπροστασίας (JKI).",
+        "cs-CZ": "Poskytl technická doporučení propojující dohled civilního letectví (LBA/DFS) a schvalování zařízení pro ochranu rostlin (JKI)."
+      }
+    ],
+    "doiOrUrl": "https://www.dlr.de/",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-iso-22866",
+    "category": "iso_standard",
+    "shortName": "ISO 22866",
+    "period": "2005 (Rev.)",
+    "entityRole": "standard_body",
+    "entityName": "ISO/TC 23/SC 6 (International Organization for Standardization)",
+    "title": {
+      "en-GB": "Equipment for Crop Protection — Methods for Field Measurement of Spray Drift",
+      "pt-PT": "Equipamento de Proteção das Culturas — Métodos de Medição da Deriva de Pulverização em Campo",
+      "es-ES": "Equipos de Protección de Cultivos — Métodos de Medición en Campo de la Deriva de Pulverización",
+      "it-IT": "Attrezzature per la Protezione delle Colture — Metodi per la Misurazione in Campo della Deriva di Irrorazione",
+      "fr-FR": "Matériel de Protection des Cultures — Méthodes de Mesurage au Champ de la Dérive de Pulvérisation",
+      "nl-BE": "Apparatuur voor Gewasbescherming — Methoden voor Veldmeting van Spuitdrift",
+      "pl-PL": "Sprzęt do Ochrony Roślin — Metody Polowego Pomiaru Znoszenia Cieczy Opryskowej",
+      "el-CY": "Εξοπλισμός Φυτοπροστασίας — Μέθοδοι Μέτρησης Πεδίου της Διασποράς Ψεκασμού",
+      "cs-CZ": "Zařízení na ochranu rostlin — Metody polního měření úletu postřiku"
+    },
+    "focus": {
+      "en-GB": "Reference Field Drift Measurement Protocol (Ground & Aerial Comparison)",
+      "pt-PT": "Protocolo de Referência para Medição de Deriva em Campo (Comparação Terrestre/Aérea)",
+      "es-ES": "Protocolo de Referencia para la Medición de Deriva en Campo (Comparación Terrestre y Aérea)",
+      "it-IT": "Protocollo di Riferimento per la Misurazione della Deriva in Campo (Confronto Terrestre e Aereo)",
+      "fr-FR": "Protocole de Référence de Mesure de la Dérive au Champ (Comparaison Terrestre et Aérienne)",
+      "nl-BE": "Referentieprotocol voor Velddriftmeting (Vergelijking Grond & Lucht)",
+      "pl-PL": "Referencyjny Protokół Polowego Pomiaru Znoszenia (Porównanie Naziemne i Powietrzne)",
+      "el-CY": "Πρωτόκολλο Αναφοράς Μέτρησης Διασποράς Πεδίου (Επίγεια & Εναέρια Σύγκριση)",
+      "cs-CZ": "Referenční protokol polního měření úletu (srovnání pozemní a letecké aplikace)"
+    },
+    "crops": {
+      "en-GB": "All Arable & 3D Specialty Crops (Reference Drift Standard)",
+      "pt-PT": "Todas as Culturas Arvenses e Especiais 3D (Norma de Referência de Deriva)",
+      "es-ES": "Todos los Cultivos Herbáceos y Cultivos Especiales 3D (Norma de Referencia de Deriva)",
+      "it-IT": "Tutte le Colture Seminative e Specialistiche 3D (Norma di Riferimento per la Deriva)",
+      "fr-FR": "Toutes Grandes Cultures et Cultures Spécialisées 3D (Norme de Référence Dérive)",
+      "nl-BE": "Alle Akkerbouw- en 3D-Speciale Teelten (Referentienorm voor Drift)",
+      "pl-PL": "Wszystkie Uprawy Polowe i Przestrzenne 3D (Referencyjna Norma Znoszenia)",
+      "el-CY": "Όλες οι Αροτραίες & Τρισδιάστατες Ειδικές Καλλιέργειες (Πρότυπο Αναφοράς Διασποράς)",
+      "cs-CZ": "Všechny polní a prostorové 3D speciální plodiny (referenční norma pro úlet)"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Objective: Provides the foundational field methodology to quantify off-target spray drift carried outside the treated area by air currents, enabling direct comparison between candidate UASS setups and conventional reference sprayers.",
+        "pt-PT": "Objetivo: Fornece a metodologia base em campo para quantificar a deriva transportada para fora da área tratada pelas correntes de ar, permitindo comparar diretamente sistemas UASS com pulverizadores terrestres de referência.",
+        "es-ES": "Objetivo: Proporciona la metodología de campo fundamental para cuantificar la deriva de pulverización desplazada fuera del área tratada por las corrientes de aire, permitiendo la comparación directa entre configuraciones UASS candidatas y pulverizadores de referencia convencionales.",
+        "it-IT": "Obiettivo: Fornisce la metodologia di base in campo per quantificare la deriva fuori bersaglio trasportata dalle correnti d'aria al di fuori dell'area trattata, consentendo un confronto diretto tra configurazioni UASS candidate e irroratrici convenzionali di riferimento.",
+        "fr-FR": "Objectif : Fournit la méthodologie de terrain de référence pour quantifier la dérive hors cible entraînée hors de la zone traitée par les courants d'air, permettant une comparaison directe entre des configurations UASS candidates et des pulvérisateurs de référence conventionnels.",
+        "nl-BE": "Doelstelling: Biedt de fundamentele veldmethode om spuitdrift buiten het behandelde perceel door luchtstromen te kwantificeren, wat een rechtstreekse vergelijking tussen kandidaat-UASS-opstellingen en conventionele referentiespuiten mogelijk maakt.",
+        "pl-PL": "Cel: Zapewnia podstawową metodykę polową ilościowego oznaczania znoszenia cieczy poza obszar opryskiwany przez prądy powietrza, umożliwiając bezpośrednie porównanie badanych konfiguracji UASS z konwencjonalnymi opryskiwaczami referencyjnymi.",
+        "el-CY": "Στόχος: Παρέχει τη θεμελιώδη μεθοδολογία πεδίου για την ποσοτικοποίηση της διασποράς ψεκασμού εκτός στόχου που μεταφέρεται εκτός της ψεκαζόμενης περιοχής από ρεύματα αέρα, επιτρέποντας άμεση σύγκριση μεταξύ υποψήφιων διατάξεων UASS και συμβατικών ψεκαστήρων αναφοράς.",
+        "cs-CZ": "Cíl: Poskytuje základní polní metodiku pro kvantifikaci úletu postřiku mimo cílovou plochu vlivem proudění vzduchu, čímž umožňuje přímé srovnání posuzovaných sestav UASS s konvenčními referenčními postřikovači."
+      },
+      {
+        "en-GB": "Tests & Verification: Defines horizontal ground collectors (petri dishes/strips) at standardised downwind distances, vertical airborne drift lines, tracer recovery analysis, and meteorological logging criteria.",
+        "pt-PT": "Ensaios e Verificação: Define coletores horizontais no solo a distâncias normalizadas a sotavento, linhas verticais de deriva aérea, análise quantitativa de traçadores e critérios de registo meteorológico.",
+        "es-ES": "Ensayos y Verificación: Define colectores horizontales en el suelo (placas de Petri o tiras) a distancias normalizadas a sotavento, líneas verticales de deriva aérea, análisis de recuperación de trazadores y criterios de registro meteorológico.",
+        "it-IT": "Test e Verifica: Definisce collettori orizzontali al suolo (piastre Petri o strisce) a distanze normalizzate sottovento, linee verticali di deriva aerea, analisi di recupero dei traccianti e criteri di registrazione meteorologica.",
+        "fr-FR": "Essais et Vérification : Définit des collecteurs horizontaux au sol (boîtes de Petri ou bandelettes) à des distances sous le vent normalisées, des lignes verticales de dérive aérienne, l'analyse de récupération des traceurs et des critères d'enregistrement météorologique.",
+        "nl-BE": "Tests en Verificatie: Definieert horizontale grondcollectoren (petrischalen/strips) op gestandaardiseerde benedenwindse afstanden, verticale luchtdriftlijnen, analyse van tracerterugwinning en criteria voor meteorologische registratie.",
+        "pl-PL": "Badania i Weryfikacja: Definiuje poziome kolektory gruntowe (szalki Petriego/paski) w znormalizowanych odległościach po stronie zawietrznej, pionowe linie pomiaru znoszenia powietrznego, analizę odzysku znacznika oraz kryteria rejestracji meteorologicznej.",
+        "el-CY": "Δοκιμές και Επαλήθευση: Ορίζει οριζόντιους συλλέκτες εδάφους (τρυβλία Petri/ταινίες) σε τυποποιημένες αποστάσεις υπήνεμα, κατακόρυφες γραμμές αερομεταφερόμενης διασποράς, ανάλυση ανάκτησης ιχνηθέτη και κριτήρια μετεωρολογικής καταγραφής.",
+        "cs-CZ": "Zkoušky a ověřování: Definuje horizontální pozemní kolektory (Petriho misky/pásky) ve standardizovaných závětrných vzdálenostech, svislé linie vzdušného úletu, analýzu výtěžnosti stopovače a kritéria meteorologického záznamu."
+      }
+    ],
+    "doiOrUrl": "https://www.iso.org/standard/35133.html",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-iso-22369",
+    "category": "iso_standard",
+    "shortName": "ISO 22369-1/-2",
+    "period": "2006–2010",
+    "entityRole": "standard_body",
+    "entityName": "ISO/TC 23/SC 6 (International Organization for Standardization)",
+    "title": {
+      "en-GB": "Crop Protection Equipment — Drift Classification of Spraying Equipment",
+      "pt-PT": "Equipamento de Proteção das Culturas — Classificação de Deriva de Equipamentos",
+      "es-ES": "Equipos de Protección de Cultivos — Clasificación de la Deriva de los Equipos de Pulverización",
+      "it-IT": "Attrezzature per la Protezione delle Colture — Classificazione della Deriva delle Attrezzature di Irrorazione",
+      "fr-FR": "Matériel de Protection des Cultures — Classification de la Dérive des Équipements de Pulvérisation",
+      "nl-BE": "Apparatuur voor Gewasbescherming — Driftclassificatie van Spuitapparatuur",
+      "pl-PL": "Sprzęt do Ochrony Roślin — Klasyfikacja Znoszenia Sprzętu Opryskowego",
+      "el-CY": "Εξοπλισμός Φυτοπροστασίας — Ταξινόμηση Διασποράς Εξοπλισμού Ψεκασμού",
+      "cs-CZ": "Zařízení na ochranu rostlin — Klasifikace úletu postřikového zařízení"
+    },
+    "focus": {
+      "en-GB": "Drift-Reduction Classification Classes (50%, 75%, 90%, 95% Drift Reduction)",
+      "pt-PT": "Classes de Redução de Deriva (50%, 75%, 90% e 95% de Redução)",
+      "es-ES": "Clases de Reducción de Deriva (50 %, 75 %, 90 % y 95 % de Reducción de Deriva)",
+      "it-IT": "Classi di Riduzione della Deriva (50%, 75%, 90%, 95% di Riduzione della Deriva)",
+      "fr-FR": "Classes de Réduction de la Dérive (50 %, 75 %, 90 %, 95 % de Réduction de la Dérive)",
+      "nl-BE": "Driftreductieklassen (50%, 75%, 90%, 95% Driftreductie)",
+      "pl-PL": "Klasy Ograniczania Znoszenia (50%, 75%, 90%, 95% Redukcji Znoszenia)",
+      "el-CY": "Κατηγορίες Μείωσης Διασποράς (50%, 75%, 90%, 95% Μείωση Διασποράς)",
+      "cs-CZ": "Třídy snížení úletu (50 %, 75 %, 90 %, 95 % snížení úletu)"
+    },
+    "crops": {
+      "en-GB": "All Crops (Spray Drift Reduction Technology — SDRT Classification)",
+      "pt-PT": "Todas as Culturas (Classificação de Tecnologias de Redução de Deriva — TRD)",
+      "es-ES": "Todos los Cultivos (Clasificación de Tecnologías de Reducción de Deriva — TRD)",
+      "it-IT": "Tutte le Colture (Classificazione delle Tecnologie di Riduzione della Deriva — SDRT)",
+      "fr-FR": "Toutes les Cultures (Classification des Technologies de Réduction de la Dérive — SDRT)",
+      "nl-BE": "Alle Gewassen (Classificatie van Driftreducerende Technieken — DRT)",
+      "pl-PL": "Wszystkie Uprawy (Klasyfikacja Technik Redukujących Znoszenie — SDRT)",
+      "el-CY": "Όλες οι Καλλιέργειες (Ταξινόμηση Τεχνολογιών Μείωσης Διασποράς — SDRT)",
+      "cs-CZ": "Všechny plodiny (klasifikace zařízení omezujících úlet — SDRT)"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Objective: Establishes a uniform classification system grouping nozzles and spraying equipment into drift-reduction classes (e.g., 50%, 75%, 90%) relative to a standard reference sprayer to support buffer-zone reductions.",
+        "pt-PT": "Objetivo: Estabelece um sistema uniforme que agrupa bicos e equipamentos em classes de redução de deriva (ex.: 50%, 75%, 90%) face a um pulverizador de referência para fundamentar reduções de zonas tampão.",
+        "es-ES": "Objetivo: Establece un sistema uniforme de clasificación que agrupa boquillas y equipos de pulverización en clases de reducción de deriva (p. ej., 50 %, 75 %, 90 %) respecto a un pulverizador de referencia normalizado para respaldar reducciones en las bandas de seguridad.",
+        "it-IT": "Obiettivo: Stabilisce un sistema di classificazione uniforme che raggruppa ugelli e attrezzature di irrorazione in classi di riduzione della deriva (ad es. 50%, 75%, 90%) rispetto a un'irroratrice di riferimento standard a supporto della riduzione delle fasce di rispetto.",
+        "fr-FR": "Objectif : Établit un système de classification uniforme regroupant les buses et équipements de pulvérisation en classes de réduction de la dérive (par ex. 50 %, 75 %, 90 %) par rapport à un pulvérisateur de référence normalisé afin d'appuyer la réduction des zones non traitées (ZNT).",
+        "nl-BE": "Doelstelling: Stelt een uniform classificatiesysteem vast dat doppen en spuitapparatuur indeelt in driftreductieklassen (bijv. 50%, 75%, 90%) ten opzichte van een standaard referentiespuit ter onderbouwing van kleinere bufferzones.",
+        "pl-PL": "Cel: Ustanawia jednolity system klasyfikacji grupujący rozpylacze i sprzęt opryskowy w klasy ograniczania znoszenia (np. 50%, 75%, 90%) względem standardowego opryskiwacza referencyjnego, co stanowi podstawę do zmniejszania stref buforowych.",
+        "el-CY": "Στόχος: Καθιερώνει ενιαίο σύστημα ταξινόμησης που ομαδοποιεί ακροφύσια και εξοπλισμό ψεκασμού σε κατηγορίες μείωσης διασποράς (π.χ. 50%, 75%, 90%) σε σχέση με τυποποιημένο ψεκαστήρα αναφοράς για τη στήριξη μειώσεων ζωνών ανάσχεσης.",
+        "cs-CZ": "Cíl: Zavádí jednotný klasifikační systém seskupující trysky a postřiková zařízení do tříd snížení úletu (např. 50 %, 75 %, 90 %) oproti standardnímu referenčnímu postřikovači na podporu zkrácení ochranných pásem."
+      },
+      {
+        "en-GB": "Tests & Verification: Evaluates downwind drift reduction potential through standardised wind-tunnel droplet-spectrum comparisons or paired field drift trials under ISO 22866.",
+        "pt-PT": "Ensaios e Verificação: Avalia o potencial de redução de deriva a sotavento mediante ensaios comparativos em túnel de vento ou ensaios em campo emparelhados segundo a ISO 22866.",
+        "es-ES": "Ensayos y Verificación: Evalúa el potencial de reducción de deriva a sotavento mediante comparaciones normalizadas del espectro de gotas en túnel de viento o ensayos de deriva en campo emparejados conforme a ISO 22866.",
+        "it-IT": "Test e Verifica: Valuta il potenziale di riduzione della deriva sottovento tramite confronti standardizzati dello spettro delle gocce in galleria del vento o prove appaiate di deriva in campo secondo ISO 22866.",
+        "fr-FR": "Essais et Vérification : Évalue le potentiel de réduction de la dérive sous le vent au moyen de comparaisons normalisées du spectre de gouttelettes en soufflerie ou d'essais de dérive au champ appariés selon ISO 22866.",
+        "nl-BE": "Tests en Verificatie: Beoordeelt het potentieel voor benedenwindse driftreductie via gestandaardiseerde druppelspectrumvergelijkingen in een windtunnel of gepaarde velddriftproeven volgens ISO 22866.",
+        "pl-PL": "Badania i Weryfikacja: Ocenia potencjał ograniczania znoszenia po stronie zawietrznej poprzez znormalizowane porównania spektrum kropel w tunelu aerodynamicznym lub sparowane badania polowe zgodnie z normą ISO 22866.",
+        "el-CY": "Δοκιμές και Επαλήθευση: Αξιολογεί το δυναμικό μείωσης διασποράς υπήνεμα μέσω τυποποιημένων συγκρίσεων φάσματος σταγονιδίων σε αεροδυναμική σήραγγα ή συζευγμένων δοκιμών διασποράς πεδίου κατά ISO 22866.",
+        "cs-CZ": "Zkoušky a ověřování: Hodnotí potenciál snížení závětrného úletu prostřednictvím standardizovaných srovnání spektra kapek v aerodynamickém tunelu nebo párových polních zkoušek úletu podle normy ISO 22866."
+      }
+    ],
+    "doiOrUrl": "https://www.iso.org/standard/36221.html",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-iso-25358",
+    "category": "iso_standard",
+    "shortName": "ISO 25358",
+    "period": "2018",
+    "entityRole": "standard_body",
+    "entityName": "ISO/TC 23/SC 6 (International Organization for Standardization)",
+    "title": {
+      "en-GB": "Crop Protection Equipment — Droplet-Size Spectra from Atomizers — Measurement and Classification",
+      "pt-PT": "Equipamento de Proteção das Culturas — Espectros de Tamanho de Gotas — Medição e Classificação",
+      "es-ES": "Equipos de Protección de Cultivos — Espectros de Tamaño de Gota de Atomizadores — Medición y Clasificación",
+      "it-IT": "Attrezzature per la Protezione delle Colture — Spettri Dimensionali delle Gocce da Atomizzatori — Misurazione e Classificazione",
+      "fr-FR": "Matériel de Protection des Cultures — Spectres de Taille des Gouttes des Atomiseurs — Mesurage et Classification",
+      "nl-BE": "Apparatuur voor Gewasbescherming — Druppelgroottespectra van Verstuivers — Meting en Classificatie",
+      "pl-PL": "Sprzęt do Ochrony Roślin — Spektra Wielkości Kropel z Rozpylaczy — Pomiar i Klasyfikacja",
+      "el-CY": "Εξοπλισμός Φυτοπροστασίας — Φάσματα Μεγέθους Σταγονιδίων από Εκνεφωτές — Μέτρηση και Ταξινόμηση",
+      "cs-CZ": "Zařízení na ochranu rostlin — Spektra velikosti kapek z rozprašovačů — Měření a klasifikace"
+    },
+    "focus": {
+      "en-GB": "Droplet Size Spectrum Classification (Fine, Medium, Coarse) & Driftable Fraction",
+      "pt-PT": "Classificação do Espectro de Gotas (Fina, Média, Grossa) & Fração Sujeita a Deriva",
+      "es-ES": "Clasificación del Espectro de Tamaño de Gota (Fina, Media, Gruesa) y Fracción Derivable",
+      "it-IT": "Classificazione dello Spettro Dimensionale delle Gocce (Fine, Media, Grossa) e Frazione Soggetta a Deriva",
+      "fr-FR": "Classification du Spectre de Taille des Gouttelettes (Fine, Moyenne, Grosse) et Fraction Dérivable",
+      "nl-BE": "Classificatie van Druppelgroottespectra (Fijn, Middel, Grof) & Driftgevoelige Fractie",
+      "pl-PL": "Klasyfikacja Spektrum Wielkości Kropel (Drobne, Średnie, Grube) i Frakcja Podatna na Znoszenie",
+      "el-CY": "Ταξινόμηση Φάσματος Μεγέθους Σταγονιδίων (Λεπτό, Μεσαίο, Χονδρό) & Κλάσμα Επιρρεπές σε Διασπορά",
+      "cs-CZ": "Klasifikace spektra velikosti kapek (jemné, střední, hrubé) a frakce náchylná k úletu"
+    },
+    "crops": {
+      "en-GB": "All Crops (Hydraulic Nozzles & Rotary Atomisers Standard)",
+      "pt-PT": "Todas as Culturas (Norma para Bicos Hidráulicos e Atomizadores Rotativos)",
+      "es-ES": "Todos los Cultivos (Norma para Boquillas Hidráulicas y Atomizadores Rotativos)",
+      "it-IT": "Tutte le Colture (Norma per Ugelli Idraulici e Atomizzatori Rotativi)",
+      "fr-FR": "Toutes les Cultures (Norme pour Buses Hydrauliques et Atomiseurs Rotatifs)",
+      "nl-BE": "Alle Gewassen (Norm voor Hydraulische Doppen & Roterende Verstuivers)",
+      "pl-PL": "Wszystkie Uprawy (Norma dla Rozpylaczy Hydraulicznych i Rotacyjnych)",
+      "el-CY": "Όλες οι Καλλιέργειες (Πρότυπο για Υδραυλικά Ακροφύσια & Περιστροφικούς Εκνεφωτές)",
+      "cs-CZ": "Všechny plodiny (norma pro hydraulické trysky a rotační atomizéry)"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Objective: Standardises how droplet size spectra produced by hydraulic nozzles and rotary atomisers are measured and classified into uniform spray-quality categories (aligned with ASABE S572.2).",
+        "pt-PT": "Objetivo: Uniformiza a forma como os espectros de tamanho de gotas gerados por bicos hidráulicos e atomizadores rotativos são medidos e classificados em categorias de qualidade (alinhadas com ASABE S572.2).",
+        "es-ES": "Objetivo: Normaliza la forma en que se miden y clasifican los espectros de tamaño de gota generados por boquillas hidráulicas y atomizadores rotativos en categorías uniformes de calidad de pulverización (alineadas con ASABE S572.2).",
+        "it-IT": "Obiettivo: Standardizza le modalità di misurazione e classificazione degli spettri dimensionali delle gocce prodotti da ugelli idraulici e atomizzatori rotativi in categorie uniformi di qualità dell'irrorazione (allineate a ASABE S572.2).",
+        "fr-FR": "Objectif : Normalise la manière dont les spectres de taille des gouttelettes produits par les buses hydrauliques et les atomiseurs rotatifs sont mesurés et classés en catégories uniformes de qualité de pulvérisation (alignées sur ASABE S572.2).",
+        "nl-BE": "Doelstelling: Standaardiseert hoe druppelgroottespectra van hydraulische doppen en roterende verstuivers worden gemeten en ingedeeld in uniforme spuitkwaliteitscategorieën (afgestemd op ASABE S572.2).",
+        "pl-PL": "Cel: Standaryzuje sposób pomiaru i klasyfikacji spektrów wielkości kropel wytwarzanych przez rozpylacze hydrauliczne i rotacyjne w jednolite kategorie jakości oprysku (zgodne z ASABE S572.2).",
+        "el-CY": "Στόχος: Τυποποιεί τον τρόπο μέτρησης και ταξινόμησης των φασμάτων μεγέθους σταγονιδίων που παράγονται από υδραυλικά ακροφύσια και περιστροφικούς εκνεφωτές σε ενιαίες κατηγορίες ποιότητας ψεκασμού (ευθυγραμμισμένες με ASABE S572.2).",
+        "cs-CZ": "Cíl: Standardizuje způsob měření a klasifikace spekter velikosti kapek vytvářených hydraulickými tryskami a rotačními atomizéry do jednotných kategorií kvality postřiku (v souladu s ASABE S572.2)."
+      },
+      {
+        "en-GB": "Tests & Verification: Uses non-intrusive laser diffraction or phase-Doppler interferometry (PDI) to determine Dv0.1, Dv0.5 (VMD), Dv0.9, and the percentage of fine drift-prone droplets (< 100 µm).",
+        "pt-PT": "Ensaios e Verificação: Utiliza difração a laser não intrusiva ou interferometria fase-Doppler (PDI) para determinar Dv0.1, Dv0.5 (VMD), Dv0.9 e a percentagem de gotas finas suscetíveis a deriva (< 100 µm).",
+        "es-ES": "Ensayos y Verificación: Utiliza difracción láser no intrusiva o interferometría de fase Doppler (PDI) para determinar Dv0.1, Dv0.5 (VMD), Dv0.9 y el porcentaje de gotas finas propensas a la deriva (< 100 µm).",
+        "it-IT": "Test e Verifica: Utilizza diffrazione laser non intrusiva o interferometria di fase Doppler (PDI) per determinare Dv0.1, Dv0.5 (VMD), Dv0.9 e la percentuale di gocce fini soggette a deriva (< 100 µm).",
+        "fr-FR": "Essais et Vérification : Utilise la diffraction laser non intrusive ou l'interférométrie phase-Doppler (PDI) pour déterminer Dv0.1, Dv0.5 (VMD), Dv0.9 et le pourcentage de gouttelettes fines sujettes à la dérive (< 100 µm).",
+        "nl-BE": "Tests en Verificatie: Gebruikt niet-intrusieve laserdiffractie of fase-Doppler-interferometrie (PDI) om Dv0.1, Dv0.5 (VMD), Dv0.9 en het percentage fijne driftgevoelige druppels (< 100 µm) te bepalen.",
+        "pl-PL": "Badania i Weryfikacja: Wykorzystuje bezinwazyjną dyfrakcję laserową lub interferometrię fazowo-dopplerowską (PDI) do określania Dv0.1, Dv0.5 (VMD), Dv0.9 oraz odsetka drobnych kropel podatnych na znoszenie (< 100 µm).",
+        "el-CY": "Δοκιμές και Επαλήθευση: Χρησιμοποιεί μη παρεμβατική περίθλαση λέιζερ ή συμβολομετρία φάσης-Doppler (PDI) για τον προσδιορισμό των Dv0.1, Dv0.5 (VMD), Dv0.9 και του ποσοστού λεπτών σταγονιδίων επιρρεπών σε διασπορά (< 100 µm).",
+        "cs-CZ": "Zkoušky a ověřování: Využívá neintruzivní laserovou difrakci nebo fázovou Dopplerovu interferometrii (PDI) ke stanovení hodnot Dv0.1, Dv0.5 (VMD), Dv0.9 a podílu jemných kapek náchylných k úletu (< 100 µm)."
+      }
+    ],
+    "doiOrUrl": "https://www.iso.org/standard/66402.html",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-iso-16119",
+    "category": "iso_standard",
+    "shortName": "EN ISO 16119",
+    "period": "2013–2023",
+    "entityRole": "standard_body",
+    "entityName": "ISO/TC 23/SC 6 & CEN/TC 144 (European / International Standard)",
+    "title": {
+      "en-GB": "Agricultural and Forestry Machinery — Environmental Requirements for Sprayers",
+      "pt-PT": "Máquinas Agrícolas e Florestais — Requisitos Ambientais para Pulverizadores",
+      "es-ES": "Maquinaria Agrícola y Forestal — Requisitos Ambientales para Pulverizadores",
+      "it-IT": "Macchine Agricole e Forestali — Requisiti Ambientali per Irroratrici",
+      "fr-FR": "Matériel Agricole et Forestier — Exigences Environnementales pour les Pulvérisateurs",
+      "nl-BE": "Land- en Bosbouwmachines — Milieueisen voor Spuitmachines",
+      "pl-PL": "Maszyny Rolnicze i Leśne — Wymagania Środowiskowe dla Opryskiwaczy",
+      "el-CY": "Γεωργικά και Δασικά Μηχανήματα — Περιβαλλοντικές Απαιτήσεις για Ψεκαστήρες",
+      "cs-CZ": "Zemědělské a lesnické stroje — Environmentální požadavky na postřikovače"
+    },
+    "focus": {
+      "en-GB": "Point-Source Contamination Prevention, Residual Volume Limits & Cleaning Systems",
+      "pt-PT": "Prevenção de Contaminação Pontual, Limites de Volume Residual & Sistemas de Limpeza",
+      "es-ES": "Prevención de la Contaminación Puntual, Límites de Volumen Residual y Sistemas de Limpieza",
+      "it-IT": "Prevenzione della Contaminazione Puntiforme, Limiti di Volume Residuo e Sistemi di Pulizia",
+      "fr-FR": "Prévention de la Contamination Ponctuelle, Limites de Volume Résiduel et Systèmes de Nettoyage",
+      "nl-BE": "Preventie van Puntverontreiniging, Limieten voor Restvolume & Reinigingssystemen",
+      "pl-PL": "Zapobieganie Zanieczyszczeniom Punktowym, Limity Objętości Resztkowej i Układy Myjące",
+      "el-CY": "Πρόληψη Σημειακής Ρύπανσης, Όρια Υπολειμματικού Όγκου & Συστήματα Καθαρισμού",
+      "cs-CZ": "Prevence bodového znečištění, limity zbytkového objemu a čisticí systémy"
+    },
+    "crops": {
+      "en-GB": "All Agricultural & Forestry Crops (Machinery Environmental Compliance)",
+      "pt-PT": "Todas as Culturas Agrícolas e Florestais (Conformidade Ambiental de Equipamentos)",
+      "es-ES": "Todos los Cultivos Agrícolas y Forestales (Conformidad Ambiental de Maquinaria)",
+      "it-IT": "Tutte le Colture Agricole e Forestali (Conformità Ambientale delle Macchine)",
+      "fr-FR": "Toutes les Cultures Agricoles et Forestières (Conformité Environnementale des Machines)",
+      "nl-BE": "Alle Land- en Bosbouwgewassen (Milieunaleving van Machines)",
+      "pl-PL": "Wszystkie Uprawy Rolnicze i Leśne (Zgodność Środowiskowa Maszyn)",
+      "el-CY": "Όλες οι Γεωργικές και Δασικές Καλλιέργειες (Περιβαλλοντική Συμμόρφωση Μηχανημάτων)",
+      "cs-CZ": "Všechny zemědělské a lesnické plodiny (environmentální shoda strojního zařízení)"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Objective: Establishes environmental protection requirements for sprayer design and construction—referenced in EU machinery/pesticide frameworks—to prevent spills, leaks, and point-source water contamination.",
+        "pt-PT": "Objetivo: Estabelece requisitos de proteção ambiental na conceção e fabrico de pulverizadores — referenciados nos quadros regulamentares da UE — para prevenir derrames, fugas e contaminação pontual.",
+        "es-ES": "Objetivo: Establece requisitos de protección ambiental para el diseño y fabricación de pulverizadores —referenciados en los marcos de maquinaria y plaguicidas de la UE— a fin de evitar derrames, fugas y contaminación puntual del agua.",
+        "it-IT": "Obiettivo: Stabilisce requisiti di tutela ambientale per la progettazione e la costruzione delle irroratrici — richiamati nei quadri normativi UE su macchine e pesticidi — al fine di prevenire sversamenti, perdite e contaminazione puntiforme delle acque.",
+        "fr-FR": "Objectif : Établit des exigences de protection de l'environnement pour la conception et la construction des pulvérisateurs — référencées dans les cadres réglementaires de l'UE relatifs aux machines et aux pesticides — afin de prévenir les déversements, les fuites et la contamination ponctuelle des eaux.",
+        "nl-BE": "Doelstelling: Stelt milieubeschermingseisen vast voor het ontwerp en de constructie van spuitmachines — waarnaar wordt verwezen in EU-kaders voor machines en gewasbeschermingsmiddelen — om morsen, lekken en puntverontreiniging van water te voorkomen.",
+        "pl-PL": "Cel: Określa wymagania ochrony środowiska w zakresie projektowania i budowy opryskiwaczy — przywoływane w unijnych ramach dotyczących maszyn i pestycydów — w celu zapobiegania rozlaniom, wyciekom oraz punktowemu zanieczyszczeniu wód.",
+        "el-CY": "Στόχος: Καθορίζει απαιτήσεις περιβαλλοντικής προστασίας για τον σχεδιασμό και την κατασκευή ψεκαστήρων —οι οποίες αναφέρονται στα ενωσιακά πλαίσια μηχανημάτων και φυτοφαρμάκων— για την πρόληψη διαρροών, εκχύσεων και σημειακής ρύπανσης υδάτων.",
+        "cs-CZ": "Cíl: Stanovuje požadavky na ochranu životního prostředí pro konstrukci a výrobu postřikovačů — odkazované v právních rámcích EU pro strojní zařízení a pesticidy — s cílem předcházet rozlití, únikům a bodovému znečištění vod."
+      },
+      {
+        "en-GB": "Tests & Verification: Verifies maximum allowable tank and circuit residual (dead) volumes, anti-drip shut-off performance, clean-water rinsing capacity, and safe filling/draining ergonomics.",
+        "pt-PT": "Ensaios e Verificação: Verifica os volumes residuais máximos admissíveis no depósito e circuito (volume morto), estanquidade dos dispositivos anti-gota, capacidade de lavagem interna e segurança no enchimento/esvaziamento.",
+        "es-ES": "Ensayos y Verificación: Verifica los volúmenes residuales máximos admisibles en el depósito y el circuito (volumen muerto), el rendimiento de cierre antigoteo, la capacidad de enjuague con agua limpia y la ergonomía segura de llenado y vaciado.",
+        "it-IT": "Test e Verifica: Verifica i volumi residui massimi ammissibili nel serbatoio e nel circuito (volume morto), l'efficacia delle valvole antigoccia, la capacità di risciacquo con acqua pulita e l'ergonomia sicura delle operazioni di riempimento e svuotamento.",
+        "fr-FR": "Essais et Vérification : Vérifie les volumes résiduels (morts) maximaux admissibles dans la cuve et le circuit, l'étanchéité des dispositifs antigoutte, la capacité de rinçage à l'eau claire ainsi que l'ergonomie sûre de remplissage et de vidange.",
+        "nl-BE": "Tests en Verificatie: Controleert de maximaal toegestane restvolumes (dode volumes) in tank en leidingcircuit, de prestaties van druppelstopafsluiters, de spoelcapaciteit met schoon water en een veilige ergonomie bij vullen en aftappen.",
+        "pl-PL": "Badania i Weryfikacja: Weryfikuje maksymalne dopuszczalne objętości resztkowe (martwe) w zbiorniku i układzie cieczowym, szczelność zaworów przeciwkroplowych, wydajność płukania czystą wodą oraz bezpieczną ergonomię napełniania i opróżniania.",
+        "el-CY": "Δοκιμές και Επαλήθευση: Επαληθεύει τους μέγιστους επιτρεπτούς υπολειμματικούς (νεκρούς) όγκους δεξαμενής και κυκλώματος, την απόδοση διακοπής κατά της στάλαξης, τη χωρητικότητα έκπλυσης με καθαρό νερό και την ασφαλή εργονομία πλήρωσης/εκκένωσης.",
+        "cs-CZ": "Zkoušky a ověřování: Ověřuje maximální přípustné zbytkové (mrtvé) objemy nádrže a okruhu, těsnost uzavíracích protikapacích prvků, kapacitu proplachu čistou vodou a bezpečnou ergonomii plnění a vypouštění."
+      }
+    ],
+    "doiOrUrl": "https://www.iso.org/standard/55685.html",
+    "verificationStatus": "verified"
+  }
+]

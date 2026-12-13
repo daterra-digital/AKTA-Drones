@@ -1,0 +1,338 @@
+[
+  {
+    "id": "vid-eu-law",
+    "topicTag": "regulatory",
+    "durationMmSs": "01:45",
+    "title": {
+      "en-GB": "EU Regulatory Framework & Omnibus X Reform",
+      "pt-PT": "Enquadramento Legal Europeu & Reforma Omnibus X",
+      "es-ES": "Marco Normativo Europeo y Reforma Omnibus X",
+      "it-IT": "Quadro Normativo Europeo & Riforma Omnibus X",
+      "fr-FR": "Cadre Réglementaire Européen & Réforme Omnibus X",
+      "nl-BE": "Europees Regelgevend Kader & Omnibus X-Hervorming",
+      "pl-PL": "Unijne Ramy Prawne i Reforma Omnibus X",
+      "el-CY": "Ευρωπαϊκό Κανονιστικό Πλαίσιο & Μεταρρύθμιση Omnibus X",
+      "cs-CZ": "Evropský Regulační Rámec & Reforma Omnibus X"
+    },
+    "summary": {
+      "en-GB": "Overview of Directive 2009/128/EC Article 9, national derogation workflows, EASA Specific Category / SORA 2.5 rules, PPP label constraints, and the proposed Omnibus X Article 9a.",
+      "pt-PT": "Síntese do Artigo 9.º da Diretiva 2009/128/CE, procedimentos nacionais de derrogação, Categoria Específica EASA / SORA 2.5, restrições de rótulo de PPP e a proposta Omnibus X Artigo 9.º-A.",
+      "es-ES": "Resumen del Artículo 9 de la Directiva 2009/128/CE, procedimientos de derogación nacional, Categoría Específica EASA / SORA 2.5, restricciones de etiqueta de PPP y la propuesta Omnibus X Artículo 9a.",
+      "it-IT": "Panoramica dell’Articolo 9 della Direttiva 2009/128/CE, iter di deroga nazionale, regole EASA Categoria Specifica / SORA 2.5, vincoli di etichetta dei PPP e proposta Omnibus X Articolo 9a.",
+      "fr-FR": "Aperçu de l’Article 9 de la Directive 2009/128/CE, procédures de dérogation nationale, règles EASA Catégorie Spécifique / SORA 2.5, contraintes d’étiquetage des PPP et proposition Omnibus X Article 9a.",
+      "nl-BE": "Overzicht van Artikel 9 van Richtlijn 2009/128/EG, nationale afwijkingsprocedures, EASA Specifieke Categorie / SORA 2.5-regels, PPP-etiketbeperkingen en het voorstel Omnibus X Artikel 9a.",
+      "pl-PL": "Przegląd Artykułu 9 Dyrektywy 2009/128/WE, krajowych procedur odstępstwa, zasad Kategorii Szczególnej EASA / SORA 2.5, ograniczeń etykiet PPP oraz projektu Omnibus X Artykuł 9a.",
+      "el-CY": "Επισκόπηση του Άρθρου 9 της Οδηγίας 2009/128/ΕΚ, διαδικασίες εθνικής παρέκκλισης, κανόνες EASA Ειδικής Κατηγορίας / SORA 2.5, περιορισμοί ετικέτας PPP και η πρόταση Omnibus X Άρθρο 9α.",
+      "cs-CZ": "Přehled článku 9 Směrnice 2009/128/ES, postupů národních výjimek, pravidel EASA Specifické kategorie / SORA 2.5, omezení etiket PPP a návrhu Omnibus X článek 9a."
+    },
+    "videoUrl": "",
+    "availableSubtitleLocales": [
+      "en-GB",
+      "pt-PT",
+      "es-ES",
+      "it-IT",
+      "fr-FR",
+      "nl-BE",
+      "pl-PL",
+      "el-CY",
+      "cs-CZ"
+    ],
+    "chapters": [
+      {
+        "timestampMmSs": "00:00",
+        "label": {
+          "en-GB": "SUD Art. 9 General Ban & National Derogations",
+          "pt-PT": "Proibição Geral SUD Art. 9.º & Derrogações Nacionais",
+          "es-ES": "Prohibición General SUD Art. 9 y Derogaciones Nacionales",
+          "it-IT": "Divieto Generale SUD Art. 9 & Deroghe Nazionali",
+          "fr-FR": "Interdiction Générale SUD Art. 9 & Dérogations Nationales",
+          "nl-BE": "Algemeen Verbod SUD Art. 9 & Nationale Afwijkingen",
+          "pl-PL": "Ogólny Zakaz SUD Art. 9 i Odstępstwa Krajowe",
+          "el-CY": "Γενική Απαγόρευση SUD Άρθρο 9 & Εθνικές Παρεκκλίσεις",
+          "cs-CZ": "Obecný Zákaz SUD čl. 9 & Národní Výjimky"
+        }
+      },
+      {
+        "timestampMmSs": "00:38",
+        "label": {
+          "en-GB": "EASA Specific Category & SORA 2.5 Requirements",
+          "pt-PT": "Categoria Específica EASA & Requisitos SORA 2.5",
+          "es-ES": "Categoría Específica EASA y Requisitos SORA 2.5",
+          "it-IT": "Categoria Specifica EASA & Requisiti SORA 2.5",
+          "fr-FR": "Catégorie Spécifique EASA & Exigences SORA 2.5",
+          "nl-BE": "EASA Specifieke Categorie & SORA 2.5-Vereisten",
+          "pl-PL": "Kategoria Szczególna EASA i Wymogi SORA 2.5",
+          "el-CY": "Ειδική Κατηγορία EASA & Απαιτήσεις SORA 2.5",
+          "cs-CZ": "Specifická Kategorie EASA & Požadavky SORA 2.5"
+        }
+      },
+      {
+        "timestampMmSs": "01:12",
+        "label": {
+          "en-GB": "PPP Label Bottleneck & Omnibus X Art. 9a",
+          "pt-PT": "Bloqueio de Rótulos PPP & Omnibus X Art. 9.º-A",
+          "es-ES": "Cuello de Botella en Etiquetas PPP y Omnibus X Art. 9a",
+          "it-IT": "Nodo Etichette PPP & Omnibus X Art. 9a",
+          "fr-FR": "Verrou des Étiquettes PPP & Omnibus X Art. 9a",
+          "nl-BE": "Knelpunt PPP-Etiketten & Omnibus X Art. 9a",
+          "pl-PL": "Bariera Etykiet PPP i Omnibus X Art. 9a",
+          "el-CY": "Εμπόδιο Ετικετών PPP & Omnibus X Άρθρο 9α",
+          "cs-CZ": "Překážka Etiket PPP & Omnibus X čl. 9a"
+        }
+      }
+    ],
+    "verificationStatus": "pending_confirmation"
+  },
+  {
+    "id": "vid-field-scope",
+    "topicTag": "field_comparison",
+    "durationMmSs": "01:50",
+    "title": {
+      "en-GB": "Where Drones Make Sense: Steep Slopes & Operator Safety",
+      "pt-PT": "Onde o Drone Faz Sentido: Encostas Íngremes & Segurança",
+      "es-ES": "Dónde Tienen Sentido los Drones: Pendientes Fuertes y Seguridad",
+      "it-IT": "Dove il Drone Ha Senso: Pendii Ripidi & Sicurezza Operatore",
+      "fr-FR": "Où le Drone Est Pertinent : Fortes Pentes & Sécurité",
+      "nl-BE": "Waar Drones Zin Hebben: Steile Hellingen & Operatorveiligheid",
+      "pl-PL": "Gdzie Drony Mają Sens: Strome Zbocza i Bezpieczeństwo",
+      "el-CY": "Πού Έχουν Νόημα τα Drones: Απότομες Κλίσεις & Ασφάλεια",
+      "cs-CZ": "Kde Dávají Drony Smysl: Strmé Svahy & Bezpečnost Obsluhy"
+    },
+    "summary": {
+      "en-GB": "Objective comparison between steep-slope viticulture (>20–30% gradient) and mechanisable flat arable crops, highlighting tractor rollover elimination and reduced operator exposure.",
+      "pt-PT": "Comparação objetiva entre viticultura de encosta íngreme (>20–30% de declive) e culturas arvenses planas mecanizáveis, destacando a eliminação do capotamento e a redução da exposição do operador.",
+      "es-ES": "Comparación objetiva entre viticultura en pendiente pronunciada (>20–30% de desnivel) y cultivos extensivos llanos mecanizables, destacando la eliminación del vuelco de tractores y menor exposición del operador.",
+      "it-IT": "Confronto oggettivo tra viticoltura in forte pendenza (>20–30%) e seminativi pianeggianti meccanizzabili, evidenziando l’eliminazione del ribaltamento dei trattori e la minore esposizione dell’operatore.",
+      "fr-FR": "Comparaison objective entre la viticulture en forte pente (>20–30 %) et les grandes cultures mécanisables en plaine, soulignant l’élimination du renversement de tracteur et la baisse d’exposition de l’opérateur.",
+      "nl-BE": "Objectieve vergelijking tussen wijnbouw op steile hellingen (>20–30% hellingsgraad) en mechaniseerbare vlakke akkerbouw, met nadruk op het voorkomen van kantelen en lagere blootstelling van de operator.",
+      "pl-PL": "Obiektywne porównanie uprawy winorośli na stromych zboczach (>20–30% nachylenia) i płaskich pól zmechanizowanych, podkreślające eliminację wywrotek ciągników i mniejsze narażenie operatora.",
+      "el-CY": "Αντικειμενική σύγκριση μεταξύ αμπελουργίας σε απότομες κλίσεις (>20–30%) και επίπεδων εκμηχανισμένων αροτραίων καλλιεργειών, αναδεικνύοντας την αποτροπή ανατροπής ελκυστήρων και τη μείωση έκθεσης του χειριστή.",
+      "cs-CZ": "Objektivní srovnání vinohradnictví na strmých svazích (sklon >20–30 %) a mechanizovatelných rovinných plodin se zaměřením na eliminaci převrácení traktoru a snížení expozice obsluhy."
+    },
+    "videoUrl": "",
+    "availableSubtitleLocales": [
+      "en-GB",
+      "pt-PT",
+      "es-ES",
+      "it-IT",
+      "fr-FR",
+      "nl-BE",
+      "pl-PL",
+      "el-CY",
+      "cs-CZ"
+    ],
+    "chapters": [
+      {
+        "timestampMmSs": "00:00",
+        "label": {
+          "en-GB": "Steep Terraces vs. Mechanisable Flat Fields",
+          "pt-PT": "Socalcos Declivosos vs. Parcelas Planas Mecanizáveis",
+          "es-ES": "Bancales en Pendiente vs. Parcelas Llanas Mecanizables",
+          "it-IT": "Terrazzamenti Ripidi vs. Campi Pianeggianti Meccanizzabili",
+          "fr-FR": "Terrasses Escarpées vs. Parcelles Planes Mécanisables",
+          "nl-BE": "Steile Terrassen vs. Mechaniseerbare Vlakke Percelen",
+          "pl-PL": "Strome Tarasy vs. Płaskie Pola Zmechanizowane",
+          "el-CY": "Απότομες Αναβαθμίδες vs. Επίπεδα Εκμηχανισμένα Αγροτεμάχια",
+          "cs-CZ": "Strmé Terasy vs. Mechanizovatelná Rovinná Pole"
+        }
+      },
+      {
+        "timestampMmSs": "00:42",
+        "label": {
+          "en-GB": "Eliminating Rollover Hazards & Operator Exposure",
+          "pt-PT": "Eliminação do Risco de Capotamento & Exposição Humana",
+          "es-ES": "Eliminación del Riesgo de Vuelco y Exposición del Operador",
+          "it-IT": "Eliminazione del Rischio di Ribaltamento & Esposizione",
+          "fr-FR": "Élimination du Risque de Renversement & Exposition Opérateur",
+          "nl-BE": "Voorkomen van Kantelgevaar & Blootstelling van Operator",
+          "pl-PL": "Eliminacja Ryzyka Wywrotek i Narażenia Operatora",
+          "el-CY": "Εξάλειψη Κινδύνου Ανατροπής & Έκθεσης Χειριστή",
+          "cs-CZ": "Eliminace Rizika Převrácení & Expozice Obsluhy"
+        }
+      },
+      {
+        "timestampMmSs": "01:18",
+        "label": {
+          "en-GB": "Targeted Spot-Spraying & Band Applications",
+          "pt-PT": "Tratamentos Localizados & em Bandas",
+          "es-ES": "Pulverización Localizada y Aplicaciones en Bandas",
+          "it-IT": "Trattamenti Localizzati & a Bande",
+          "fr-FR": "Pulvérisation Localisée & Applications en Bandes",
+          "nl-BE": "Gerichte Pleksgewijze & Rijentoepassing",
+          "pl-PL": "Celowane Zabiegi Punktowe i Pasowe",
+          "el-CY": "Στοχευμένη Τοπική Εφαρμογή & Εφαρμογές σε Λωρίδες",
+          "cs-CZ": "Cílená Bodová Aplikace & Pásové Ošetření"
+        }
+      }
+    ],
+    "verificationStatus": "pending_confirmation"
+  },
+  {
+    "id": "vid-physics-consensus",
+    "topicTag": "physics_consensus",
+    "durationMmSs": "01:55",
+    "title": {
+      "en-GB": "Spray Quality, Canopy Coverage & Drift Control",
+      "pt-PT": "Qualidade de Pulverização, Cobertura & Controlo de Deriva",
+      "es-ES": "Calidad de Pulverización, Cobertura y Control de Deriva",
+      "it-IT": "Qualità dell’Irrorazione, Copertura & Controllo della Deriva",
+      "fr-FR": "Qualité de Pulvérisation, Couverture & Maîtrise de la Dérive",
+      "nl-BE": "Spuitkwaliteit, Bladbedekking & Driftbeheersing",
+      "pl-PL": "Jakość Oprysku, Pokrycie i Ograniczanie Znoszenia",
+      "el-CY": "Ποιότητα Ψεκασμού, Κάλυψη & Έλεγχος Παρασυρμού",
+      "cs-CZ": "Kvalita Postřiku, Pokryvnost & Kontrola Úletu"
+    },
+    "summary": {
+      "en-GB": "How rotor downwash interacts with 3D canopies, why ULV droplets require anti-drift nozzles and strict wind/altitude discipline, and how ISO 23117 and water-sensitive papers verify deposition.",
+      "pt-PT": "Como o downwash dos rotores interage com copas 3D, porque as gotas ULV exigem bicos antideriva e controlo rigoroso de vento/altitude, e como a ISO 23117 e papéis hidrossensíveis verificam a deposição.",
+      "es-ES": "Cómo interactúa el downwash con copas 3D, por qué las gotas ULV exigen boquillas antideriva y estricto control de viento y altura, y cómo la ISO 23117 y los papeles hidrosensibles (WSP) verifican la deposición.",
+      "it-IT": "Come il downwash dei rotori interagisce con le chiome 3D, perché le gocce ULV richiedono ugelli antideriva e rigorosa disciplina di vento/quota, e come ISO 23117 e cartine idrosensibili (WSP) verificano la deposizione.",
+      "fr-FR": "Comment le souffle des rotors interagit avec les couverts 3D, pourquoi les gouttelettes ULV exigent des buses anti-dérive et une discipline stricte de vent/hauteur, et comment ISO 23117 et les papiers hydrosensibles (WSP) vérifient le dépôt.",
+      "nl-BE": "Hoe rotor-downwash inwerkt op 3D-gewassen, waarom ULV-druppels anti-driftdoppen en strikte wind-/hoogtediscipline vergen, en hoe ISO 23117 en watergevoelig papier (WSP) de depositie verifiëren.",
+      "pl-PL": "Jak strumień zaśmigłowy wirników oddziałuje z łanem 3D, dlaczego krople ULV wymagają rozpylaczy antyznoszeniowych oraz dyscypliny wiatru/wysokości, i jak ISO 23117 oraz papierki wodoczułe (WSP) weryfikują depozycję.",
+      "el-CY": "Πώς αλληλεπιδρά το downwash των στροφείων με τρισδιάστατες κόμες, γιατί τα σταγονίδια ULV απαιτούν ακροφύσια κατά του παρασυρμού και αυστηρό έλεγχο ανέμου/ύψους, και πώς το ISO 23117 και τα υδροευαίσθητα χαρτιά (WSP) επαληθεύουν την εναπόθεση.",
+      "cs-CZ": "Jak proudění rotorů působí na 3D porosty, proč kapky ULV vyžadují protiúletové trysky a přísnou kázeň větru/výšky, a jak ISO 23117 a vodocitlivé papírky (WSP) ověřují depozici."
+    },
+    "videoUrl": "",
+    "availableSubtitleLocales": [
+      "en-GB",
+      "pt-PT",
+      "es-ES",
+      "it-IT",
+      "fr-FR",
+      "nl-BE",
+      "pl-PL",
+      "el-CY",
+      "cs-CZ"
+    ],
+    "chapters": [
+      {
+        "timestampMmSs": "00:00",
+        "label": {
+          "en-GB": "Rotor Downwash & 3D Canopy Penetration",
+          "pt-PT": "Fluxo de Rotores (Downwash) & Penetração na Copa",
+          "es-ES": "Downwash de Rotores y Penetración en Copa 3D",
+          "it-IT": "Downwash dei Rotori & Penetrazione nella Chioma 3D",
+          "fr-FR": "Souffle des Rotors & Pénétration dans la Canopée 3D",
+          "nl-BE": "Rotor-Downwash & 3D-Bladpenetratie",
+          "pl-PL": "Strumień Zaśmigłowy i Penetracja Łanu 3D",
+          "el-CY": "Καθοδική Ροή Στροφείων & Διείσδυση σε Κόμη 3D",
+          "cs-CZ": "Downwash Rotorů & Průnik do 3D Porostu"
+        }
+      },
+      {
+        "timestampMmSs": "00:40",
+        "label": {
+          "en-GB": "Anti-Drift Nozzles, Wind & Flight Height",
+          "pt-PT": "Bicos Antideriva, Vento & Altura de Voo",
+          "es-ES": "Boquillas Antideriva, Viento y Altura de Vuelo",
+          "it-IT": "Ugelli Antideriva, Vento & Altezza di Volo",
+          "fr-FR": "Buses Anti-Dérive, Vent & Hauteur de Vol",
+          "nl-BE": "Anti-Driftdoppen, Wind & Vlieghoogte",
+          "pl-PL": "Rozpylacze Antyznoszeniowe, Wiatr i Wysokość Lotu",
+          "el-CY": "Ακροφύσια Κατά του Παρασυρμού, Άνεμος & Ύψος Πτήσης",
+          "cs-CZ": "Protiúletové Trysky, Vítr & Výška Letu"
+        }
+      },
+      {
+        "timestampMmSs": "01:20",
+        "label": {
+          "en-GB": "Water-Sensitive Papers & ISO 23117 Standards",
+          "pt-PT": "Papéis Hidrossensíveis & Normas ISO 23117",
+          "es-ES": "Papeles Hidrosensibles (WSP) y Normas ISO 23117",
+          "it-IT": "Cartine Idrosensibili (WSP) & Norme ISO 23117",
+          "fr-FR": "Papiers Hydrosensibles (WSP) & Normes ISO 23117",
+          "nl-BE": "Watergevoelig Papier (WSP) & ISO 23117-Normen",
+          "pl-PL": "Papierki Wodoczułe (WSP) i Normy ISO 23117",
+          "el-CY": "Υδροευαίσθητα Χαρτιά (WSP) & Πρότυπα ISO 23117",
+          "cs-CZ": "Vodocitlivé Papírky (WSP) & Normy ISO 23117"
+        }
+      }
+    ],
+    "verificationStatus": "pending_confirmation"
+  },
+  {
+    "id": "vid-operator-safety",
+    "topicTag": "operator_safety",
+    "durationMmSs": "01:40",
+    "title": {
+      "en-GB": "Field Operational Workflow & Operator Safety",
+      "pt-PT": "Fluxo Operacional no Terreno & Segurança do Operador",
+      "es-ES": "Flujo Operacional en Campo y Seguridad del Operador",
+      "it-IT": "Flusso Operativo in Campo & Sicurezza dell’Operatore",
+      "fr-FR": "Processus Opérationnel au Champ & Sécurité Opérateur",
+      "nl-BE": "Veldwerkstroom & Veiligheid van de Operator",
+      "pl-PL": "Przebieg Operacji w Terenie i Bezpieczeństwo Operatora",
+      "el-CY": "Επιχειρησιακή Ροή Πεδίου & Ασφάλεια Χειριστή",
+      "cs-CZ": "Provozní Postup v Terénu & Bezpečnost Obsluhy"
+    },
+    "summary": {
+      "en-GB": "End-to-end field execution workflow linking pre-flight terrain mapping, geo-zone verification, safe ULV mixture preparation with PPE, buffer distances, and post-flight digital records.",
+      "pt-PT": "Fluxo completo de execução no terreno ligando mapeamento prévio da parcela, verificação de zonas geográficas, preparação segura de calda ULV com EPI, zonas tampão e registo digital pós-voo.",
+      "es-ES": "Flujo integral de ejecución en campo que enlaza mapeo previo del terreno, verificación de zonas geográficas UAS, preparación segura del caldo ULV con EPI, bandas de seguridad y registro electrónico posterior al vuelo.",
+      "it-IT": "Flusso operativo completo in campo che collega mappatura pre-volo, verifica delle zone geografiche UAS, preparazione sicura della miscela ULV con DPI, fasce di rispetto e registro elettronico post-volo.",
+      "fr-FR": "Processus d’exécution complet au champ reliant cartographie préalable, vérification des zones géographiques UAS, préparation sûre de la bouillie ULV avec EPI, zones non traitées (ZNT) et registre électronique après vol.",
+      "nl-BE": "Volledige veldwerkstroom die voorafgaande terreinkartering, controle van UAS-geografische zones, veilige bereiding van ULV-spuitvloeistof met PBM, bufferafstanden en het elektronisch register na de vlucht verbindt.",
+      "pl-PL": "Kompleksowy przebieg prac w terenie łączący mapowanie przedlotowe, weryfikację stref geograficznych UAS, bezpieczne przygotowanie cieczy ULV w ŚOI, strefy buforowe i rejestr elektroniczny po locie.",
+      "el-CY": "Ολοκληρωμένη ροή εκτέλεσης πεδίου που συνδέει προπτητική χαρτογράφηση, έλεγχο γεωγραφικών ζωνών UAS, ασφαλή παρασκευή μίγματος ULV με ΜΑΠ, ζώνες ανάσχεσης και ηλεκτρονικό μητρώο μετά την πτήση.",
+      "cs-CZ": "Kompletní pracovní postup v terénu propojující předletové mapování, ověření zeměpisných zón UAS, bezpečnou přípravu jíchy ULV s OOPP, ochranná pásma a poletovou elektronickou evidenci."
+    },
+    "videoUrl": "",
+    "availableSubtitleLocales": [
+      "en-GB",
+      "pt-PT",
+      "es-ES",
+      "it-IT",
+      "fr-FR",
+      "nl-BE",
+      "pl-PL",
+      "el-CY",
+      "cs-CZ"
+    ],
+    "chapters": [
+      {
+        "timestampMmSs": "00:00",
+        "label": {
+          "en-GB": "Pre-Flight Mapping, Geo-Zones & Weather Check",
+          "pt-PT": "Mapeamento Prévio, Zonas Geográficas & Meteorologia",
+          "es-ES": "Mapeo Previo, Zonas Geográficas UAS y Control Climático",
+          "it-IT": "Mappatura Pre-Volo, Zone Geografiche & Controllo Meteo",
+          "fr-FR": "Cartographie Pré-Vol, Zones Géographiques & Météo",
+          "nl-BE": "Voorafgaande Kartering, Geozones & Weercontrole",
+          "pl-PL": "Mapowanie Przedlotowe, Strefy Geograficzne i Pogoda",
+          "el-CY": "Προπτητική Χαρτογράφηση, Γεωγραφικές Ζώνες & Καιρός",
+          "cs-CZ": "Předletové Mapování, Zeměpisné Zóny & Počasí"
+        }
+      },
+      {
+        "timestampMmSs": "00:35",
+        "label": {
+          "en-GB": "Safe ULV Preparation, PPE & Buffer Zones",
+          "pt-PT": "Preparação Segura ULV, EPI & Zonas Tampão",
+          "es-ES": "Preparación Segura ULV, EPI y Bandas de Seguridad",
+          "it-IT": "Preparazione Sicura ULV, DPI & Fasce di Rispetto",
+          "fr-FR": "Préparation Sûre ULV, EPI & Zones Non Traitées (ZNT)",
+          "nl-BE": "Veilige ULV-Bereiding, PBM & Bufferzones",
+          "pl-PL": "Bezpieczne Przygotowanie ULV, ŚOI i Strefy Buforowe",
+          "el-CY": "Ασφαλής Παρασκευή ULV, ΜΑΠ & Ζώνες Ανάσχεσης",
+          "cs-CZ": "Bezpečná Příprava ULV, OOPP & Ochranná Pásma"
+        }
+      },
+      {
+        "timestampMmSs": "01:10",
+        "label": {
+          "en-GB": "Controlled Flight & Electronic Spray Records",
+          "pt-PT": "Voo Controlado & Registo Eletrónico de Aplicação",
+          "es-ES": "Vuelo Controlado y Registro Electrónico de Aplicación",
+          "it-IT": "Volo Controllato & Registro Elettronico dei Trattamenti",
+          "fr-FR": "Vol Contrôlé & Registre Électronique d’Application",
+          "nl-BE": "Gecontroleerde Vlucht & Elektronisch Spuitregister",
+          "pl-PL": "Kontrolowany Lot i Elektroniczny Rejestr Oprysków",
+          "el-CY": "Ελεγχόμενη Πτήση & Ηλεκτρονικό Μητρώο Εφαρμογών",
+          "cs-CZ": "Řízený Let & Elektronická Evidence Aplikace"
+        }
+      }
+    ],
+    "verificationStatus": "pending_confirmation"
+  }
+]

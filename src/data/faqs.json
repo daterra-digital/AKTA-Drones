@@ -1,0 +1,450 @@
+[
+  {
+    "id": "faq-legal-status",
+    "category": "legal",
+    "question": {
+      "en-GB": "Is commercial drone spraying currently allowed across the European Union?",
+      "pt-PT": "A pulverização comercial com drones é atualmente permitida na União Europeia?",
+      "es-ES": "¿Está permitida actualmente la pulverización comercial con drones en la Unión Europea?",
+      "it-IT": "L’irrorazione commerciale con droni è attualmente consentita nell’Unione europea?",
+      "fr-FR": "La pulvérisation commerciale par drone est-elle actuellement autorisée dans l’Union européenne ?",
+      "nl-BE": "Is commerciële luchtbespuiting met drones momenteel toegestaan in de Europese Unie?",
+      "pl-PL": "Czy komercyjne opryski dronami są obecnie dozwolone w Unii Europejskiej?",
+      "el-CY": "Επιτρέπεται επί του παρόντος ο εμπορικός αεροψεκασμός με drones στην Ευρωπαϊκή Ένωση;",
+      "cs-CZ": "Je komerční postřik drony v současnosti povolen v celé Evropské unii?"
+    },
+    "answer": {
+      "en-GB": "No. Under Article 9 of Directive 2009/128/EC, aerial spraying—including by unmanned aircraft—is prohibited by default. Operations are only lawful where a Member State grants a national derogation (or structured framework, as in France or Hungary) AND the specific plant protection product holds explicit aerial authorisation.",
+      "pt-PT": "Não. Ao abrigo do Artigo 9.º da Diretiva 2009/128/CE, a pulverização aérea — incluindo por aeronaves não tripuladas — é proibida por defeito. Só é legal quando um Estado-Membro concede derrogação nacional (ou possui quadro específico, como França ou Hungria) E o produto fitofarmacêutico detém autorização aérea explícita.",
+      "es-ES": "No. Según el Artículo 9 de la Directiva 2009/128/CE, la pulverización aérea —incluida la realizada por aeronaves no tripuladas— está prohibida por defecto. Solo es legal cuando un Estado miembro concede una derogación nacional (o dispone de un marco específico, como Francia o Hungría) Y el producto fitosanitario (PPP) cuenta con autorización aérea explícita.",
+      "it-IT": "No. Ai sensi dell’Articolo 9 della Direttiva 2009/128/CE, l’irrorazione aerea — inclusa quella con aeromobili senza equipaggio — è vietata per difetto. Le operazioni sono lecite solo se uno Stato membro concede una deroga nazionale (o prevede un quadro strutturato, come Francia o Ungheria) E il prodotto fitosanitario (PPP) possiede un’autorizzazione aerea esplicita.",
+      "fr-FR": "Non. En vertu de l’Article 9 de la Directive 2009/128/CE, l’épandage aérien — y compris par aéronefs sans équipage — est interdit par défaut. L’opération n’est légale que lorsqu’un État membre accorde une dérogation nationale (ou dispose d’un cadre spécifique, comme la France ou la Hongrie) ET que le produit phytopharmaceutique (PPP) détient une autorisation aérienne explicite.",
+      "nl-BE": "Nee. Volgens Artikel 9 van Richtlijn 2009/128/EG is luchtbespuiting — inclusief door onbemande luchtvaartuigen — standaard verboden. Operaties zijn enkel wettig wanneer een lidstaat een nationale afwijking toekent (of een specifiek kader heeft, zoals Frankrijk of Hongarije) EN het gewasbeschermingsmiddel (PPP) een uitdrukkelijke luchttoelating bezit.",
+      "pl-PL": "Nie. Zgodnie z Artykułem 9 Dyrektywy 2009/128/WE opryski z powietrza — w tym bezzałogowymi statkami powietrznymi — są domyślnie zakazane. Zabiegi są legalne wyłącznie wtedy, gdy państwo członkowskie udzieli krajowego odstępstwa (lub ma uregulowane ramy, jak Francja lub Węgry) ORAZ dany środek ochrony roślin (PPP) ma wyraźną rejestrację do aplikacji z powietrza.",
+      "el-CY": "Όχι. Βάσει του Άρθρου 9 της Οδηγίας 2009/128/ΕΚ, ο αεροψεκασμός — συμπεριλαμβανομένων των μη επανδρωμένων αεροσκαφών — απαγορεύεται εξ ορισμού. Οι επιχειρήσεις είναι νόμιμες μόνο όταν ένα κράτος μέλος χορηγεί εθνική παρέκκλιση (ή διαθέτει ειδικό πλαίσιο, όπως η Γαλλία ή η Ουγγαρία) ΚΑΙ το συγκεκριμένο φυτοπροστατευτικό προϊόν (PPP) έχει ρητή έγκριση αεροψεκασμού.",
+      "cs-CZ": "Ne. Podle článku 9 Směrnice 2009/128/ES je letecká aplikace — včetně bezpilotních letadel — standardně zakázána. Provoz je zákonný pouze tehdy, pokud členský stát udělí národní výjimku (nebo má zavedený rámec, např. Francie či Maďarsko) A konkrétní přípravek na ochranu rostlin (PPP) má výslovné povolení pro leteckou aplikaci."
+    },
+    "sourceRef": "Directive 2009/128/EC (Art. 9) · Reg. (EC) No 1107/2009",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "faq-omnibus-x",
+    "category": "legal",
+    "question": {
+      "en-GB": "Does the EU Omnibus X proposal (COM(2025) 1021) immediately legalise drone spraying?",
+      "pt-PT": "A proposta europeia Omnibus X (COM(2025) 1021) legaliza imediatamente a pulverização com drones?",
+      "es-ES": "¿La propuesta europea Omnibus X (COM(2025) 1021) legaliza de inmediato la pulverización con drones?",
+      "it-IT": "La proposta UE Omnibus X (COM(2025) 1021) legalizza immediatamente l’irrorazione con droni?",
+      "fr-FR": "La proposition européenne Omnibus X (COM(2025) 1021) légalise-t-elle immédiatement la pulvérisation par drone ?",
+      "nl-BE": "Maakt het EU-voorstel Omnibus X (COM(2025) 1021) dronesproeien onmiddellijk legaal?",
+      "pl-PL": "Czy unijny wniosek Omnibus X (COM(2025) 1021) natychmiast legalizuje opryski dronami?",
+      "el-CY": "Νομιμοποιεί αμέσως η πρόταση της ΕΕ Omnibus X (COM(2025) 1021) τον ψεκασμό με drones;",
+      "cs-CZ": "Legalizuje unijní návrh Omnibus X (COM(2025) 1021) okamžitě postřik drony?"
+    },
+    "answer": {
+      "en-GB": "No. Proposal COM(2025) 1021 introduces a new Article 9a to Directive 2009/128/EC allowing Member States to exempt specific UAS categories where human health and environmental risks are equal to or lower than ground application. However, it still requires final EU legislative adoption, a Commission Delegated Act, and harmonised EFSA risk-assessment guidance.",
+      "pt-PT": "Não. A proposta COM(2025) 1021 introduz o novo Artigo 9.º-A na Diretiva 2009/128/CE para permitir isentar categorias específicas de UAS cujo risco para a saúde humana e o ambiente seja igual ou inferior ao da aplicação terrestre. Contudo, depende ainda da adoção legislativa final da UE, de um Ato Delegado da Comissão e de guia harmonizado da EFSA.",
+      "es-ES": "No. La propuesta COM(2025) 1021 introduce un nuevo Artículo 9a en la Directiva 2009/128/CE que permite a los Estados miembros eximir categorías específicas de UAS cuando los riesgos para la salud humana y el medio ambiente sean iguales o inferiores a la aplicación terrestre. No obstante, aún requiere la adopción legislativa final de la UE, un Acto Delegado de la Comisión y una guía armonizada de evaluación de riesgos de la EFSA.",
+      "it-IT": "No. La proposta COM(2025) 1021 introduce un nuovo Articolo 9a nella Direttiva 2009/128/CE per consentire agli Stati membri di esentare specifiche categorie di UAS i cui rischi per salute umana e ambiente siano pari o inferiori all’applicazione terrestre. Tuttavia, richiede ancora l’adozione legislativa finale dell’UE, un Atto Delegato della Commissione e linee guida armonizzate EFSA.",
+      "fr-FR": "Non. La proposition COM(2025) 1021 introduit un nouvel Article 9a dans la Directive 2009/128/CE permettant aux États membres d’exempter certaines catégories d’UAS lorsque les risques pour la santé humaine et l’environnement sont égaux ou inférieurs à l’application au sol. Elle nécessite toutefois l’adoption législative finale de l’UE, un Acte Délégué de la Commission et un guide d’évaluation harmonisé de l’EFSA.",
+      "nl-BE": "Nee. Het voorstel COM(2025) 1021 voegt een nieuw Artikel 9a toe aan Richtlijn 2009/128/EG waarmee lidstaten specifieke UAS-categorieën kunnen vrijstellen als het risico voor mens en milieu gelijk aan of lager is dan bij grondtoepassing. Het vereist echter nog definitieve EU-goedkeuring, een Gedelegeerde Handeling van de Commissie en geharmoniseerde EFSA-richtsnoeren.",
+      "pl-PL": "Nie. Wniosek COM(2025) 1021 wprowadza nowy Artykuł 9a do Dyrektywy 2009/128/WE umożliwiający państwom członkowskim wyłączenie wybranych kategorii UAS, gdy zagrożenia dla zdrowia i środowiska są równe lub niższe niż przy oprysku naziemnym. Nadal wymaga to jednak ostatecznego przyjęcia przez UE, Aktu Delegowanego Komisji i zharmonizowanych wytycznych EFSA.",
+      "el-CY": "Όχι. Η πρόταση COM(2025) 1021 εισάγει νέο Άρθρο 9α στην Οδηγία 2009/128/ΕΚ επιτρέποντας στα κράτη μέλη να εξαιρούν ειδικές κατηγορίες UAS όπου οι κίνδυνοι για την υγεία και το περιβάλλον είναι ίσοι ή χαμηλότεροι από την επίγεια εφαρμογή. Ωστόσο, απαιτεί ακόμη τελική νομοθετική έγκριση της ΕΕ, Κατ’ Εξουσιοδότηση Πράξη της Επιτροπής και εναρμονισμένες οδηγίες αξιολόγησης κινδύνου της EFSA.",
+      "cs-CZ": "Ne. Návrh COM(2025) 1021 zavádí nový článek 9a do Směrnice 2009/128/ES, který členským státům umožňuje vyjmout vybrané kategorie UAS s riziky pro zdraví a životní prostředí rovnými nebo nižšími než u pozemní aplikace. Stále však vyžaduje konečné přijetí legislativy EU, akt v přenesené pravomoci Komise a harmonizované pokyny EFSA."
+    },
+    "sourceRef": "COM(2025) 1021 final · Council General Approach (May 2026)",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "faq-open-category",
+    "category": "operations",
+    "question": {
+      "en-GB": "Can agricultural spraying drones operate under the EASA Open Category?",
+      "pt-PT": "Os drones de pulverização agrícola podem operar na Categoria Aberta da EASA?",
+      "es-ES": "¿Pueden operar los drones de pulverización agrícola en la Categoría Abierta de la EASA?",
+      "it-IT": "I droni per irrorazione agricola possono operare nella Categoria Aperta EASA?",
+      "fr-FR": "Les drones de pulvérisation agricole peuvent-ils opérer en Catégorie Ouverte EASA ?",
+      "nl-BE": "Mogen landbouwsproeidrones vliegen in de Open Categorie van EASA?",
+      "pl-PL": "Czy rolnicze drony opryskowe mogą działać w Kategorii Otwartej EASA?",
+      "el-CY": "Μπορούν τα γεωργικά drones ψεκασμού να λειτουργούν στην Ανοικτή Κατηγορία της EASA;",
+      "cs-CZ": "Mohou zemědělské postřikové drony létat v Otevřené kategorii EASA?"
+    },
+    "answer": {
+      "en-GB": "No. Under Regulation (EU) 2019/947, Open Category operations strictly prohibit the dropping or spraying of substances and cap Maximum Take-Off Mass (MTOM) below 25 kg. Agricultural spraying UAS always fall under the Specific Category and require a National Aviation Authority Operational Authorisation (or LUC) under SORA 2.5.",
+      "pt-PT": "Não. Ao abrigo do Regulamento (UE) 2019/947, a Categoria Aberta proíbe estritamente a largada ou pulverização de substâncias e limita a Massa Máxima à Descolagem (MTOM) abaixo de 25 kg. Os drones agrícolas enquadram-se sempre na Categoria Específica, exigindo Autorização Operacional da Autoridade Aeronáutica (ou LUC) segundo o SORA 2.5.",
+      "es-ES": "No. Según el Reglamento (UE) 2019/947, las operaciones en Categoría Abierta prohíben estrictamente la suelta o pulverización de sustancias y limitan la Masa Máxima al Despegue (MTOM) por debajo de 25 kg. Los UAS de pulverización agrícola pertenecen siempre a la Categoría Específica y requieren Autorización Operacional de la Autoridad Aeronáutica Nacional (o LUC) bajo SORA 2.5.",
+      "it-IT": "No. Ai sensi del Regolamento (UE) 2019/947, la Categoria Aperta vieta tassativamente il rilascio o l’irrorazione di sostanze e limita la Massa Massima al Decollo (MTOM) sotto i 25 kg. Gli UAS per irrorazione agricola rientrano sempre nella Categoria Specifica e richiedono un’Autorizzazione Operativa dell’Autorità Aeronautica Nazionale (o LUC) secondo SORA 2.5.",
+      "fr-FR": "Non. En vertu du Règlement (UE) 2019/947, la Catégorie Ouverte interdit strictement le largage ou la pulvérisation de substances et plafonne la masse maximale au décollage (MTOM) sous 25 kg. Les UAS de pulvérisation agricole relèvent toujours de la Catégorie Spécifique et exigent une Autorisation d’Exploitation (ou LUC) sous SORA 2.5.",
+      "nl-BE": "Nee. Volgens Verordening (EU) 2019/947 is in de Open Categorie het laten vallen of sproeien van stoffen strikt verboden en ligt de maximale startmassa (MTOM) onder 25 kg. Landbouwsproeidrones vallen altijd onder de Specifieke Categorie en vereisen een Operationele Vergunning (of LUC) onder SORA 2.5.",
+      "pl-PL": "Nie. Zgodnie z Rozporządzeniem (UE) 2019/947 w Kategorii Otwartej zrzut lub rozpylanie substancji są surowo zabronione, a maksymalna masa startowa (MTOM) jest ograniczona poniżej 25 kg. Rolnicze UAS opryskowe zawsze podlegają Kategorii Szczególnej i wymagają Zezwolenia na Operację (lub LUC) w ramach SORA 2.5.",
+      "el-CY": "Όχι. Βάσει του Κανονισμού (ΕΕ) 2019/947, η Ανοικτή Κατηγορία απαγορεύει αυστηρά τη ρίψη ή τον ψεκασμό ουσιών και περιορίζει τη Μέγιστη Μάζα Απογείωσης (MTOM) κάτω από 25 kg. Τα γεωργικά UAS ψεκασμού υπάγονται πάντα στην Ειδική Κατηγορία και απαιτούν Επιχειρησιακή Άδεια (ή LUC) βάσει SORA 2.5.",
+      "cs-CZ": "Ne. Podle Nařízení (EU) 2019/947 jsou v Otevřené kategorii shoz či rozprašování látek přísně zakázány a maximální vzletová hmotnost (MTOM) je omezena pod 25 kg. Zemědělské postřikové UAS spadají vždy do Specifické kategorie a vyžadují oprávnění k provozu (nebo LUC) podle SORA 2.5."
+    },
+    "sourceRef": "Reg. (EU) 2019/947 (Art. 4 & Art. 5) · EASA SORA 2.5",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "faq-ground-ppps",
+    "category": "legal",
+    "question": {
+      "en-GB": "Can any conventional tractor-approved pesticide be applied with a drone?",
+      "pt-PT": "Pode aplicar-se com drone qualquer produto fitofarmacêutico aprovado para trator?",
+      "es-ES": "¿Se puede aplicar con dron cualquier producto fitosanitario aprobado para tractor?",
+      "it-IT": "È possibile applicare con drone qualsiasi prodotto fitosanitario approvato per trattore?",
+      "fr-FR": "Peut-on appliquer par drone tout produit phytopharmaceutique homologué pour tracteur ?",
+      "nl-BE": "Mag elk conventioneel voor tractor toegelaten gewasbeschermingsmiddel met een drone worden gespoten?",
+      "pl-PL": "Czy każdy konwencjonalny środek ochrony roślin zatwierdzony dla ciągnika można stosować dronem?",
+      "el-CY": "Μπορεί να εφαρμοστεί με drone οποιοδήποτε φυτοπροστατευτικό προϊόν εγκεκριμένο για ελκυστήρα;",
+      "cs-CZ": "Lze dronem aplikovat jakýkoli běžný přípravek na ochranu rostlin schválený pro traktor?"
+    },
+    "answer": {
+      "en-GB": "No. Under Regulation (EC) No 1107/2009, product authorisations are tied to specific application methods and dilution volumes. Applying a ground-only PPP at ultra-low volume (ULV) by drone without explicit national aerial approval violates product label conditions and exposes operators and bystanders to unassessed concentration risks.",
+      "pt-PT": "Não. Pelo Regulamento (CE) n.º 1107/2009, a autorização de cada produto está vinculada ao método de aplicação e volumes de calda aprovados. Aplicar um PPP apenas terrestre em ultra-baixo volume (ULV) por drone sem aprovação aérea nacional explícita viola o rótulo e cria riscos de exposição não avaliados.",
+      "es-ES": "No. Según el Reglamento (CE) n.º 1107/2009, la autorización de cada producto está vinculada al método de aplicación y a los volúmenes de dilución aprobados. Aplicar con dron a ultrabajo volumen (ULV) un PPP autorizado solo para uso terrestre sin aprobación aérea nacional explícita infringe las condiciones de la etiqueta y genera riesgos de concentración no evaluados.",
+      "it-IT": "No. Ai sensi del Regolamento (CE) n. 1107/2009, l’autorizzazione di ciascun prodotto è vincolata a metodi di applicazione e volumi di diluizione specifici. Applicare con drone a volume ultra-basso (ULV) un PPP autorizzato solo a terra senza approvazione aerea nazionale esplicita viola l’etichetta ed espone operatori e astanti a rischi non valutati.",
+      "fr-FR": "Non. En vertu du Règlement (CE) n° 1107/2009, les autorisations sont liées à des méthodes d’application et à des volumes de bouillie précis. Appliquer par drone en ultra-bas volume (ULV) un PPP réservé au sol sans autorisation aérienne nationale explicite enfreint l’étiquette et expose opérateurs et riverains à des risques de concentration non évalués.",
+      "nl-BE": "Nee. Onder Verordening (EG) nr. 1107/2009 zijn producttoelatingen gekoppeld aan specifieke toepassingsmethoden en verdunningsvolumes. Het in ultralage volumes (ULV) verspuiten van een middel dat enkel voor grondtoepassing is toegelaten zonder nationale luchtgoedkeuring schendt het etiket en veroorzaakt niet-beoordeelde concentratierisico’s.",
+      "pl-PL": "Nie. Na mocy Rozporządzenia (WE) nr 1107/2009 rejestracje środków są powiązane z konkretnymi metodami aplikacji i objętością cieczy użytkowej. Stosowanie dronem w ultraniskich objętościach (ULV) środka dopuszczonego wyłącznie do oprysków naziemnych bez wyraźnego zezwolenia narusza etykietę i stwarza nieocenione ryzyko stężenia.",
+      "el-CY": "Όχι. Βάσει του Κανονισμού (ΕΚ) αριθ. 1107/2009, οι εγκρίσεις συνδέονται με συγκεκριμένες μεθόδους εφαρμογής και όγκους αραίωσης. Η εφαρμογή με drone σε υπέρ-χαμηλό όγκο (ULV) ενός PPP μόνο για επίγεια χρήση χωρίς ρητή εθνική έγκριση αεροψεκασμού παραβιάζει την ετικέτα και εκθέτει χειριστές και παρευρισκομένους σε μη αξιολογημένους κινδύνους.",
+      "cs-CZ": "Ne. Podle Nařízení (ES) č. 1107/2009 jsou povolení přípravků vázána na konkrétní způsoby aplikace a dávky vody. Aplikace přípravku určeného pouze pro pozemní postřik v ultranízkém objemu (ULV) dronem bez výslovného národního schválení porušuje etiketu a vytváří nehodnocená rizika koncentrace."
+    },
+    "sourceRef": "Reg. (EC) No 1107/2009 · EFSA Journal (2022)",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "faq-steep-slopes",
+    "category": "technical",
+    "question": {
+      "en-GB": "In which agricultural scenarios do drones offer the clearest technical advantage?",
+      "pt-PT": "Em que cenários agrícolas os drones oferecem maior vantagem técnica?",
+      "es-ES": "¿En qué escenarios agrícolas ofrecen los drones la ventaja técnica más clara?",
+      "it-IT": "In quali scenari agricoli i droni offrono il vantaggio tecnico più evidente?",
+      "fr-FR": "Dans quels scénarios agricoles les drones offrent-ils l’avantage technique le plus net ?",
+      "nl-BE": "In welke landbouwscenario’s bieden drones het duidelijkste technische voordeel?",
+      "pl-PL": "W jakich scenariuszach rolniczych drony zapewniają najwyraźniejszą korzyść techniczną?",
+      "el-CY": "Σε ποια γεωργικά σενάρια προσφέρουν τα drones το σαφέστερο τεχνικό πλεονέκτημα;",
+      "cs-CZ": "Ve kterých zemědělských scénářích nabízejí drony nejjasnější technickou výhodu?"
+    },
+    "answer": {
+      "en-GB": "European field trials (Pulvédrone, 3E-UAVspray, ICAERUS) show the strongest justification on steep-slope vineyards and orchards (>20–30% gradient) or waterlogged parcels where ground tractors cannot safely enter, eliminating tractor rollover hazards and substantially reducing operator exposure compared with manual backpack spraying.",
+      "pt-PT": "Os ensaios europeus (Pulvédrone, 3E-UAVspray, ICAERUS) demonstram maior justificação em vinhas e pomares de encosta íngreme (>20–30% de declive) ou parcelas encharcadas onde tratores não operam em segurança, eliminando o risco de capotamento e reduzindo substancialmente a exposição do operador face à pulverização dorsal manual.",
+      "es-ES": "Los ensayos europeos de campo (Pulvédrone, 3E-UAVspray, ICAERUS) muestran la mayor justificación en viñedos y frutales de pendiente pronunciada (>20–30% de desnivel) o parcelas encharcadas donde los tractores no pueden entrar con seguridad, eliminando el riesgo de vuelco y reduciendo sustancialmente la exposición del operador frente a la mochila manual.",
+      "it-IT": "Le prove europee in campo (Pulvédrone, 3E-UAVspray, ICAERUS) mostrano la maggiore giustificazione in vigneti e frutteti su pendii ripidi (>20–30%) o parcelle allagate inaccessibili ai trattori, eliminando il rischio di ribaltamento e riducendo sensibilmente l’esposizione dell’operatore rispetto alle pompe a spalla.",
+      "fr-FR": "Les essais européens (Pulvédrone, 3E-UAVspray, ICAERUS) montrent la plus forte pertinence sur les vignobles et vergers en forte pente (>20–30 %) ou les parcelles gorgées d’eau inaccessibles aux tracteurs, en éliminant le risque de renversement et en réduisant nettement l’exposition par rapport au pulvérisateur à dos.",
+      "nl-BE": "Europese veldproeven (Pulvédrone, 3E-UAVspray, ICAERUS) tonen de sterkste rechtvaardiging in wijngaarden en boomgaarden op steile hellingen (>20–30% helling) of drassige percelen waar tractoren niet veilig kunnen rijden, waardoor kantelgevaar wegvalt en blootstelling sterk daalt ten opzichte van rugspuiten.",
+      "pl-PL": "Europejskie badania polowe (Pulvédrone, 3E-UAVspray, ICAERUS) wskazują najsilniejsze uzasadnienie w winnicach i sadach na stromych zboczach (>20–30% nachylenia) lub na podmokłych działkach niedostępnych dla ciągników, eliminując ryzyko wywrotki i istotnie zmniejszając narażenie operatora wobec opryskiwaczy plecakowych.",
+      "el-CY": "Ευρωπαϊκές δοκιμές πεδίου (Pulvédrone, 3E-UAVspray, ICAERUS) δείχνουν τη μεγαλύτερη τεκμηρίωση σε αμπελώνες και οπωρώνες απότομων κλίσεων (>20–30%) ή πλημμυρισμένα αγροτεμάχια όπου δεν εισέρχονται ελκυστήρες, εξαλείφοντας τον κίνδυνο ανατροπής και μειώνοντας σημαντικά την έκθεση του χειριστή σε σχέση με τον χειροκίνητο ψεκασμό πλάτης.",
+      "cs-CZ": "Evropské polní zkoušky (Pulvédrone, 3E-UAVspray, ICAERUS) prokazují největší opodstatnění na strmých svazích vinic a sadů (sklon >20–30 %) nebo na podmáčených pozemcích nepřístupných pro traktory, kde odpadá riziko převrácení a výrazně klesá expozice obsluhy oproti zádovým postřikovačům."
+    },
+    "sourceRef": "Pulvédrone (FR) · 3E-UAVspray (IT) · ICAERUS (GA 101060643)",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "faq-drift-control",
+    "category": "technical",
+    "question": {
+      "en-GB": "Why is spray drift control especially critical in ULV drone applications?",
+      "pt-PT": "Porque é que o controlo de deriva é especialmente crítico nas aplicações ULV com drones?",
+      "es-ES": "¿Por qué es especialmente crítico el control de la deriva en las aplicaciones ULV con drones?",
+      "it-IT": "Perché il controllo della deriva è particolarmente critico nelle applicazioni ULV con droni?",
+      "fr-FR": "Pourquoi la maîtrise de la dérive est-elle particulièrement critique en pulvérisation ULV par drone ?",
+      "nl-BE": "Waarom is driftbeheersing bij ULV-dronetoepassingen zo cruciaal?",
+      "pl-PL": "Dlaczego kontrola znoszenia cieczy użytkowej jest szczególnie kluczowa przy opryskach ULV dronami?",
+      "el-CY": "Γιατί ο έλεγχος του παρασυρμού ψεκαστικού νέφους είναι ιδιαίτερα κρίσιμος στις εφαρμογές ULV με drones;",
+      "cs-CZ": "Proč je kontrola úletu postřiku obzvlášť důležitá při aplikacích ULV pomocí dronů?"
+    },
+    "answer": {
+      "en-GB": "Drones apply concentrated mixtures at ultra-low volumes (ULV), producing finer droplets that evaporate faster and remain airborne longer in rotor wake vortices. Using certified air-induction anti-drift nozzles, maintaining low flight height above the canopy, respecting wind thresholds, and verifying deposition under ISO 23117 protocols are essential to contain off-target drift.",
+      "pt-PT": "Os drones aplicam caldas concentradas em ultra-baixo volume (ULV), gerando gotas mais finas que evaporam rapidamente e permanecem mais tempo em suspensão nos vórtices dos rotores. O uso de bicos antideriva de indução de ar, baixa altura de voo sobre a copa, respeito pelos limites de vento e verificação segundo a norma ISO 23117 são essenciais para conter a deriva.",
+      "es-ES": "Los drones aplican caldos concentrados en ultrabajo volumen (ULV), generando gotas más finas que se evaporan con mayor rapidez y permanecen más tiempo en suspensión en los vórtices de los rotores. Usar boquillas antideriva de inyección de aire certificadas, mantener baja altura sobre la copa, respetar los límites de viento y verificar la deposición bajo protocolos ISO 23117 es esencial para contener la deriva.",
+      "it-IT": "I droni applicano miscele concentrate a volume ultra-basso (ULV), producendo gocce più fini che evaporano rapidamente e restano sospese più a lungo nei vortici dei rotori. L’uso di ugelli antideriva a iniezione d’aria certificati, bassa quota sopra la chioma, rispetto delle soglie di vento e verifica secondo i protocolli ISO 23117 sono essenziali per contenere la deriva.",
+      "fr-FR": "Les drones appliquent des bouillies concentrées à ultra-bas volume (ULV), produisant des gouttes plus fines qui s’évaporent vite et restent en suspension dans les tourbillons des rotors. L’emploi de buses anti-dérive à injection d’air certifiées, une faible hauteur de vol, le respect des seuils de vent et la vérification selon ISO 23117 sont essentiels pour maîtriser la dérive.",
+      "nl-BE": "Drones verspuiten geconcentreerde mengsels in ultralage volumes (ULV), wat fijnere druppels oplevert die sneller verdampen en langer zweven in rotorwervels. Gecertificeerde luchtinjectiedoppen, een lage vlieghoogte boven het gewas, strikte windgrenzen en depositieverificatie onder ISO 23117 zijn essentieel om drift te beperken.",
+      "pl-PL": "Drony aplikują stężone ciecze w ultraniskich objętościach (ULV), tworząc drobniejsze krople szybciej parujące i dłużej unoszące się w wirach powietrznych. Stosowanie certyfikowanych rozpylaczy eżektorowych, niski lot nad łanem, przestrzeganie progów wiatru oraz weryfikacja depozycji wg ISO 23117 są niezbędne do ograniczenia znoszenia cieczy użytkowej.",
+      "el-CY": "Τα drones εφαρμόζουν πυκνά μίγματα σε υπέρ-χαμηλούς όγκους (ULV), παράγοντας λεπτότερα σταγονίδια που εξατμίζονται ταχύτερα και αιωρούνται περισσότερο στις δίνες των στροφείων. Η χρήση πιστοποιημένων ακροφυσίων έγχυσης αέρα, το χαμηλό ύψος πτήσης, τα όρια ανέμου και η επαλήθευση βάσει ISO 23117 είναι απαραίτητα για τον περιορισμό του παρασυρμού.",
+      "cs-CZ": "Drony aplikují koncentrované jíchy v ultranízkých objemech (ULV) a tvoří jemnější kapky, které se rychleji odpařují a déle zůstávají ve vírech rotorů. Použití certifikovaných protiúletových injektorových trysek, nízká výška letu nad porostem, dodržování limitů větru a ověření depozice podle ISO 23117 jsou nezbytné k omezení úletu postřiku."
+    },
+    "sourceRef": "ISO 23117-1/-2 · OECD Series on Pesticides No. 105",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "faq-dual-credentials",
+    "category": "operations",
+    "question": {
+      "en-GB": "What qualifications are needed to legally operate an agricultural spraying drone?",
+      "pt-PT": "Que habilitações são necessárias para operar legalmente um drone de pulverização agrícola?",
+      "es-ES": "¿Qué cualificaciones se necesitan para operar legalmente un dron de pulverización agrícola?",
+      "it-IT": "Quali qualifiche servono per operare legalmente con un drone per irrorazione agricola?",
+      "fr-FR": "Quelles qualifications sont requises pour exploiter légalement un drone de pulvérisation agricole ?",
+      "nl-BE": "Welke kwalificaties zijn vereist om legaal een landbouwsproeidrone te besturen?",
+      "pl-PL": "Jakie kwalifikacje są potrzebne do legalnej obsługi rolniczego drona opryskowego?",
+      "el-CY": "Ποια προσόντα απαιτούνται για τη νόμιμη λειτουργία γεωργικού drone ψεκασμού;",
+      "cs-CZ": "Jaká oprávnění jsou nutná k legálnímu provozu zemědělského postřikového dronu?"
+    },
+    "answer": {
+      "en-GB": "Two parallel credentials are required in EU Member States: (1) aviation competency as a Specific Category remote pilot (aligned with EASA rules and ISO 23665) operating under an authorised UAS operator, and (2) national professional plant protection applicator certification under Directive 2009/128/EC.",
+      "pt-PT": "São exigidas duas habilitações paralelas nos Estados-Membros da UE: (1) competência aeronáutica como piloto remoto em Categoria Específica (alinhada com regras EASA e ISO 23665) ao serviço de um operador UAS autorizado, e (2) certificado nacional de aplicador profissional de produtos fitofarmacêuticos ao abrigo da Diretiva 2009/128/CE.",
+      "es-ES": "En los Estados miembros de la UE se exigen dos acreditaciones paralelas: (1) competencia aeronáutica como piloto a distancia en Categoría Específica (alineada con EASA e ISO 23665) bajo un operador de UAS autorizado, y (2) carné nacional de aplicador profesional de productos fitosanitarios conforme a la Directiva 2009/128/CE.",
+      "it-IT": "Negli Stati membri dell’UE sono richieste due abilitazioni parallele: (1) competenza aeronautica come pilota remoto in Categoria Specifica (allineata alle norme EASA e ISO 23665) per un operatore UAS autorizzato, e (2) certificato nazionale di abilitazione all’uso professionale dei prodotti fitosanitari ai sensi della Direttiva 2009/128/CE.",
+      "fr-FR": "Deux qualifications parallèles sont exigées dans les États membres de l’UE : (1) la compétence aéronautique de télépilote en Catégorie Spécifique (alignée sur l’EASA et l’ISO 23665) auprès d’un exploitant UAS autorisé, et (2) la certification nationale d’applicateur professionnel de produits phytopharmaceutiques selon la Directive 2009/128/CE.",
+      "nl-BE": "In EU-lidstaten zijn twee parallelle kwalificaties vereist: (1) luchtvaartbekwaamheid als piloot op afstand in de Specifieke Categorie (afgestemd op EASA en ISO 23665) onder een vergunde UAS-operator, en (2) een nationaal certificaat als professioneel gebruiker van gewasbeschermingsmiddelen (fytolicentie) volgens Richtlijn 2009/128/EG.",
+      "pl-PL": "W państwach UE wymagane są dwa równoległe uprawnienia: (1) kompetencje lotnicze pilota w Kategorii Szczególnej (zgodne z EASA i ISO 23665) działającego w ramach uprawnionego operatora UAS, oraz (2) krajowe zaświadczenie o szkoleniu w zakresie stosowania środków ochrony roślin zgodnie z Dyrektywą 2009/128/WE.",
+      "el-CY": "Απαιτούνται δύο παράλληλες πιστοποιήσεις στα κράτη μέλη της ΕΕ: (1) αεροπορική ικανότητα χειριστή Ειδικής Κατηγορίας (ευθυγραμμισμένη με EASA και ISO 23665) υπό αδειοδοτημένο φορέα UAS, και (2) εθνικό πιστοποιητικό επαγγελματία χρήστη φυτοπροστατευτικών προϊόντων βάσει της Οδηγίας 2009/128/ΕΚ.",
+      "cs-CZ": "V členských státech EU jsou vyžadována dvě souběžná oprávnění: (1) letecká způsobilost pilota na dálku ve Specifické kategorii (v souladu s pravidly EASA a ISO 23665) pod oprávněným provozovatelem UAS, a (2) národní osvědčení o odborné způsobilosti pro nakládání s přípravky na ochranu rostlin podle Směrnice 2009/128/ES."
+    },
+    "sourceRef": "Directive 2009/128/EC (Art. 5) · Reg. (EU) 2019/947 · ISO 23665",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "faq-renovate-scope",
+    "category": "technical",
+    "question": {
+      "en-GB": "What is the purpose of this guide within the Horizon Europe RENOVATE project?",
+      "pt-PT": "Qual é o objetivo deste guia no âmbito do projeto Horizonte Europa RENOVATE?",
+      "es-ES": "¿Cuál es el objetivo de esta guía dentro del proyecto Horizonte Europa RENOVATE?",
+      "it-IT": "Qual è lo scopo di questa guida nell’ambito del progetto Horizon Europe RENOVATE?",
+      "fr-FR": "Quel est l’objectif de ce guide au sein du projet Horizon Europe RENOVATE ?",
+      "nl-BE": "Wat is het doel van deze gids binnen het Horizon Europe-project RENOVATE?",
+      "pl-PL": "Jaki jest cel tego przewodnika w ramach projektu Horyzont Europa RENOVATE?",
+      "el-CY": "Ποιος είναι ο σκοπός αυτού του οδηγού στο πλαίσιο του έργου Ορίζοντας Ευρώπη RENOVATE;",
+      "cs-CZ": "Jaký je účel tohoto průvodce v rámci projektu Horizont Evropa RENOVATE?"
+    },
+    "answer": {
+      "en-GB": "Developed under Work Package 5 (AKTA Drones, TP4 Topic 4.5) of the Horizon Europe RENOVATE project (Grant Agreement No. 101134024), this resource provides farmers, advisors, and trainers with neutral, evidence-based regulatory and technical reference material, directing users to official national authorities without commercial promotion.",
+      "pt-PT": "Desenvolvido no Pacote de Trabalho 5 (AKTA Drones, TP4 Tópico 4.5) do projeto Horizonte Europa RENOVATE (Acordo de Subvenção n.º 101134024), este recurso disponibiliza a agricultores, técnicos e formadores informação regulamentar e técnica neutra e baseada em evidência científica, encaminhando para as autoridades oficiais sem cariz comercial.",
+      "es-ES": "Desarrollado en el Paquete de Trabajo 5 (AKTA Drones, TP4 Tópico 4.5) del proyecto Horizonte Europa RENOVATE (Acuerdo de Subvención GA 101134024), este recurso ofrece a agricultores, asesores y formadores material normativo y técnico neutral basado en evidencia científica, remitiendo a las autoridades nacionales oficiales sin fines comerciales.",
+      "it-IT": "Sviluppata nell’ambito del Work Package 5 (AKTA Drones, TP4 Topic 4.5) del progetto Horizon Europe RENOVATE (Grant Agreement n. 101134024), questa risorsa offre ad agricoltori, consulenti e formatori materiale normativo e tecnico neutrale basato su evidenze scientifiche, indirizzando alle autorità ufficiali senza scopi commerciali.",
+      "fr-FR": "Développée dans le cadre du lot de travaux 5 (AKTA Drones, TP4 Thème 4.5) du projet Horizon Europe RENOVATE (Convention de subvention GA 101134024), cette ressource fournit aux agriculteurs, conseillers et formateurs des références réglementaires et techniques neutres fondées sur des preuves, orientant vers les autorités officielles sans promotion commerciale.",
+      "nl-BE": "Ontwikkeld binnen Work Package 5 (AKTA Drones, TP4 Topic 4.5) van het Horizon Europe-project RENOVATE (Subsidieovereenkomst GA 101134024), biedt deze bron landbouwers, adviseurs en opleiders neutrale, op wetenschappelijk bewijs gebaseerde regelgevende en technische referenties met doorverwijzing naar officiële autoriteiten zonder commerciële doeleinden.",
+      "pl-PL": "Opracowany w ramach Pakietu Roboczego 5 (AKTA Drones, TP4 Temat 4.5) projektu Horyzont Europa RENOVATE (Umowa o dotację GA 101134024), zasób ten zapewnia rolnikom, doradcom i szkoleniowcom neutralne, oparte na dowodach naukowych materiały prawne i techniczne ze wskazaniem właściwych organów krajowych bez promocji komercyjnej.",
+      "el-CY": "Αναπτύχθηκε στο Πακέτο Εργασίας 5 (AKTA Drones, TP4 Θέμα 4.5) του έργου Ορίζοντας Ευρώπη RENOVATE (Συμφωνία Επιχορήγησης GA 101134024) και παρέχει σε γεωργούς, συμβούλους και εκπαιδευτές ουδέτερο, τεκμηριωμένο κανονιστικό και τεχνικό υλικό αναφοράς, παραπέμποντας στις επίσημες εθνικές αρχές χωρίς εμπορική προώθηση.",
+      "cs-CZ": "Tento zdroj vytvořený v pracovním balíčku 5 (AKTA Drones, TP4 Téma 4.5) projektu Horizont Evropa RENOVATE (grantová dohoda GA 101134024) poskytuje zemědělcům, poradcům a školitelům neutrální, vědecky podložené právní a technické podklady s odkazy na oficiální národní orgány bez komerční propagace."
+    },
+    "sourceRef": "Horizon Europe RENOVATE · Grant Agreement No. 101134024 (WP5)",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "faq-weather-inversion",
+    "category": "operations",
+    "question": {
+      "en-GB": "Which weather conditions require immediate suspension of drone spraying?",
+      "pt-PT": "Que condições meteorológicas exigem a suspensão imediata da pulverização com drone?",
+      "es-ES": "¿Qué condiciones meteorológicas exigen la suspensión inmediata de la pulverización con dron?",
+      "it-IT": "Quali condizioni meteorologiche impongono la sospensione immediata dell’irrorazione con drone?",
+      "fr-FR": "Quelles conditions météorologiques imposent l’arrêt immédiat de la pulvérisation par drone ?",
+      "nl-BE": "Welke weersomstandigheden vereisen onmiddellijke stopzetting van het sproeien met drones?",
+      "pl-PL": "Jakie warunki pogodowe wymagają natychmiastowego przerwania oprysku dronem?",
+      "el-CY": "Ποιες καιρικές συνθήκες απαιτούν άμεση διακοπή του ψεκασμού με drone;",
+      "cs-CZ": "Jaké povětrnostní podmínky vyžadují okamžité přerušení postřiku dronem?"
+    },
+    "answer": {
+      "en-GB": "Spraying must stop immediately when wind speeds exceed operational limits (typically > 3–5 m/s depending on national permits and nozzle setup), during thermal inversions (common at dawn and dusk when warm air traps cooler ground air, keeping fine droplets suspended), or under high temperatures and low relative humidity that accelerate droplet evaporation.",
+      "pt-PT": "A pulverização deve parar imediatamente quando a velocidade do vento ultrapassa os limites operacionais (tipicamente > 3–5 m/s conforme a autorização nacional e os bicos), durante inversões térmicas (frequentes ao amanhecer e anoitecer, mantendo gotas finas em suspensão) ou com temperaturas elevadas e baixa humidade relativa que aceleram a evaporação.",
+      "es-ES": "La pulverización debe detenerse de inmediato si el viento supera los límites operativos (normalmente > 3–5 m/s según el permiso nacional y las boquillas), durante inversiones térmicas (frecuentes al alba y al ocaso, que mantienen las gotas finas en suspensión) o con temperaturas altas y baja humedad relativa que aceleran la evaporación.",
+      "it-IT": "L’irrorazione deve fermarsi subito quando il vento supera i limiti operativi (tipicamente > 3–5 m/s in base ai permessi nazionali e agli ugelli), durante le inversioni termiche (frequenti all’alba e al tramonto, con gocce fini sospese) o con alte temperature e bassa umidità relativa che accelerano l’evaporazione.",
+      "fr-FR": "La pulvérisation doit cesser immédiatement si la vitesse du vent dépasse les seuils opérationnels (généralement > 3–5 m/s selon les permis nationaux et les buses), lors d’inversions thermiques (fréquentes à l’aube et au crépuscule, maintenant les fines gouttes en suspension) ou par forte chaleur et faible humidité accélérant l’évaporation.",
+      "nl-BE": "Het sproeien moet onmiddellijk stoppen zodra de windsnelheid de operationele grens overschrijdt (doorgaans > 3–5 m/s afhankelijk van nationale vergunning en dopkeuze), tijdens thermische inversies (vaak bij zonsopgang en zonsondergang, waardoor fijne druppels blijven zweven) of bij hoge temperaturen en lage relatieve luchtvochtigheid die verdamping versnellen.",
+      "pl-PL": "Oprysk należy natychmiast przerwać, gdy prędkość wiatru przekracza limity operacyjne (zwykle > 3–5 m/s zależnie od pozwolenia i rozpylaczy), podczas inwersji termicznych (częstych o świcie i zmierzchu, utrzymujących drobne krople w powietrzu) lub przy wysokiej temperaturze i niskiej wilgotności względnej przyspieszających parowanie.",
+      "el-CY": "Ο ψεκασμός πρέπει να διακόπτεται αμέσως όταν η ταχύτητα ανέμου υπερβαίνει τα επιχειρησιακά όρια (συνήθως > 3–5 m/s ανάλογα με τις εθνικές άδειες και τα ακροφύσια), κατά τη διάρκεια θερμικών αναστροφών (συχνές την αυγή και το σούρουπο, κρατώντας τα λεπτά σταγονίδια αιωρούμενα) ή σε υψηλές θερμοκρασίες και χαμηλή σχετική υγρασία που επιταχύνουν την εξάτμιση.",
+      "cs-CZ": "Aplikace musí okamžitě skončit, jakmile rychlost větru překročí provozní limity (obvykle > 3–5 m/s podle národního povolení a trysek), při teplotních inverzích (častých za úsvitu a soumraku, kdy jemné kapky zůstávají ve vznosu) nebo při vysokých teplotách a nízké relativní vlhkosti urychlujících odpar."
+    },
+    "sourceRef": "RENOVATE Project Glossary (GA 101134024) · ISO 23117-1",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "faq-flight-height-speed",
+    "category": "technical",
+    "question": {
+      "en-GB": "How do flight height and forward speed affect spray deposition and drift?",
+      "pt-PT": "Como é que a altura de voo e a velocidade de deslocação afetam a deposição e a deriva?",
+      "es-ES": "¿Cómo afectan la altura de vuelo y la velocidad de avance a la deposición y a la deriva?",
+      "it-IT": "In che modo l’altezza di volo e la velocità di avanzamento influenzano la deposizione e la deriva?",
+      "fr-FR": "Comment la hauteur de vol et la vitesse d’avancement influencent-elles le dépôt et la dérive ?",
+      "nl-BE": "Hoe beïnvloeden vlieghoogte en vliegsnelheid de spuitdepositie en drift?",
+      "pl-PL": "Jak wysokość lotu i prędkość postępowa wpływają na depozycję cieczy i jej znoszenie?",
+      "el-CY": "Πώς επηρεάζουν το ύψος πτήσης και η ταχύτητα κίνησης την εναπόθεση και τον παρασυρμό;",
+      "cs-CZ": "Jak výška letu a dopředná rychlost ovlivňují depozici postřiku a jeho úlet?"
+    },
+    "answer": {
+      "en-GB": "European field trials (ICAERUS, Pulvédrone, JKI) show that flying too high (> 2.5–3 m above the canopy) allows rotor downwash to dissipate before reaching leaves, sharply increasing off-target drift. Maintaining low, constant canopy clearance (typically 1.5–2.5 m) and moderate speed (1–4 m/s) using RTK-GNSS terrain following maximises canopy penetration.",
+      "pt-PT": "Os ensaios europeus (ICAERUS, Pulvédrone, JKI) demonstram que voar demasiado alto (> 2,5–3 m acima da copa) dissipa o fluxo downwash antes de atingir as folhas, aumentando fortemente a deriva. Manter distância baixa e constante à copa (tipicamente 1,5–2,5 m) e velocidade moderada (1–4 m/s) com seguimento de terreno RTK-GNSS maximiza a penetração.",
+      "es-ES": "Los ensayos europeos (ICAERUS, Pulvédrone, JKI) muestran que volar demasiado alto (> 2,5–3 m sobre la copa) disipa el downwash antes de alcanzar el follaje, disparando la deriva fuera del objetivo. Mantener una distancia baja y constante a la copa (1,5–2,5 m) y una velocidad moderada (1–4 m/s) con seguimiento del terreno RTK-GNSS maximiza la penetración.",
+      "it-IT": "Le prove europee (ICAERUS, Pulvédrone, JKI) mostrano che volare troppo in alto (> 2,5–3 m sopra la chioma) disperde il downwash dei rotori prima di raggiungere le foglie, aumentando bruscamente la deriva. Mantenere una quota bassa e costante (1,5–2,5 m) e velocità moderata (1–4 m/s) con inseguimento del terreno RTK-GNSS massimizza la penetrazione.",
+      "fr-FR": "Les essais européens (ICAERUS, Pulvédrone, JKI) montrent qu’un vol trop haut (> 2,5–3 m au-dessus de la canopée) dissipe le souffle des rotors avant le feuillage, augmentant fortement la dérive. Maintenir une garde au couvert basse et constante (1,5–2,5 m) et une vitesse modérée (1–4 m/s) par suivi de terrain RTK-GNSS optimise la pénétration.",
+      "nl-BE": "Europese veldproeven (ICAERUS, Pulvédrone, JKI) tonen dat te hoog vliegen (> 2,5–3 m boven het gewas) de rotor-downwash doet verwaaien vóór de bladeren worden bereikt, wat drift sterk verhoogt. Een lage, constante gewashoogte (1,5–2,5 m) en gematigde snelheid (1–4 m/s) met RTK-GNSS-terreinvolging maximaliseren de indringing.",
+      "pl-PL": "Europejskie badania polowe (ICAERUS, Pulvédrone, JKI) dowodzą, że zbyt wysoki lot (> 2,5–3 m nad łanem) powoduje rozproszenie strumienia zaśmigłowego przed dotarciem do liści, gwałtownie nasilając znoszenie cieczy użytkowej. Niski, stały pułap nad roślinami (1,5–2,5 m) i umiarkowana prędkość (1–4 m/s) przy śledzeniu terenu RTK-GNSS maksymalizują penetrację.",
+      "el-CY": "Ευρωπαϊκές δοκιμές πεδίου (ICAERUS, Pulvédrone, JKI) δείχνουν ότι η πτήση πολύ ψηλά (> 2,5–3 m πάνω από την κόμη) διαχέει το downwash πριν φτάσει στα φύλλα, αυξάνοντας απότομα τον παρασυρμό. Η διατήρηση χαμηλού, σταθερού ύψους (1,5–2,5 m) και μέτριας ταχύτητας (1–4 m/s) με παρακολούθηση εδάφους RTK-GNSS μεγιστοποιεί τη διείσδυση.",
+      "cs-CZ": "Evropské polní zkoušky (ICAERUS, Pulvédrone, JKI) ukazují, že příliš vysoký let (> 2,5–3 m nad porostem) rozptýlí proudění rotorů před dopadem na listy a prudce zvyšuje úlet postřiku. Nízká stálá výška nad porostem (1,5–2,5 m) a mírná rychlost (1–4 m/s) s kopírováním terénu RTK-GNSS maximalizují průnik do porostu."
+    },
+    "sourceRef": "ICAERUS (GA 101060643) · Pulvédrone (FR) · JKI Guideline 4-1.2",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "faq-nozzle-selection",
+    "category": "technical",
+    "question": {
+      "en-GB": "Why are air-induction nozzles or calibrated rotary atomisers required for UASS?",
+      "pt-PT": "Porque são exigidos bicos de indução de ar ou atomizadores rotativos calibrados nos UASS?",
+      "es-ES": "¿Por qué se exigen boquillas de inyección de aire o atomizadores rotativos calibrados en los UASS?",
+      "it-IT": "Perché per gli UASS sono richiesti ugelli a iniezione d’aria o atomizzatori rotativi tarati?",
+      "fr-FR": "Pourquoi les buses à injection d’air ou atomiseurs rotatifs calibrés sont-ils exigés sur les UASS ?",
+      "nl-BE": "Waarom zijn luchtinjectiedoppen of gekalibreerde roterende verstuivers vereist voor UASS?",
+      "pl-PL": "Dlaczego w UASS wymagane są rozpylacze eżektorowe lub kalibrowane atomizery rotacyjne?",
+      "el-CY": "Γιατί απαιτούνται ακροφύσια έγχυσης αέρα ή βαθμονομημένοι περιστροφικοί νεφελοποιητές στα UASS;",
+      "cs-CZ": "Proč se u UASS vyžadují injektorové trysky nebo kalibrované rotační rozprašovače?"
+    },
+    "answer": {
+      "en-GB": "Standard hydraulic nozzles operating at ultra-low volume (ULV) produce a high fraction of fine (< 100 µm) driftable droplets. Air-induction (Venturi) nozzles or calibrated rotary atomisers generate a narrower droplet size spectrum with fewer fine satellites, reducing downwind drift while preserving biological efficacy.",
+      "pt-PT": "Os bicos hidráulicos convencionais em ultra-baixo volume (ULV) geram uma elevada fração de gotas finas (< 100 µm) suscetíveis à deriva. Os bicos de indução de ar (Venturi) ou atomizadores rotativos calibrados produzem um espectro de gotas mais estreito e com menos fração fina, reduzindo a deriva a sotavento sem comprometer a eficácia.",
+      "es-ES": "Las boquillas hidráulicas convencionales en ultrabajo volumen (ULV) generan una elevada fracción de gotas finas (< 100 µm) susceptibles de deriva. Las boquillas de inyección de aire (Venturi) o los atomizadores rotativos calibrados producen un espectro de gotas más estrecho con menos gotas satélite finas, reduciendo la deriva a sotavento sin perder eficacia biológica.",
+      "it-IT": "Gli ugelli idraulici standard a volume ultra-basso (ULV) producono un’elevata frazione di gocce fini (< 100 µm) soggette a deriva. Gli ugelli a iniezione d’aria (Venturi) o gli atomizzatori rotativi tarati generano uno spettro più stretto con meno gocce fini, riducendo la deriva sottovento pur mantenendo l’efficacia biologica.",
+      "fr-FR": "Les buses hydrauliques standard en ultra-bas volume (ULV) génèrent une forte proportion de fines gouttelettes (< 100 µm) sensibles à la dérive. Les buses à injection d’air (Venturi) ou atomiseurs rotatifs calibrés produisent un spectre plus resserré avec moins de fines gouttes, réduisant la dérive sous le vent tout en préservant l’efficacité biologique.",
+      "nl-BE": "Standaard hydraulische doppen in ultralage volumes (ULV) vormen een hoog aandeel fijne (< 100 µm) driftgevoelige druppels. Luchtinjectiedoppen (Venturi) of gekalibreerde roterende verstuivers leveren een smaller druppelspectrum met minder fijne fracties, wat drift benedenwinds verlaagt met behoud van biologische werking.",
+      "pl-PL": "Zwykłe rozpylacze hydrauliczne w dawkach ULV generują duży udział drobnych kropel (< 100 µm) podatnych na znoszenie. Rozpylacze eżektorowe (Venturi) lub kalibrowane atomizery rotacyjne wytwarzają węższe widmo kropel o mniejszej frakcji drobnej, ograniczając znoszenie z wiatrem przy zachowaniu skuteczności biologicznej.",
+      "el-CY": "Τα συμβατικά υδραυλικά ακροφύσια σε υπέρ-χαμηλό όγκο (ULV) παράγουν υψηλό ποσοστό λεπτών σταγονιδίων (< 100 µm) επιρρεπών στον παρασυρμό. Τα ακροφύσια έγχυσης αέρα (Venturi) ή οι βαθμονομημένοι περιστροφικοί νεφελοποιητές δημιουργούν στενότερο φάσμα σταγονιδίων με λιγότερο λεπτό κλάσμα, μειώνοντας τον υπήνεμο παρασυρμό διατηρώντας τη βιολογική αποτελεσματικότητα.",
+      "cs-CZ": "Běžné hydraulické trysky při ultranízkém objemu (ULV) vytvářejí vysoký podíl jemných úletových kapek (< 100 µm). Injektorové (Venturiho) trysky nebo kalibrované rotační rozprašovače poskytují užší spektrum velikosti kapek s menším podílem jemných částic, čímž snižují úlet po větru při zachování biologické účinnosti."
+    },
+    "sourceRef": "ISO 23117-1/-2 · GO PhytoDron (ES) · JKI DAPS",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "faq-buffer-zones",
+    "category": "legal",
+    "question": {
+      "en-GB": "How are spray buffer zones determined for agricultural drone operations?",
+      "pt-PT": "Como são definidas as zonas tampão de pulverização nas operações com drones agrícolas?",
+      "es-ES": "¿Cómo se determinan las bandas de seguridad (zonas tampón) para operaciones con drones agrícolas?",
+      "it-IT": "Come vengono determinate le fasce di rispetto per le operazioni con droni agricoli?",
+      "fr-FR": "Comment sont déterminées les zones non traitées (ZNT) pour les drones agricoles ?",
+      "nl-BE": "Hoe worden bufferzones vastgesteld voor operaties met landbouwdrones?",
+      "pl-PL": "Jak ustala się strefy buforowe dla oprysków wykonywanych dronami rolniczymi?",
+      "el-CY": "Πώς καθορίζονται οι ζώνες ανάσχεσης ψεκασμού για τις επιχειρήσεις γεωργικών drones;",
+      "cs-CZ": "Jak se stanovují ochranná pásma postřiku pro zemědělské operace s drony?"
+    },
+    "answer": {
+      "en-GB": "Buffer distances from surface water, residential areas, apiaries, and sensitive crops are set by national derogation rules and PPP labels. While generic aerial rules often impose wide buffers (e.g., 50–100 m), countries with equipment type-approval protocols (such as Switzerland's Agroscope/FOCA framework) allow reduced buffers (e.g., 5 m in vineyards/orchards) for certified low-drift UAS setups.",
+      "pt-PT": "As zonas tampão face a águas superficiais, zonas habitadas, apiários e culturas sensíveis são fixadas pelas regras nacionais de derrogação e pelos rótulos dos PPP. Enquanto regimes gerais impõem zonas amplas (ex.: 50–100 m), países com homologação técnica (como a Suíça via Agroscope/FOCA) admitem zonas tampão reduzidas (ex.: 5 m em vinha/pomar) para drones certificados.",
+      "es-ES": "Las bandas de seguridad (zonas tampón) respecto a aguas superficiales, zonas habitadas, colmenares y cultivos sensibles se fijan en las normas de derogación nacional y en las etiquetas de los PPP. Mientras las normas aéreas genéricas suelen imponer bandas amplias (50–100 m), países con homologación técnica (como Suiza vía Agroscope/FOCA) permiten reducirlas (5 m en viña/frutal) para UAS certificados de baja deriva.",
+      "it-IT": "Le distanze di rispetto da acque superficiali, aree abitate, apiari e colture sensibili sono stabilite dalle norme nazionali di deroga e dalle etichette dei PPP. Mentre le norme aeree generiche impongono fasce ampie (50–100 m), paesi con protocolli di omologazione tecnica (come la Svizzera tramite Agroscope/FOCA) consentono fasce ridotte (5 m in vigneto/frutteto) per UAS certificati antideriva.",
+      "fr-FR": "Les zones non traitées (ZNT) vis-à-vis des eaux de surface, habitations, ruchers et cultures sensibles sont fixées par les dérogations nationales et les étiquettes des PPP. Si les règles aériennes génériques imposent souvent de larges ZNT (50–100 m), les pays dotés d’homologation technique (comme la Suisse via Agroscope/OFAC) autorisent des ZNT réduites (5 m en vigne/verger) pour les UAS certifiés.",
+      "nl-BE": "Bufferafstanden tot oppervlaktewater, woonzones, bijenstanden en gevoelige teelten worden bepaald door nationale afwijkingsregels en PPP-etiketten. Waar algemene luchtregels vaak brede buffers opleggen (50–100 m), staan landen met typegoedkeuring (zoals Zwitserland via Agroscope/FOCA) kortere buffers toe (5 m in wijngaarden/boomgaarden) voor gecertificeerde driftarme UAS.",
+      "pl-PL": "Odległości buforowe od wód powierzchniowych, terenów mieszkalnych, pasiek i upraw wrażliwych określają krajowe odstępstwa oraz etykiety PPP. Ogólne przepisy lotnicze często wymagają szerokich stref (50–100 m), natomiast kraje z homologacją sprzętu (np. Szwajcaria przez Agroscope/FOCA) dopuszczają krótsze bufory (5 m w winnicach i sadach) dla certyfikowanych UAS.",
+      "el-CY": "Οι ζώνες ανάσχεσης από επιφανειακά ύδατα, κατοικημένες ζώνες, μελισσοκομεία και ευαίσθητες καλλιέργειες ορίζονται από τις εθνικές παρεκκλίσεις και τις ετικέτες PPP. Ενώ οι γενικοί κανόνες επιβάλλουν ευρείες ζώνες (50–100 m), χώρες με πρωτόκολλα έγκρισης τύπου (όπως η Ελβετία μέσω Agroscope/FOCA) επιτρέπουν μειωμένες ζώνες (5 m σε αμπελώνες/οπωρώνες) για πιστοποιημένα UAS χαμηλής διασποράς.",
+      "cs-CZ": "Ochranné vzdálenosti od povrchových vod, obytných zón, včelstev a citlivých plodin určují národní výjimky a etikety PPP. Zatímco obecná letecká pravidla často ukládají široká pásma (50–100 m), země se schvalováním techniky (např. Švýcarsko přes Agroscope/FOCA) umožňují zúžená pásma (5 m ve vinicích/sadech) pro certifikované nízkoúletové sestavy UAS."
+    },
+    "sourceRef": "Directive 2009/128/EC (Art. 11) · Agroscope / FOCA Directive SPRAY",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "faq-water-sensitive-papers",
+    "category": "technical",
+    "question": {
+      "en-GB": "How can operators verify spray coverage and droplet distribution in the field?",
+      "pt-PT": "Como podem os operadores verificar a cobertura e a distribuição das gotas no campo?",
+      "es-ES": "¿Cómo pueden verificar los operadores la cobertura y la distribución de gotas en el campo?",
+      "it-IT": "Come possono gli operatori verificare in campo la copertura e la distribuzione delle gocce?",
+      "fr-FR": "Comment les opérateurs peuvent-ils vérifier la couverture et la répartition des gouttes au champ ?",
+      "nl-BE": "Hoe kunnen operatoren spuitdekking en druppelverdeling in het veld controleren?",
+      "pl-PL": "Jak operatorzy mogą zweryfikować pokrycie i rozkład kropel bezpośrednio w terenie?",
+      "el-CY": "Πώς μπορούν οι χειριστές να επαληθεύσουν την κάλυψη ψεκασμού και την κατανομή σταγονιδίων στο πεδίο;",
+      "cs-CZ": "Jak mohou operátoři v terénu ověřit pokryvnost postřiku a rozložení kapek?"
+    },
+    "answer": {
+      "en-GB": "Operators can place water-sensitive papers (WSP) at different canopy heights and depths (upper, middle, lower, and inner bunch zones) before a water-only calibration flight. Inspecting droplet density (droplets/cm²) and coverage percentage helps adjust flight speed, swath width, and nozzle flow rate before applying any plant protection product.",
+      "pt-PT": "Os operadores podem colocar papéis hidrossensíveis (WSP) em diferentes alturas e profundidades da copa (topo, meio, base e zona dos cachos) antes de um voo de calibração apenas com água. A análise da densidade de impactos (gotas/cm²) e da percentagem de cobertura permite ajustar velocidade, largura de faixa e débito antes de aplicar qualquer PPP.",
+      "es-ES": "Los operadores pueden colocar papeles hidrosensibles (WSP) a distintas alturas y profundidades de la copa (zona superior, media, inferior e interior de racimos) antes de un vuelo de calibración solo con agua. Analizar la densidad de impactos (gotas/cm²) y el porcentaje de cobertura permite ajustar la velocidad, el ancho de pasada y el caudal antes de aplicar cualquier PPP.",
+      "it-IT": "Gli operatori possono posizionare cartine idrosensibili (WSP) a diverse altezze e profondità della chioma (fascia alta, media, bassa e zona grappoli) prima di un volo di taratura con sola acqua. Verificare densità delle gocce (gocce/cm²) e percentuale di copertura consente di regolare velocità, larghezza di passata e portata prima di applicare qualsiasi PPP.",
+      "fr-FR": "Les opérateurs peuvent disposer des papiers hydrosensibles (WSP) à différentes hauteurs et profondeurs du couvert (haut, milieu, bas et zone des grappes) avant un vol de calibrage à l’eau claire. L’inspection de la densité d’impacts (gouttes/cm²) et du taux de couverture permet d’ajuster vitesse, largeur de passage et débit avant toute application de PPP.",
+      "nl-BE": "Operatoren kunnen watergevoelig papier (WSP) op verschillende gewashoogten en -diepten (boven, midden, onder en troszone) plaatsen vóór een kalibratievlucht met alleen water. Controle van druppeldichtheid (druppels/cm²) en dekkingspercentage helpt vliegsnelheid, werkbreedte en dopdebiet bij te stellen vóór enig PPP wordt gespoten.",
+      "pl-PL": "Operatorzy mogą rozmieścić papierki wodoczułe (WSP) na różnych wysokościach i głębokościach korony (góra, środek, dół i strefa gron) przed lotem kalibracyjnym z samą wodą. Ocena zagęszczenia śladów (kropel/cm²) i procentu pokrycia pozwala skorygować prędkość, szerokość roboczą i wydatek rozpylaczy przed użyciem środka ochrony roślin.",
+      "el-CY": "Οι χειριστές μπορούν να τοποθετούν υδροευαίσθητα χαρτιά (WSP) σε διαφορετικά ύψη και βάθη της κόμης (άνω, μεσαία, κάτω και εσωτερική ζώνη σταφυλιών) πριν από δοκιμαστική πτήση βαθμονόμησης μόνο με νερό. Ο έλεγχος πυκνότητας σταγονιδίων (σταγονίδια/cm²) και ποσοστού κάλυψης επιτρέπει τη ρύθμιση ταχύτητας, πλάτους λωρίδας και παροχής πριν την εφαρμογή PPP.",
+      "cs-CZ": "Operátoři mohou před kalibračním letem s čistou vodou rozmístit vodocitlivé papírky (WSP) do různých výšek a hloubek porostu (horní, střední, spodní patro a zóna hroznů). Vyhodnocení hustoty kapek (kapky/cm²) a procenta pokryvnosti pomůže upravit rychlost letu, šířku záběru i průtok trysek před aplikací jakéhokoli PPP."
+    },
+    "sourceRef": "RENOVATE Project Glossary (GA 101134024) · ISO 23117-2",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "faq-digital-records",
+    "category": "legal",
+    "question": {
+      "en-GB": "What record-keeping obligations apply to drone pesticide applications in the EU?",
+      "pt-PT": "Que obrigações de registo se aplicam às aplicações de fitofarmacêuticos com drones na UE?",
+      "es-ES": "¿Qué obligaciones de registro se aplican a las aplicaciones de fitosanitarios con drones en la UE?",
+      "it-IT": "Quali obblighi di registrazione si applicano ai trattamenti fitosanitari con droni nell’UE?",
+      "fr-FR": "Quelles obligations de tenue de registre s’appliquent aux applications de PPP par drone dans l’UE ?",
+      "nl-BE": "Welke registratieverplichtingen gelden voor gewasbescherming met drones in de EU?",
+      "pl-PL": "Jakie obowiązki ewidencji dotyczą stosowania środków ochrony roślin dronami w UE?",
+      "el-CY": "Ποιες υποχρεώσεις τήρησης αρχείων ισχύουν για εφαρμογές φυτοπροστατευτικών με drones στην ΕΕ;",
+      "cs-CZ": "Jaké evidenční povinnosti platí v EU pro aplikace přípravků na ochranu rostlin drony?"
+    },
+    "answer": {
+      "en-GB": "Under Regulation (EC) No 1107/2009 (Art. 67) and Commission Implementing Regulation (EU) 2023/564, professional users must maintain standardised electronic records of every PPP application—including product name/authorisation number, date/time, dose, treated area/parcel location, and crop—plus any flight logs required by national derogation permits.",
+      "pt-PT": "Ao abrigo do Regulamento (CE) n.º 1107/2009 (Art. 67.º) e do Regulamento de Execução (UE) 2023/564, os utilizadores profissionais devem manter registos eletrónicos normalizados de cada aplicação — incluindo nome/autorização do produto, data/hora, dose, área/localização da parcela e cultura — além dos registos de voo exigidos na derrogação nacional.",
+      "es-ES": "Conforme al Reglamento (CE) n.º 1107/2009 (Art. 67) y al Reglamento de Ejecución (UE) 2023/564, los usuarios profesionales deben llevar un registro electrónico normalizado de cada aplicación de PPP —incluyendo nombre y número de autorización del producto, fecha/hora, dosis, superficie/ubicación de la parcela y cultivo— además de los registros de vuelo exigidos por el permiso de derogación nacional.",
+      "it-IT": "Ai sensi del Regolamento (CE) n. 1107/2009 (Art. 67) e del Regolamento di Esecuzione (UE) 2023/564, gli utilizzatori professionali devono tenere un registro elettronico standardizzato di ogni applicazione di PPP — con nome/numero di autorizzazione, data/ora, dose, superficie/localizzazione della parcella e coltura — oltre ai log di volo richiesti dalle deroghe nazionali.",
+      "fr-FR": "Selon le Règlement (CE) n° 1107/2009 (Art. 67) et le Règlement d’Exécution (UE) 2023/564, les utilisateurs professionnels doivent tenir un registre électronique normalisé de chaque application de PPP — nom/numéro d’autorisation, date/heure, dose, surface/localisation de la parcelle et culture — ainsi que les journaux de vol exigés par la dérogation nationale.",
+      "nl-BE": "Volgens Verordening (EG) nr. 1107/2009 (Art. 67) en Uitvoeringsverordening (EU) 2023/564 moeten professionele gebruikers een gestandaardiseerd elektronisch register bijhouden van elke PPP-toepassing — inclusief productnaam/toelatingsnummer, datum/uur, dosis, behandelde oppervlakte/perceel en teelt — plus de vluchtlogboeken vereist in nationale afwijkingsvergunningen.",
+      "pl-PL": "Na mocy Rozporządzenia (WE) nr 1107/2009 (Art. 67) i Rozporządzenia Wykonawczego (UE) 2023/564 użytkownicy profesjonalni muszą prowadzić ustandaryzowany rejestr elektroniczny każdego zabiegu PPP — obejmujący nazwę/numer zezwolenia środka, datę/godzinę, dawkę, powierzchnię/lokalizację działki i uprawę — oraz dzienniki lotów wymagane w odstępstwie krajowym.",
+      "el-CY": "Βάσει του Κανονισμού (ΕΚ) αριθ. 1107/2009 (Άρθρο 67) και του Εκτελεστικού Κανονισμού (ΕΕ) 2023/564, οι επαγγελματίες χρήστες οφείλουν να τηρούν τυποποιημένο ηλεκτρονικό μητρώο κάθε εφαρμογής PPP — συμπεριλαμβανομένων ονόματος/αριθμού έγκρισης, ημερομηνίας/ώρας, δόσης, έκτασης/θέσης αγροτεμαχίου και καλλιέργειας — καθώς και τυχόν ημερολόγια πτήσεων της εθνικής παρέκκλισης.",
+      "cs-CZ": "Podle Nařízení (ES) č. 1107/2009 (čl. 67) a Prováděcího nařízení (EU) 2023/564 musí profesionální uživatelé vést standardizovanou elektronickou evidenci každé aplikace PPP — včetně názvu/čísla povolení přípravku, data/času, dávky, ošetřené plochy/polohy pozemku a plodiny — plus případné letové záznamy vyžadované národní výjimkou."
+    },
+    "sourceRef": "Reg. (EC) No 1107/2009 (Art. 67) · Reg. (EU) 2023/564",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "faq-equipment-inspection",
+    "category": "operations",
+    "question": {
+      "en-GB": "Are agricultural spraying drones subject to periodic technical inspection?",
+      "pt-PT": "Os drones de pulverização agrícola estão sujeitos a inspeção técnica periódica?",
+      "es-ES": "¿Están sujetos los drones de pulverización agrícola a inspección técnica periódica?",
+      "it-IT": "I droni per irrorazione agricola sono soggetti a controllo tecnico periodico?",
+      "fr-FR": "Les drones de pulvérisation agricole sont-ils soumis à un contrôle technique périodique ?",
+      "nl-BE": "Zijn landbouwsproeidrones onderworpen aan een periodieke technische keuring?",
+      "pl-PL": "Czy rolnicze drony opryskowe podlegają okresowym przeglądom technicznym?",
+      "el-CY": "Υπόκεινται τα γεωργικά drones ψεκασμού σε περιοδικό τεχνικό έλεγχο;",
+      "cs-CZ": "Podléhají zemědělské postřikové drony pravidelné technické kontrole?"
+    },
+    "answer": {
+      "en-GB": "Under Directive 2009/128/EC (Art. 8), pesticide application equipment in professional use requires periodic technical inspection, though specific national UAS inspection protocols vary across Member States. Countries with operational frameworks (such as Germany via JKI/DAPS, Switzerland's 3-year inspection cycle, and Spain via REGANIP/ITEAF) enforce formal registration and periodic checks.",
+      "pt-PT": "Pela Diretiva 2009/128/CE (Art. 8.º), os equipamentos de aplicação de PPP em uso profissional estão sujeitos a inspeção técnica periódica, embora os protocolos específicos para UAS variem entre Estados-Membros. Países com quadros operacionais (como Alemanha via JKI/DAPS, Suíça com ciclo de 3 anos e Espanha via REGANIP/ITEAF) exigem registo e inspeção periódica.",
+      "es-ES": "Según la Directiva 2009/128/CE (Art. 8), los equipos de aplicación de plaguicidas de uso profesional requieren inspección técnica periódica, aunque los protocolos específicos para UAS varían entre Estados miembros. Países con marcos operativos (como Alemania vía JKI/DAPS, Suiza con ciclo trienal y España vía REGANIP/ITEAF) exigen registro formal y revisiones periódicas.",
+      "it-IT": "Ai sensi della Direttiva 2009/128/CE (Art. 8), le attrezzature per l’applicazione dei pesticidi a uso professionale richiedono controlli tecnici periodici, sebbene i protocolli specifici per UAS varino tra gli Stati membri. Paesi con quadri operativi (come la Germania tramite JKI/DAPS, la Svizzera con ciclo triennale e la Spagna tramite REGANIP/ITEAF) impongono registrazione formale e verifiche periodiche.",
+      "fr-FR": "En vertu de la Directive 2009/128/CE (Art. 8), les matériels d’application de pesticides à usage professionnel exigent un contrôle technique périodique, bien que les protocoles UAS nationaux varient selon les États membres. Les pays dotés de cadres opérationnels (Allemagne via JKI/DAPS, Suisse avec cycle de 3 ans, Espagne via REGANIP/ITEAF) imposent enregistrement et contrôles périodiques.",
+      "nl-BE": "Volgens Richtlijn 2009/128/EG (Art. 8) moeten professioneel gebruikte spuittoestellen periodiek technisch worden gekeurd, al verschillen nationale UAS-keuringsprotocollen per lidstaat. Landen met operationele kaders (zoals Duitsland via JKI/DAPS, Zwitserland met een driejaarlijkse cyclus en Spanje via REGANIP/ITEAF) verplichten formele registratie en periodieke keuring.",
+      "pl-PL": "Zgodnie z Dyrektywą 2009/128/WE (Art. 8) sprzęt do stosowania pestycydów używany profesjonalnie wymaga okresowych badań technicznych, choć krajowe protokoły dla UAS różnią się między państwami. Kraje posiadające ramy operacyjne (np. Niemcy przez JKI/DAPS, Szwajcaria w cyklu 3-letnim i Hiszpania przez REGANIP/ITEAF) egzekwują formalną rejestrację i regularne kontrole.",
+      "el-CY": "Βάσει της Οδηγίας 2009/128/ΕΚ (Άρθρο 8), ο επαγγελματικός εξοπλισμός εφαρμογής γεωργικών φαρμάκων απαιτεί περιοδική τεχνική επιθεώρηση, αν και τα εθνικά πρωτόκολλα για UAS διαφέρουν ανά κράτος μέλος. Χώρες με επιχειρησιακά πλαίσια (όπως η Γερμανία μέσω JKI/DAPS, η Ελβετία με 3ετή κύκλο και η Ισπανία μέσω REGANIP/ITEAF) επιβάλλουν επίσημη καταχώριση και περιοδικούς ελέγχους.",
+      "cs-CZ": "Podle Směrnice 2009/128/ES (čl. 8) podléhá profesionální aplikační technika pravidelné technické kontrole, přičemž konkrétní národní protokoly pro UAS se v jednotlivých státech liší. Země s funkčními rámci (např. Německo přes JKI/DAPS, Švýcarsko s 3letým cyklem a Španělsko přes REGANIP/ITEAF) vyžadují formální registraci a pravidelné prohlídky."
+    },
+    "sourceRef": "Directive 2009/128/EC (Art. 8) · JKI Guideline 4-1.2 · FOCA SPRAY",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "faq-sora-25-transition",
+    "category": "legal",
+    "question": {
+      "en-GB": "What changes for agricultural drone operators when EASA SORA 2.5 becomes mandatory?",
+      "pt-PT": "O que muda para os operadores de drones agrícolas quando o SORA 2.5 da EASA se tornar obrigatório?",
+      "es-ES": "¿Qué cambia para los operadores de drones agrícolas cuando sea obligatorio EASA SORA 2.5?",
+      "it-IT": "Cosa cambia per gli operatori di droni agricoli quando EASA SORA 2.5 diventerà obbligatorio?",
+      "fr-FR": "Qu’est-ce qui change pour les exploitants de drones agricoles lorsque SORA 2.5 de l’EASA deviendra obligatoire ?",
+      "nl-BE": "Wat verandert er voor landbouwdrone-operatoren wanneer EASA SORA 2.5 verplicht wordt?",
+      "pl-PL": "Co zmienia się dla operatorów dronów rolniczych, gdy EASA SORA 2.5 stanie się obowiązkowe?",
+      "el-CY": "Τι αλλάζει για τους χειριστές γεωργικών drones όταν το EASA SORA 2.5 καταστεί υποχρεωτικό;",
+      "cs-CZ": "Co se mění pro provozovatele zemědělských dronů, až bude EASA SORA 2.5 povinné?"
+    },
+    "answer": {
+      "en-GB": "Under EASA Decisions ED 2025/018/R and ED 2026/010/R, SORA 2.0 ends on 31 December 2026 and SORA 2.5 applies to all new Specific Category applications from 1 January 2027. SORA 2.5 updates ground-risk buffer calculations, population density maps, and SAIL compliance verification (typically SAIL II–III for rural VLOS spraying operations).",
+      "pt-PT": "Pelas Decisões EASA ED 2025/018/R e ED 2026/010/R, o SORA 2.0 termina a 31 de dezembro de 2026 e o SORA 2.5 aplica-se a todas as novas candidaturas em Categoria Específica a partir de 1 de janeiro de 2027. O SORA 2.5 atualiza o cálculo de faixas de risco no solo, mapas de densidade populacional e verificação SAIL (tipicamente SAIL II–III em pulverização rural VLOS).",
+      "es-ES": "Según las Decisiones EASA ED 2025/018/R y ED 2026/010/R, SORA 2.0 finaliza el 31 de diciembre de 2026 y SORA 2.5 se aplica a todas las nuevas solicitudes de Categoría Específica desde el 1 de enero de 2027. SORA 2.5 actualiza el cálculo de áreas tampón de riesgo en tierra, los mapas de densidad de población y la verificación SAIL (habitualmente SAIL II–III para pulverización rural VLOS).",
+      "it-IT": "Ai sensi delle Decisioni EASA ED 2025/018/R ed ED 2026/010/R, SORA 2.0 termina il 31 dicembre 2026 e SORA 2.5 si applica a tutte le nuove domande in Categoria Specifica dal 1° gennaio 2027. SORA 2.5 aggiorna il calcolo dei buffer di rischio al suolo, le mappe di densità abitativa e la verifica SAIL (tipicamente SAIL II–III per irrorazioni rurali VLOS).",
+      "fr-FR": "Selon les Décisions EASA ED 2025/018/R et ED 2026/010/R, SORA 2.0 prend fin le 31 décembre 2026 et SORA 2.5 s’applique à toute nouvelle demande en Catégorie Spécifique dès le 1er janvier 2027. SORA 2.5 actualise le calcul des zones tampons de risque au sol, les cartes de densité de population et la vérification SAIL (souvent SAIL II–III en pulvérisation rurale VLOS).",
+      "nl-BE": "Volgens EASA-besluiten ED 2025/018/R en ED 2026/010/R eindigt SORA 2.0 op 31 december 2026 en geldt SORA 2.5 voor alle nieuwe aanvragen in de Specifieke Categorie vanaf 1 januari 2027. SORA 2.5 actualiseert grondrisicobuffers, bevolkingsdichtheidskaarten en SAIL-conformiteit (doorgaans SAIL II–III voor landelijke VLOS-bespuiting).",
+      "pl-PL": "Na mocy Decyzji EASA ED 2025/018/R i ED 2026/010/R metodologia SORA 2.0 wygasa 31 grudnia 2026 r., a SORA 2.5 obowiązuje dla wszystkich nowych wniosków w Kategorii Szczególnej od 1 stycznia 2027 r. SORA 2.5 aktualizuje obliczenia buforów ryzyka na ziemi, mapy gęstości zaludnienia i weryfikację SAIL (zazwyczaj SAIL II–III dla wiejskich oprysków VLOS).",
+      "el-CY": "Βάσει των Αποφάσεων EASA ED 2025/018/R και ED 2026/010/R, το SORA 2.0 λήγει στις 31 Δεκεμβρίου 2026 και το SORA 2.5 εφαρμόζεται σε όλες τις νέες αιτήσεις Ειδικής Κατηγορίας από την 1η Ιανουαρίου 2027. Το SORA 2.5 επικαιροποιεί τους υπολογισμούς ζωνών ασφαλείας εδάφους, τους χάρτες πληθυσμιακής πυκνότητας και την επαλήθευση SAIL (συνήθως SAIL II–III για αγροτικούς ψεκασμούς VLOS).",
+      "cs-CZ": "Podle rozhodnutí EASA ED 2025/018/R a ED 2026/010/R končí SORA 2.0 dne 31. prosince 2026 a SORA 2.5 platí pro všechny nové žádosti ve Specifické kategorii od 1. ledna 2027. SORA 2.5 aktualizuje výpočty ochranných zón pozemního rizika, mapy hustoty obyvatelstva a ověřování SAIL (typicky SAIL II–III pro venkovský postřik v režimu VLOS)."
+    },
+    "sourceRef": "EASA Decisions ED 2025/018/R & ED 2026/010/R · Reg. (EU) 2019/947",
+    "verificationStatus": "verified"
+  }
+]

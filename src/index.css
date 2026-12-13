@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme {
+  /* Official Bright RENOVATE Brand Palette (Light Mode) */
+  --color-cream-canvas: #FAF8F2;
+  --color-surface: #FFFFFF;
+  --color-surface-warm: #F5F1E6;
+  --color-surface-subtle: #F3F0E8;
+
+  --color-ink: #1A1412;
+  --color-ink-muted: #574D46;
+  --color-navy: #0B1A6D;
+  --color-espresso: #513B33;
+  --color-espresso-dark: #3B2923;
+
+  --color-brand-gold: #FFCC66;
+  --color-brand-gold-deep: #EBB548;
+  --color-brand-amber-tint: #FFF7E0;
+
+  --color-border-warm: #E5E0D5;
+  --color-border-strong: #C9C1B2;
+
+  --color-info-surface: #EEF4FA;
+  --color-info-border: #B9CDE2;
+
+  --color-positive: #15803D;
+  --color-positive-surface: #EAF7EE;
+  --color-on-positive: #14532D;
+
+  --color-warning: #B45309;
+  --color-warning-surface: #FEF5DC;
+  --color-on-warning: #78350F;
+
+  --color-alert-red: #C62828;
+  --color-alert-surface: #FDECEC;
+  --color-alert-text: #7F1D1D;
+
+  /* Compatibility tokens */
+  --color-on-surface: #1A1412;
+  --color-on-surface-variant: #574D46;
+  --color-outline: #7A7067;
+  --color-outline-variant: #E5E0D5;
+  --color-surface-container: #F5F1E6;
+  --color-surface-container-high: #EAE4D5;
+  --color-on-info-surface: #1A1412;
+  --color-accent-gold: #FFCC66;
+  --color-on-accent-gold: #1A1412;
+
+  --font-display: "Outfit", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-headline: "Outfit", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-title: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-label: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  a,
+  [role="button"],
+  [role="tab"],
+  [role="option"],
+  [role="radio"],
+  [role="checkbox"],
+  summary {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button:not(:disabled):active {
+    transform: scale(0.99);
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "id": "phytosanitary",
+    "badge": {
+      "en-GB": "Phytosanitary Framework",
+      "pt-PT": "Enquadramento Fitossanitário",
+      "es-ES": "Marco Fitosanitario",
+      "it-IT": "Quadro Fitosanitario",
+      "fr-FR": "Cadre Phytosanitaire",
+      "nl-BE": "Fytosanitair Kader",
+      "pl-PL": "Ramy Fitosanitarne",
+      "el-CY": "Φυτοπροστατευτικό Πλαίσιο",
+      "cs-CZ": "Rostlinolékařský Rámec"
+    },
+    "meta": "Dir. 2009/128/EC · Reg. (EC) 1107/2009 · Omnibus X COM(2025) 1021",
+    "title": {
+      "en-GB": "Aerial Spraying & Product Rules",
+      "pt-PT": "Pulverização Aérea & Produtos",
+      "es-ES": "Pulverización Aérea y Productos",
+      "it-IT": "Irrorazione Aerea e Prodotti",
+      "fr-FR": "Pulvérisation Aérienne et Produits",
+      "nl-BE": "Luchtbespuiting en Middelen",
+      "pl-PL": "Opryski z Powietrza i Środki",
+      "el-CY": "Αεροψεκασμός και Προϊόντα",
+      "cs-CZ": "Letecká Aplikace a Přípravky"
+    },
+    "summary": {
+      "en-GB": "Aerial spraying is prohibited by default across the EU. Legal operation requires a national derogation and a PPP explicitly authorised for aerial/UAS application.",
+      "pt-PT": "A pulverização aérea é proibida por defeito na UE. Operar legalmente exige uma derrogação nacional e um produto fitofarmacêutico expressamente autorizado para uso aéreo/UAS.",
+      "es-ES": "La pulverización aérea está prohibida por defecto en toda la UE. Operar legalmente requiere una derogación nacional y un producto fitosanitario (PPP) expresamente autorizado para uso aéreo/UAS.",
+      "it-IT": "L’irrorazione aerea è vietata per difetto in tutta l’UE. Operare legalmente richiede una deroga nazionale e un prodotto fitosanitario (PPP) espressamente autorizzato per l’impiego aereo/UAS.",
+      "fr-FR": "La pulvérisation aérienne est interdite par défaut dans l’UE. Une exploitation légale exige une dérogation nationale et un produit phytopharmaceutique (PPP) explicitement autorisé pour l’épandage aérien/UAS.",
+      "nl-BE": "Luchtbespuiting is standaard verboden in de hele EU. Legaal gebruik vereist een nationale afwijking en een gewasbeschermingsmiddel (PPP) dat uitdrukkelijk is toegelaten voor lucht-/UAS-toepassing.",
+      "pl-PL": "Opryski z powietrza są domyślnie zakazane w całej UE. Legalne działanie wymaga krajowego odstępstwa oraz środka ochrony roślin (PPP) wyraźnie dopuszczonego do oprysków agrolotniczych/UAS.",
+      "el-CY": "Ο αεροψεκασμός απαγορεύεται εξ ορισμού σε όλη την ΕΕ. Η νόμιμη λειτουργία απαιτεί εθνική παρέκκλιση και φυτοπροστατευτικό προϊόν (PPP) ρητά εγκεκριμένο για αεροψεκασμό/UAS.",
+      "cs-CZ": "Letecká aplikace je v celé EU standardně zakázána. Zákonný provoz vyžaduje národní výjimku a přípravek na ochranu rostlin (PPP) výslovně povolený pro leteckou aplikaci/UAS."
+    },
+    "keyPoints": [
+      {
+        "en-GB": "Current Law — Directive 2009/128/EC (Art. 9): Groups UAS with manned aircraft under a general ban. National derogations require no viable ground alternative (or clear health/environmental advantage), an approved application plan, prior public notice, certified operators, and drift-reduction equipment.",
+        "pt-PT": "Lei Atual — Diretiva 2009/128/CE (Art. 9.º): Equipara os UAS a aeronaves tripuladas sob proibição geral. Derrogações nacionais exigem ausência de alternativa terrestre viável (ou vantagem sanitária/ambiental manifesta), plano aprovado, aviso prévio, operador certificado e equipamento antideriva.",
+        "es-ES": "Legislación Vigente — Directiva 2009/128/CE (Art. 9): Equipara los UAS a las aeronaves tripuladas bajo una prohibición general. Las derogaciones nacionales exigen ausencia de alternativa terrestre viable (o clara ventaja sanitaria/ambiental), plan de aplicación aprobado, aviso previo público, operadores certificados y equipos de reducción de deriva.",
+        "it-IT": "Normativa Vigente — Direttiva 2009/128/CE (Art. 9): Equipara gli UAS agli aeromobili con equipaggio sotto un divieto generale. Le deroghe nazionali richiedono l’assenza di valide alternative terrestri (o un chiaro vantaggio sanitario/ambientale), un piano approvato, preavviso pubblico, operatori certificati e attrezzature antideriva.",
+        "fr-FR": "Droit en Vigueur — Directive 2009/128/CE (Art. 9) : Assimile les UAS aux aéronefs avec équipage sous une interdiction générale. Une dérogation nationale exige l’absence d’alternative terrestre viable (ou un avantage sanitaire/environnemental manifeste), un plan approuvé, une information préalable du public, des opérateurs certifiés et des équipements anti-dérive.",
+        "nl-BE": "Huidige Wetgeving — Richtlijn 2009/128/EG (Art. 9): Schaart UAS onder het algemene verbod voor bemande luchtvaartuigen. Nationale afwijkingen vereisen het ontbreken van een haalbaar grondalternatief (of een duidelijk gezondheids-/milieuvoordeel), een goedgekeurd plan, voorafgaande kennisgeving, gecertificeerde uitvoerders en driftreducerende apparatuur.",
+        "pl-PL": "Obecne Prawo — Dyrektywa 2009/128/WE (Art. 9): Zalicza UAS do statków załogowych objętych ogólnym zakazem. Odstępstwo krajowe wymaga braku wykonalnej alternatywy naziemnej (lub wyraźnej korzyści zdrowotnej/środowiskowej), zatwierdzonego planu zabiegów, uprzedniego powiadomienia, certyfikowanych operatorów i sprzętu ograniczającego znoszenie cieczy użytkowej.",
+        "el-CY": "Ισχύουσα Νομοθεσία — Οδηγία 2009/128/ΕΚ (Άρθρο 9): Εντάσσει τα UAS μαζί με τα επανδρωμένα αεροσκάφη σε γενική απαγόρευση. Οι εθνικές παρεκκλίσεις απαιτούν απουσία βιώσιμης επίγειας εναλλακτικής (ή σαφές υγειονομικό/περιβαλλοντικό πλεονέκτημα), εγκεκριμένο σχέδιο εφαρμογής, προηγούμενη δημόσια ειδοποίηση, πιστοποιημένους χειριστές και εξοπλισμό μείωσης παρασυρμού.",
+        "cs-CZ": "Platné Právo — Směrnice 2009/128/ES (čl. 9): Zařazuje UAS pod obecný zákaz společně s pilotovanými letadly. Národní výjimka vyžaduje neexistenci schůdné pozemní alternativy (nebo jasnou zdravotní/environmentální výhodu), schválený plán aplikace, předběžné veřejné oznámení, certifikované operátory a zařízení omezující úlet postřiku."
+      },
+      {
+        "en-GB": "Product Authorisation Bottleneck — Regulation (EC) No 1107/2009: Each PPP must hold explicit label approval for aerial spraying. Because EFSA exposure and drift models (EFSA Journal 2022) were calibrated for ground sprayers and manned aircraft rather than rotor downwash, almost no commercial PPPs carry a routine drone label.",
+        "pt-PT": "Bloqueio na Autorização de Produtos — Regulamento (CE) n.º 1107/2009: Cada PPP exige aprovação explícita no rótulo para pulverização aérea. Como os modelos da EFSA (EFSA Journal 2022) foram calibrados para pulverizadores terrestres e aeronaves tripuladas e não para o fluxo dos rotores (downwash), quase nenhum PPP comercial possui rótulo corrente para drone.",
+        "es-ES": "Cuello de Botella en la Autorización de Productos — Reglamento (CE) n.º 1107/2009: Cada producto fitosanitario (PPP) debe contar con aprobación explícita en su etiqueta para pulverización aérea. Dado que los modelos de exposición y deriva de la EFSA (EFSA Journal 2022) se calibraron para equipos terrestres y aeronaves tripuladas y no para el flujo descendente de rotores, casi ningún PPP comercial dispone de etiqueta ordinaria para dron.",
+        "it-IT": "Nodo dell’Autorizzazione Prodotti — Regolamento (CE) n. 1107/2009: Ogni PPP deve possedere un’approvazione esplicita in etichetta per l’irrorazione aerea. Poiché i modelli EFSA di esposizione e deriva (EFSA Journal 2022) sono stati calibrati per macchine terrestri e aeromobili con equipaggio anziché per il downwash dei rotori, quasi nessun PPP commerciale riporta un’etichetta ordinaria per droni.",
+        "fr-FR": "Verrou de l’Autorisation des Produits — Règlement (CE) n° 1107/2009 : Chaque PPP doit détenir une mention explicite d’épandage aérien sur son étiquette. Les modèles d’exposition et de dérive de l’EFSA (EFSA Journal 2022) ayant été calibrés pour les pulvérisateurs terrestres et l’aviation habitée plutôt que pour le souffle des rotors, presque aucun PPP commercial ne dispose d’une étiquette courante pour drone.",
+        "nl-BE": "Knelpunt bij Producttoelating — Verordening (EG) nr. 1107/2009: Elk PPP moet een uitdrukkelijke etiketgoedkeuring voor luchtbespuiting bezitten. Omdat de blootstellings- en driftmodellen van EFSA (EFSA Journal 2022) zijn gekalibreerd voor veldspuiten en bemande luchtvaartuigen in plaats van rotor-downwash, heeft vrijwel geen enkel commercieel PPP een regulier drone-etiket.",
+        "pl-PL": "Bariera Rejestracji Środków — Rozporządzenie (WE) nr 1107/2009: Każdy PPP musi posiadać wyraźne dopuszczenie etykietowe do oprysków z powietrza. Ponieważ modele narażenia i znoszenia EFSA (EFSA Journal 2022) kalibrowano dla opryskiwaczy naziemnych i samolotów załogowych, a nie strumienia zaśmigłowego wirników, niemal żaden handlowy PPP nie ma standardowej rejestracji dla dronów.",
+        "el-CY": "Εμπόδιο Έγκρισης Προϊόντων — Κανονισμός (ΕΚ) αριθ. 1107/2009: Κάθε PPP απαιτεί ρητή έγκριση στην ετικέτα για αεροψεκασμό. Επειδή τα μοντέλα έκθεσης και παρασυρμού της EFSA (EFSA Journal 2022) βαθμονομήθηκαν για επίγεια ψεκαστικά και επανδρωμένα αεροσκάφη αντί για καθοδικό ρεύμα στροφείων, σχεδόν κανένα εμπορικό PPP δεν φέρει συνήθη ετικέτα για drone.",
+        "cs-CZ": "Překážka v Povolování Přípravků — Nařízení (ES) č. 1107/2009: Každý PPP musí mít na etiketě výslovné schválení pro leteckou aplikaci. Jelikož modely expozice a úletu EFSA (EFSA Journal 2022) byly kalibrovány pro pozemní postřikovače a pilotovaná letadla nikoli pro proudění rotorů, téměř žádný komerční PPP nemá běžnou etiketu pro drony."
+      },
+      {
+        "en-GB": "Omnibus X Reform — COM(2025) 1021 & COM(2025) 1030 (16 Dec 2025): Proposes a new Article 9a in Directive 2009/128/EC allowing Member States to exempt specific UAS categories where human health and environmental risks are equal to or lower than ground application. Council agreed its position on 27 May 2026 and EESC issued Opinion NAT/971 on 22 July 2026; trilogue negotiations, a Commission Delegated Act (up to 30 months post-entry), and harmonised EFSA guidance remain pending.",
+        "pt-PT": "Reforma Omnibus X — COM(2025) 1021 & COM(2025) 1030 (16 dez. 2025): Propõe o novo Artigo 9.º-A na Diretiva 2009/128/CE para permitir isentar categorias específicas de UAS cujo risco para a saúde humana e o ambiente seja igual ou inferior ao da aplicação terrestre. O Conselho aprovou a orientação geral a 27 mai. 2026 e o CESE emitiu o Parecer NAT/971 a 22 jul. 2026; aguardam-se os trílogos, o Ato Delegado da Comissão (até 30 meses após entrada em vigor) e o guia harmonizado da EFSA.",
+        "es-ES": "Reforma Omnibus X — COM(2025) 1021 y COM(2025) 1030 (16 dic. 2025): Propone un nuevo Artículo 9a en la Directiva 2009/128/CE para permitir a los Estados miembros eximir categorías específicas de UAS cuyos riesgos sanitarios y ambientales sean iguales o inferiores a la aplicación terrestre. El Consejo acordó su posición el 27 may. 2026 y el CESE emitió el Dictamen NAT/971 el 22 jul. 2026; siguen pendientes los trílogos, el Acto Delegado de la Comisión (hasta 30 meses tras la entrada en vigor) y la guía armonizada de la EFSA.",
+        "it-IT": "Riforma Omnibus X — COM(2025) 1021 e COM(2025) 1030 (16 dic. 2025): Propone un nuovo Articolo 9a nella Direttiva 2009/128/CE che consente agli Stati membri di esentare specifiche categorie di UAS con rischi per salute umana e ambiente pari o inferiori all’applicazione terrestre. Il Consiglio ha concordato la propria posizione il 27 mag. 2026 e il CESE ha emesso il Parere NAT/971 il 22 lug. 2026; restano pendenti i triloghi, l’Atto Delegato della Commissione (entro 30 mesi dall’entrata in vigore) e le linee guida armonizzate EFSA.",
+        "fr-FR": "Réforme Omnibus X — COM(2025) 1021 & COM(2025) 1030 (16 déc. 2025) : Propose un nouvel Article 9a dans la Directive 2009/128/CE permettant aux États membres d’exempter certaines catégories d’UAS dont les risques sanitaires et environnementaux sont égaux ou inférieurs à l’application au sol. Le Conseil a adopté sa position le 27 mai 2026 et le CESE a rendu l’Avis NAT/971 le 22 juil. 2026 ; les trilogues, l’Acte Délégué de la Commission (jusqu’à 30 mois après entrée en vigueur) et le guide harmonisé EFSA restent en cours.",
+        "nl-BE": "Omnibus X-Hervorming — COM(2025) 1021 & COM(2025) 1030 (16 dec. 2025): Stelt een nieuw Artikel 9a in Richtlijn 2009/128/EG voor waardoor lidstaten specifieke UAS-categorieën kunnen vrijstellen wanneer risico’s voor gezondheid en milieu gelijk zijn aan of lager liggen dan bij grondtoepassing. De Raad bepaalde zijn standpunt op 27 mei 2026 en het EESC bracht Advies NAT/971 uit op 22 jul. 2026; trilogen, een Gedelegeerde Handeling van de Commissie (tot 30 maanden na inwerkingtreding) en geharmoniseerde EFSA-richtsnoeren volgen nog.",
+        "pl-PL": "Reforma Omnibus X — COM(2025) 1021 i COM(2025) 1030 (16 gru. 2025): Proponuje nowy Artykuł 9a w Dyrektywie 2009/128/WE pozwalający państwom członkowskim na wyłączenie wybranych kategorii UAS, gdy zagrożenia dla zdrowia i środowiska są równe lub niższe niż przy oprysku naziemnym. Rada przyjęła stanowisko 27 maja 2026 r., a EKES wydał Opinię NAT/971 22 lip. 2026 r.; oczekuje się na trilogi, Akt Delegowany Komisji (do 30 miesięcy od wejścia w życie) i zharmonizowane wytyczne EFSA.",
+        "el-CY": "Μεταρρύθμιση Omnibus X — COM(2025) 1021 & COM(2025) 1030 (16 Δεκ. 2025): Προτείνει νέο Άρθρο 9α στην Οδηγία 2009/128/ΕΚ επιτρέποντας στα κράτη μέλη να εξαιρούν ειδικές κατηγορίες UAS με κινδύνους για την υγεία και το περιβάλλον ίσους ή χαμηλότερους από την επίγεια εφαρμογή. Το Συμβούλιο συμφώνησε τη θέση του στις 27 Μαΐου 2026 και η ΕΟΚΕ εξέδωσε τη Γνώμη NAT/971 στις 22 Ιουλ. 2026· εκκρεμούν οι τριμερείς διαπραγματεύσεις, η Κατ’ Εξουσιοδότηση Πράξη της Επιτροπής (έως 30 μήνες μετά την έναρξη ισχύος) και οι εναρμονισμένες κατευθυντήριες γραμμές της EFSA.",
+        "cs-CZ": "Reforma Omnibus X — COM(2025) 1021 & COM(2025) 1030 (16. pro. 2025): Navrhuje nový článek 9a ve Směrnici 2009/128/ES umožňující členským státům vyjmout určité kategorie UAS s riziky pro zdraví a životní prostředí rovnými nebo nižšími než u pozemní aplikace. Rada schválila svůj postoj 27. května 2026 a EHSV vydal stanovisko NAT/971 dne 22. července 2026; nadále se čeká na trialogy, akt v přenesené pravomoci Komise (do 30 měsíců od vstupu v platnost) a harmonizované pokyny EFSA."
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en-GB": "Dir. 2009/128/EC",
+          "pt-PT": "Dir. 2009/128/CE",
+          "es-ES": "Dir. 2009/128/CE",
+          "it-IT": "Dir. 2009/128/CE",
+          "fr-FR": "Dir. 2009/128/CE",
+          "nl-BE": "Richtl. 2009/128/EG",
+          "pl-PL": "Dyr. 2009/128/WE",
+          "el-CY": "Οδ. 2009/128/ΕΚ",
+          "cs-CZ": "Směr. 2009/128/ES"
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009L0128"
+      },
+      {
+        "label": {
+          "en-GB": "Reg. 1107/2009",
+          "pt-PT": "Reg. 1107/2009",
+          "es-ES": "Regl. 1107/2009",
+          "it-IT": "Reg. 1107/2009",
+          "fr-FR": "Règl. 1107/2009",
+          "nl-BE": "Verord. 1107/2009",
+          "pl-PL": "Rozp. 1107/2009",
+          "el-CY": "Καν. 1107/2009",
+          "cs-CZ": "Nař. 1107/2009"
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009R1107"
+      },
+      {
+        "label": {
+          "en-GB": "Omnibus X (2025)",
+          "pt-PT": "Omnibus X (2025)",
+          "es-ES": "Omnibus X (2025)",
+          "it-IT": "Omnibus X (2025)",
+          "fr-FR": "Omnibus X (2025)",
+          "nl-BE": "Omnibus X (2025)",
+          "pl-PL": "Omnibus X (2025)",
+          "el-CY": "Omnibus X (2025)",
+          "cs-CZ": "Omnibus X (2025)"
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC1021"
+      },
+      {
+        "label": {
+          "en-GB": "EFSA Guide (2022)",
+          "pt-PT": "Guia EFSA (2022)",
+          "es-ES": "Guía EFSA (2022)",
+          "it-IT": "Guida EFSA (2022)",
+          "fr-FR": "Guide EFSA (2022)",
+          "nl-BE": "EFSA-gids (2022)",
+          "pl-PL": "Wytyczne EFSA (2022)",
+          "el-CY": "Οδηγός EFSA (2022)",
+          "cs-CZ": "Příručka EFSA (2022)"
+        },
+        "url": "https://www.efsa.europa.eu/en/efsajournal/pub/7032"
+      }
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "aviation",
+    "badge": {
+      "en-GB": "Aviation Framework",
+      "pt-PT": "Enquadramento Aeronáutico",
+      "es-ES": "Marco Aeronáutico",
+      "it-IT": "Quadro Aeronautico",
+      "fr-FR": "Cadre Aéronautique",
+      "nl-BE": "Luchtvaartkader",
+      "pl-PL": "Ramy Lotnicze",
+      "el-CY": "Αεροπορικό Πλαίσιο",
+      "cs-CZ": "Letecký Rámec"
+    },
+    "meta": "Reg. (EU) 2019/947 · Reg. (EU) 2019/945 · EASA SORA 2.5",
+    "title": {
+      "en-GB": "Drone Flight & Airspace Rules",
+      "pt-PT": "Voo de Drones & Espaço Aéreo",
+      "es-ES": "Vuelo de Drones y Espacio Aéreo",
+      "it-IT": "Volo Droni e Spazio Aereo",
+      "fr-FR": "Vol de Drones et Espace Aérien",
+      "nl-BE": "Dronevluchten en Luchtruim",
+      "pl-PL": "Loty Dronów i Przestrzeń Powietrzna",
+      "el-CY": "Πτήση Drones και Εναέριος Χώρος",
+      "cs-CZ": "Let Dronů a Vzdušný Prostor"
+    },
+    "summary": {
+      "en-GB": "Agricultural spraying UAS exceed Open Category rules (MTOM > 25 kg and dropping of substances) and require Specific Category authorisation from the National Aviation Authority.",
+      "pt-PT": "Os UAS de pulverização agrícola ultrapassam os limites da Categoria Aberta (MTOM > 25 kg e largada de substâncias) e exigem autorização em Categoria Específica pela Autoridade Nacional de Aviação Civil.",
+      "es-ES": "Los UAS de pulverización agrícola superan los límites de la Categoría Abierta (MTOM > 25 kg y suelta de sustancias) y requieren autorización en Categoría Específica de la Autoridad Aeronáutica Nacional.",
+      "it-IT": "Gli UAS per irrorazione agricola superano i limiti della Categoria Aperta (MTOM > 25 kg e rilascio di sostanze) e richiedono un’autorizzazione in Categoria Specifica dell’Autorità Aeronautica Nazionale.",
+      "fr-FR": "Les UAS de pulvérisation agricole dépassent les règles de la Catégorie Ouverte (MTOM > 25 kg et largage de substances) et requièrent une autorisation en Catégorie Spécifique de l’Autorité Nationale de l’Aviation.",
+      "nl-BE": "Landbouwsproeidrones overschrijden de grenzen van de Open Categorie (MTOM > 25 kg en het sproeien van stoffen) en vereisen een vergunning in de Specifieke Categorie van de nationale luchtvaartautoriteit.",
+      "pl-PL": "Rolnicze UAS do oprysków przekraczają limity Kategorii Otwartej (MTOM > 25 kg i zrzut substancji) i wymagają zezwolenia w Kategorii Szczególnej od Krajowego Urzędu Lotnictwa Cywilnego.",
+      "el-CY": "Τα γεωργικά UAS ψεκασμού υπερβαίνουν τους κανόνες της Ανοικτής Κατηγορίας (MTOM > 25 kg και ρίψη ουσιών) και απαιτούν άδεια στην Ειδική Κατηγορία από την Εθνική Αρχή Πολιτικής Αεροπορίας.",
+      "cs-CZ": "Zemědělské postřikové UAS překračují pravidla Otevřené kategorie (MTOM > 25 kg a shoz látek) a vyžadují oprávnění ve Specifické kategorii od vnitrostátního leteckého úřadu."
+    },
+    "keyPoints": [
+      {
+        "en-GB": "Mandatory Specific Category (Reg. (EU) 2019/947): Because loaded spraying drones exceed 25 kg MTOM and disperse chemical substances (Art. 4), operations cannot use Open Category or European Standard Scenarios (STS-01/STS-02). Operators must hold a Specific Category Operational Authorisation or a Light UAS Operator Certificate (LUC).",
+        "pt-PT": "Categoria Específica Obrigatória (Reg. (UE) 2019/947): Como os drones de pulverização carregados excedem 25 kg MTOM e largam substâncias (Art. 4.º), estão excluídos da Categoria Aberta e dos Cenários-Padrão Europeus (STS-01/STS-02). O operador deve deter Autorização Operacional em Categoria Específica ou certificado LUC.",
+        "es-ES": "Categoría Específica Obligatoria (Reg. (UE) 2019/947): Al superar los 25 kg de MTOM en carga y dispersar sustancias químicas (Art. 4), quedan excluidos de la Categoría Abierta y de los Escenarios Estándar Europeos (STS-01/STS-02). Los operadores deben contar con Autorización Operacional en Categoría Específica o certificado LUC.",
+        "it-IT": "Categoria Specifica Obbligatoria (Reg. (UE) 2019/947): Poiché i droni irroratori a pieno carico superano 25 kg MTOM e rilasciano sostanze (Art. 4), non possono operare in Categoria Aperta né negli Scenari Standard Europei (STS-01/STS-02). L’operatore deve possedere un’Autorizzazione Operativa in Categoria Specifica o un certificato LUC.",
+        "fr-FR": "Catégorie Spécifique Obligatoire (Règl. (UE) 2019/947) : Comme les drones de pulvérisation chargés dépassent 25 kg MTOM et dispersent des substances (Art. 4), ils ne relèvent ni de la Catégorie Ouverte ni des Scénarios Standard Européens (STS-01/STS-02). L’exploitant doit détenir une Autorisation d’Exploitation en Catégorie Spécifique ou un certificat LUC.",
+        "nl-BE": "Verplichte Specifieke Categorie (Verord. (EU) 2019/947): Omdat beladen sproeidrones zwaarder zijn dan 25 kg MTOM en stoffen verspreiden (Art. 4), zijn de Open Categorie en Europese Standaardscenario’s (STS-01/STS-02) uitgesloten. Operatoren moeten beschikken over een Operationele Vergunning in de Specifieke Categorie of een LUC-certificaat.",
+        "pl-PL": "Obowiązkowa Kategoria Szczególna (Rozp. (UE) 2019/947): Ponieważ załadowane drony opryskowe przekraczają 25 kg MTOM i rozpylają substancje (Art. 4), nie mogą korzystać z Kategorii Otwartej ani Europejskich Scenariuszy Standardowych (STS-01/STS-02). Operator musi posiadać Zezwolenie na Operację w Kategorii Szczególnej lub certyfikat LUC.",
+        "el-CY": "Υποχρεωτική Ειδική Κατηγορία (Καν. (ΕΕ) 2019/947): Επειδή τα έμφορτα drones ψεκασμού υπερβαίνουν τα 25 kg MTOM και διασπείρουν χημικές ουσίες (Άρθρο 4), αποκλείονται από την Ανοικτή Κατηγορία και τα Ευρωπαϊκά Τυποποιημένα Σενάρια (STS-01/STS-02). Οι φορείς πρέπει να διαθέτουν Επιχειρησιακή Άδεια Ειδικής Κατηγορίας ή πιστοποιητικό LUC.",
+        "cs-CZ": "Povinná Specifická Kategorie (Nař. (EU) 2019/947): Protože naložené postřikové drony přesahují 25 kg MTOM a rozptylují chemické látky (čl. 4), nemohou využít Otevřenou kategorii ani evropské standardní scénáře (STS-01/STS-02). Provozovatel musí mít oprávnění ve Specifické kategorii nebo osvědčení LUC."
+      },
+      {
+        "en-GB": "SORA 2.5 Transition (Decisions ED 2025/018/R & ED 2026/010/R): National standard scenarios expired on 1 Jan 2026, and SORA 2.0 ends on 31 Dec 2026. From 1 Jan 2027, SORA 2.5 is mandatory for new applications, determining SAIL levels (typically SAIL II–III for rural VLOS operations) and design verification requirements.",
+        "pt-PT": "Transição para SORA 2.5 (Decisões ED 2025/018/R & ED 2026/010/R): Os cenários-padrão nacionais caducaram a 1 jan. 2026 e o SORA 2.0 termina a 31 dez. 2026. A partir de 1 jan. 2027, o SORA 2.5 é obrigatório para novas candidaturas, definindo o nível SAIL (tipicamente SAIL II–III em operações rurais VLOS) e requisitos de verificação técnica.",
+        "es-ES": "Transición a SORA 2.5 (Decisiones ED 2025/018/R y ED 2026/010/R): Los escenarios estándar nacionales expiraron el 1 ene. 2026 y SORA 2.0 finaliza el 31 dic. 2026. Desde el 1 ene. 2027, SORA 2.5 es obligatorio para nuevas solicitudes, determinando el nivel SAIL (habitualmente SAIL II–III en operaciones rurales VLOS) y los requisitos de verificación de diseño.",
+        "it-IT": "Transizione a SORA 2.5 (Decisioni ED 2025/018/R e ED 2026/010/R): Gli scenari standard nazionali sono scaduti il 1° gen. 2026 e SORA 2.0 termina il 31 dic. 2026. Dal 1° gen. 2027 SORA 2.5 è obbligatorio per le nuove domande, determinando i livelli SAIL (tipicamente SAIL II–III per operazioni rurali VLOS) e i requisiti di verifica tecnica.",
+        "fr-FR": "Transition vers SORA 2.5 (Décisions ED 2025/018/R & ED 2026/010/R) : Les scénarios standard nationaux ont expiré le 1er janv. 2026 et SORA 2.0 prend fin le 31 déc. 2026. À compter du 1er janv. 2027, SORA 2.5 est obligatoire pour les nouvelles demandes, déterminant le niveau SAIL (généralement SAIL II–III en VLOS rural) et les exigences de vérification technique.",
+        "nl-BE": "Overgang naar SORA 2.5 (Besluiten ED 2025/018/R & ED 2026/010/R): Nationale standaardscenario’s verliepen op 1 jan. 2026 en SORA 2.0 eindigt op 31 dec. 2026. Vanaf 1 jan. 2027 is SORA 2.5 verplicht voor nieuwe aanvragen, waarbij SAIL-niveaus (doorgaans SAIL II–III voor landelijke VLOS-vluchten) en ontwerpverificatie worden vastgelegd.",
+        "pl-PL": "Przejście na SORA 2.5 (Decyzje ED 2025/018/R i ED 2026/010/R): Krajowe scenariusze standardowe wygasły 1 sty. 2026 r., a SORA 2.0 kończy się 31 gru. 2026 r. Od 1 sty. 2027 r. SORA 2.5 jest obowiązkowe dla nowych wniosków, określając poziomy SAIL (zazwyczaj SAIL II–III dla operacji VLOS na terenach wiejskich) i wymogi weryfikacji konstrukcji.",
+        "el-CY": "Μετάβαση σε SORA 2.5 (Αποφάσεις ED 2025/018/R & ED 2026/010/R): Τα εθνικά τυποποιημένα σενάρια έληξαν την 1η Ιαν. 2026 και το SORA 2.0 λήγει στις 31 Δεκ. 2026. Από την 1η Ιαν. 2027, το SORA 2.5 είναι υποχρεωτικό για νέες αιτήσεις, καθορίζοντας τα επίπεδα SAIL (συνήθως SAIL II–III για αγροτικές πτήσεις VLOS) και τις απαιτήσεις επαλήθευσης σχεδιασμού.",
+        "cs-CZ": "Přechod na SORA 2.5 (Rozhodnutí ED 2025/018/R & ED 2026/010/R): Národní standardní scénáře skončily 1. led. 2026 a SORA 2.0 končí 31. pro. 2026. Od 1. led. 2027 je SORA 2.5 povinné pro nové žádosti a určuje úrovně SAIL (obvykle SAIL II–III pro venkovské lety VLOS) i požadavky na ověření konstrukce."
+      },
+      {
+        "en-GB": "Pilot Qualification, Insurance & Geo-Zones: Remote pilots must hold Specific Category competency certification (aligned with ISO 23665), commercial aviation liability insurance covering substance dispersion, and comply with UAS geographical zones published under EUROCAE ED-318.",
+        "pt-PT": "Qualificação de Piloto, Seguro & Zonas Geográficas: Os pilotos remotos necessitam de certificação de competência em Categoria Específica (alinhada com a ISO 23665), seguro de responsabilidade civil aeronáutica para dispersão de substâncias e cumprimento das zonas geográficas UAS publicadas segundo a norma EUROCAE ED-318.",
+        "es-ES": "Cualificación del Piloto, Seguro y Zonas Geográficas UAS: Los pilotos remotos deben poseer certificación de competencia en Categoría Específica (alineada con ISO 23665), seguro comercial de responsabilidad aeronáutica que cubra la dispersión de sustancias y cumplir las zonas geográficas UAS publicadas bajo EUROCAE ED-318.",
+        "it-IT": "Qualifica del Pilota, Assicurazione e Zone Geografiche UAS: I piloti remoti devono possedere la certificazione di competenza in Categoria Specifica (allineata a ISO 23665), un’assicurazione aeronautica per la dispersione di sostanze e rispettare le zone geografiche UAS pubblicate secondo EUROCAE ED-318.",
+        "fr-FR": "Qualification du Télépilote, Assurance & Zones Géographiques UAS : Les télépilotes doivent détenir une certification de compétence en Catégorie Spécifique (alignée sur ISO 23665), une assurance responsabilité civile aérienne couvrant l’épandage de substances et respecter les zones géographiques UAS publiées selon EUROCAE ED-318.",
+        "nl-BE": "Pilootkwalificatie, Verzekering & Geografische Zones: Piloten op afstand moeten een bekwaamheidsattest voor de Specifieke Categorie bezitten (afgestemd op ISO 23665), een commerciële luchtvaartaansprakelijkheidsverzekering voor het verspreiden van stoffen hebben en de UAS-geografische zones onder EUROCAE ED-318 naleven.",
+        "pl-PL": "Kwalifikacje Pilota, Ubezpieczenie i Strefy Geograficzne UAS: Piloci zdalni muszą posiadać certyfikat kompetencji w Kategorii Szczególnej (zgodny z ISO 23665), komercyjne ubezpieczenie OC lotnicze obejmujące rozpylanie substancji oraz przestrzegać stref geograficznych UAS publikowanych zgodnie z EUROCAE ED-318.",
+        "el-CY": "Προσόντα Χειριστή, Ασφάλιση & Γεωγραφικές Ζώνες UAS: Οι χειριστές πρέπει να διαθέτουν πιστοποίηση ικανότητας Ειδικής Κατηγορίας (ευθυγραμμισμένη με ISO 23665), εμπορική ασφάλιση αεροπορικής ευθύνης για διασπορά ουσιών και να συμμορφώνονται με τις γεωγραφικές ζώνες UAS βάσει EUROCAE ED-318.",
+        "cs-CZ": "Kvalifikace Pilota, Pojištění a Zeměpisné Zóny UAS: Dálkově řídící piloti musí mít osvědčení způsobilosti ve Specifické kategorii (v souladu s ISO 23665), komerční pojištění odpovědnosti z provozu letadla zahrnující rozptyl látek a dodržovat zeměpisné zóny UAS podle EUROCAE ED-318."
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en-GB": "Reg. 2019/947",
+          "pt-PT": "Reg. 2019/947",
+          "es-ES": "Regl. 2019/947",
+          "it-IT": "Reg. 2019/947",
+          "fr-FR": "Règl. 2019/947",
+          "nl-BE": "Verord. 2019/947",
+          "pl-PL": "Rozp. 2019/947",
+          "el-CY": "Καν. 2019/947",
+          "cs-CZ": "Nař. 2019/947"
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0947"
+      },
+      {
+        "label": {
+          "en-GB": "EASA UAS Rules",
+          "pt-PT": "Regras UAS EASA",
+          "es-ES": "Normas UAS EASA",
+          "it-IT": "Regole UAS EASA",
+          "fr-FR": "Règles UAS EASA",
+          "nl-BE": "EASA UAS-regels",
+          "pl-PL": "Przepisy UAS EASA",
+          "el-CY": "Κανόνες UAS EASA",
+          "cs-CZ": "Pravidla UAS EASA"
+        },
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-unmanned-aircraft-systems"
+      }
+    ],
+    "verificationStatus": "verified"
+  }
+]
