@@ -189,6 +189,11 @@ export function VideosChecklistView({ selectedLang }: VideosChecklistViewProps) 
                 selectedLang === 'pt-PT' ? evt.websiteUrlPt : evt.websiteUrlEn;
               const reportUrl =
                 selectedLang === 'pt-PT' ? evt.reportUrlPt : evt.reportUrlEn;
+              const resolvedReportUrl = reportUrl
+                ? /^https?:\/\//i.test(reportUrl)
+                  ? reportUrl
+                  : `${import.meta.env.BASE_URL}${reportUrl.replace(/^\//, '')}`
+                : '';
               const highlightItems = evt.reportHighlights.map((item) =>
                 resolveText(item, selectedLang)
               );
@@ -278,9 +283,9 @@ export function VideosChecklistView({ selectedLang }: VideosChecklistViewProps) 
                       </a>
                     )}
 
-                    {reportUrl && (
+                    {resolvedReportUrl && (
                       <a
-                        href={reportUrl}
+                        href={resolvedReportUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="col-span-2 min-h-[40px] py-2 px-2.5 rounded-lg bg-surface border border-border-warm hover:border-navy text-navy font-label text-xs font-medium leading-tight inline-flex items-center justify-center gap-1.5 text-center transition-colors"
@@ -525,7 +530,9 @@ export function VideosChecklistView({ selectedLang }: VideosChecklistViewProps) 
       {/* Section 4: Compact Clickable 2-Column Glossary */}
       {subTab === 'glossary' && (
         <section className="flex flex-col gap-2.5" aria-label={copy.tabGlossary}>
-          <p className="font-body text-xs text-ink-muted">{copy.glossaryLead}</p>
+          <p className="font-body text-xs text-ink-muted">
+            {copy.glossaryLead} <span className="font-label text-[11px] font-semibold text-navy">(ISO 5681)</span>
+          </p>
           <div className="grid grid-cols-2 gap-2">
             {GLOSSARY_TERMS.map((term) => {
               const title = resolveText(term.title, selectedLang);

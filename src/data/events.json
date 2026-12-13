@@ -48,8 +48,8 @@
     "websiteUrlEn": "https://eurotech.daterra.com.pt/",
     "websiteUrlPt": "https://eurotech.daterra.com.pt/pt/euro-tech-day_pt/",
     "videoUrl": "https://youtu.be/-aMWA9AC8z4",
-    "reportUrlEn": "",
-    "reportUrlPt": "",
+    "reportUrlEn": "docs/report-eurotechday_en.pdf",
+    "reportUrlPt": "docs/resumo-eurotechday_pt.pdf",
     "reportHighlights": [
       {
         "en-GB": "Operator Safety Gains: International trials presented by INRAE (Pulvédrone) and UNITO (3E-UAVspray) confirmed up to 61–200× lower operator exposure on steep slopes (>30%) compared with manual or tracked ground spraying.",
