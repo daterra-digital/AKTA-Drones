@@ -36,17 +36,23 @@ export function Header({
   return (
     <header className="sticky top-0 z-30 bg-brand-gold border-b border-brand-gold-deep/60">
       <div className="max-w-md mx-auto px-4 h-14 flex items-center justify-between gap-3">
-        {/* Official Unmodified RENOVATE Lockup (Returns to Screen 0) */}
+        {/* Official Unmodified RENOVATE Horizontal Lockup (Returns to Screen 0) */}
         <button
           type="button"
           onClick={() => onSelectScreen('welcome')}
-          className="flex items-center whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-espresso rounded-lg py-1"
+          className="flex items-center gap-2.5 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-espresso rounded-lg py-1"
           aria-label={copy.brandHomeAria}
         >
           <img
-            src={`${import.meta.env.BASE_URL}assets/renovate-logo.png`}
+            src={`${import.meta.env.BASE_URL}assets/renovate-icon.png`}
+            alt=""
+            aria-hidden="true"
+            className="h-7 sm:h-8 w-auto object-contain shrink-0"
+          />
+          <img
+            src={`${import.meta.env.BASE_URL}assets/renovate-text.png`}
             alt="RENOVATE"
-            className="h-7 sm:h-8 w-auto object-contain"
+            className="h-3.5 sm:h-4 w-auto object-contain shrink-0"
           />
         </button>
 
