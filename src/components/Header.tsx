@@ -18,7 +18,6 @@ export function Header({
   onSelectLang,
 }: HeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [logoError, setLogoError] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
   const copy = UI_COPY[selectedLang];
   const currentLangObj =
@@ -37,41 +36,18 @@ export function Header({
   return (
     <header className="sticky top-0 z-30 bg-brand-gold border-b border-brand-gold-deep/60">
       <div className="max-w-md mx-auto px-4 h-14 flex items-center justify-between gap-3">
-        {/* Official RENOVATE Black Icon + Thin Geometric Wordmark (Returns to Screen 0) */}
+        {/* Official Unmodified RENOVATE Lockup (Returns to Screen 0) */}
         <button
           type="button"
           onClick={() => onSelectScreen('welcome')}
-          className="flex items-center gap-2.5 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-espresso rounded-lg py-1"
+          className="flex items-center whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-espresso rounded-lg py-1"
           aria-label={copy.brandHomeAria}
         >
-          <span className="w-8 h-8 flex items-center justify-center shrink-0">
-            {!logoError ? (
-              <img
-                src="/assets/aistudio/RENOVATE_ICON_BLACK_161a61ca.png"
-                alt={copy.brandMarkAlt}
-                referrerPolicy="no-referrer"
-                onError={() => setLogoError(true)}
-                className="w-full h-full object-contain"
-              />
-            ) : (
-              <svg
-                viewBox="0 0 32 32"
-                className="w-full h-full text-ink"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.5"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M4 11h18l5 6-7 9-5-12" />
-                <circle cx="10" cy="21" r="5" />
-              </svg>
-            )}
-          </span>
-          <span className="font-display font-light text-lg tracking-[0.22em] text-ink uppercase whitespace-nowrap shrink-0">
-            RENOVATE
-          </span>
+          <img
+            src={`${import.meta.env.BASE_URL}assets/renovate-logo.png`}
+            alt="RENOVATE"
+            className="h-7 sm:h-8 w-auto object-contain"
+          />
         </button>
 
         {/* Custom Light Language Switcher Dropdown */}
