@@ -74,26 +74,26 @@
     "entityRole": "standard_body",
     "entityName": "ISO/TC 23/SC 6/WG 25 (International Organization for Standardization)",
     "title": {
-      "en-GB": "Environmental Requirements & Field Test Methods for Unmanned Aerial Spraying Systems",
-      "pt-PT": "Requisitos Ambientais & Métodos de Ensaio em Campo para Sistemas de Pulverização UAS",
-      "es-ES": "Requisitos Ambientales y Métodos de Ensayo en Campo para Sistemas de Pulverización Aérea No Tripulados",
-      "it-IT": "Requisiti Ambientali e Metodi di Prova in Campo per Sistemi Aerei a Pilotaggio Remoto per Irrorazione",
-      "fr-FR": "Exigences Environnementales et Méthodes d'Essai au Champ pour les Systèmes Aériens sans Pilote de Pulvérisation",
-      "nl-BE": "Milieu-eisen & Veldtestmethoden voor Onbemande Luchtspuitsystemen",
-      "pl-PL": "Wymagania Środowiskowe i Metody Badań Polowych dla Bezzałogowych Powietrznych Systemów Opryskiwania",
-      "el-CY": "Περιβαλλοντικές Απαιτήσεις & Μέθοδοι Δοκιμών Πεδίου για Μη Επανδρωμένα Εναέρια Συστήματα Ψεκασμού",
-      "cs-CZ": "Environmentální požadavky a metody polních zkoušek bezpilotních leteckých postřikových systémů"
+      "en-GB": "Unmanned Aerial Spraying Systems — Part 1: Environmental Requirements (2023) & Part 2: Test Methods to Assess Horizontal Transverse Spray Distribution (2025)",
+      "pt-PT": "Sistemas de Pulverização Aérea Não Tripulados — Parte 1: Requisitos Ambientais (2023) e Parte 2: Métodos de Ensaio para Avaliar a Distribuição Transversal Horizontal da Pulverização (2025)",
+      "es-ES": "Sistemas de Pulverización Aérea No Tripulados — Parte 1: Requisitos Ambientales (2023) y Parte 2: Métodos de Ensayo para Evaluar la Distribución Transversal Horizontal de la Pulverización (2025)",
+      "it-IT": "Sistemi Aerei a Pilotaggio Remoto per Irrorazione — Parte 1: Requisiti Ambientali (2023) e Parte 2: Metodi di Prova per Valutare la Distribuzione Trasversale Orizzontale dello Spray (2025)",
+      "fr-FR": "Systèmes Aériens sans Pilote de Pulvérisation — Partie 1 : Exigences Environnementales (2023) et Partie 2 : Méthodes d'Essai pour Évaluer la Répartition Transversale Horizontale de la Pulvérisation (2025)",
+      "nl-BE": "Onbemande Luchtspuitsystemen — Deel 1: Milieu-eisen (2023) en Deel 2: Testmethoden voor de Beoordeling van de Horizontale Dwarse Spuitverdeling (2025)",
+      "pl-PL": "Bezzałogowe Powietrzne Systemy Opryskiwania — Część 1: Wymagania Środowiskowe (2023) i Część 2: Metody Badań Oceny Poziomego Poprzecznego Rozkładu Oprysku (2025)",
+      "el-CY": "Μη Επανδρωμένα Εναέρια Συστήματα Ψεκασμού — Μέρος 1: Περιβαλλοντικές Απαιτήσεις (2023) & Μέρος 2: Μέθοδοι Δοκιμών για την Αξιολόγηση της Οριζόντιας Εγκάρσιας Κατανομής Ψεκασμού (2025)",
+      "cs-CZ": "Bezpilotní letecké postřikové systémy — Část 1: Environmentální požadavky (2023) a Část 2: Zkušební metody pro hodnocení horizontální příčné distribuce postřiku (2025)"
     },
     "focus": {
-      "en-GB": "Standardised Spray Drift & Swath Deposition Measurement Protocols",
-      "pt-PT": "Protocolos Normalizados de Medição de Deriva & Uniformidade de Deposição",
-      "es-ES": "Protocolos Normalizados de Medición de Deriva y Uniformidad de Deposición en Franja",
-      "it-IT": "Protocolli Standardizzati per la Misurazione della Deriva e dell'Uniformità di Deposizione",
-      "fr-FR": "Protocoles Normalisés de Mesure de la Dérive et de l'Uniformité de Dépôt sur la Largeur de Travail",
-      "nl-BE": "Gestandaardiseerde Meetprotocollen voor Spuitdrift & Werkbreedte-afzetting",
-      "pl-PL": "Znormalizowane Protokoły Pomiaru Znoszenia i Równomierności Naniesienia w Pasie Roboczym",
-      "el-CY": "Τυποποιημένα Πρωτόκολλα Μέτρησης Διασποράς & Ομοιομορφίας Απόθεσης Ζώνης",
-      "cs-CZ": "Standardizované protokoly měření úletu postřiku a rovnoměrnosti depozice v záběru"
+      "en-GB": "UASS Environmental Requirements & Horizontal Transverse Spray Distribution",
+      "pt-PT": "Requisitos Ambientais de UASS e Distribuição Transversal Horizontal da Pulverização",
+      "es-ES": "Requisitos Ambientales de UASS y Distribución Transversal Horizontal de la Pulverización",
+      "it-IT": "Requisiti Ambientali UASS e Distribuzione Trasversale Orizzontale dello Spray",
+      "fr-FR": "Exigences Environnementales UASS et Répartition Transversale Horizontale de la Pulvérisation",
+      "nl-BE": "Milieu-eisen voor UASS en Horizontale Dwarse Spuitverdeling",
+      "pl-PL": "Wymagania Środowiskowe UASS i Poziomy Poprzeczny Rozkład Oprysku",
+      "el-CY": "Περιβαλλοντικές Απαιτήσεις UASS & Οριζόντια Εγκάρσια Κατανομή Ψεκασμού",
+      "cs-CZ": "Environmentální požadavky UASS a horizontální příčná distribuce postřiku"
     },
     "crops": {
       "en-GB": "All Crops (Equipment & Field Testing Standard)",
@@ -108,26 +108,26 @@
     },
     "publishedFindings": [
       {
-        "en-GB": "Objective: Establishes internationally harmonised environmental design requirements and field test protocols specifically engineered for Unmanned Aerial Spraying Systems (UASS) to support regulatory evaluation and equipment approval.",
-        "pt-PT": "Objetivo: Estabelece requisitos ambientais de conceção e protocolos de ensaio em campo harmonizados internacionalmente para Sistemas de Pulverização Aérea Não Tripulados (UASS), apoiando a avaliação regulamentar e a homologação.",
-        "es-ES": "Objetivo: Establece requisitos ambientales de diseño y protocolos de ensayo en campo armonizados internacionalmente para los Sistemas de Pulverización Aérea No Tripulados (UASS) con el fin de respaldar la evaluación reglamentaria y la homologación de equipos.",
-        "it-IT": "Obiettivo: Stabilisce requisiti ambientali di progettazione e protocolli di prova in campo armonizzati a livello internazionale, specificamente concepiti per i Sistemi Aerei a Pilotaggio Remoto per Irrorazione (UASS) a supporto della valutazione normativa e dell'omologazione.",
-        "fr-FR": "Objectif : Établit des exigences environnementales de conception et des protocoles d'essai au champ harmonisés au niveau international, spécifiquement conçus pour les systèmes aériens sans pilote de pulvérisation (UASS) afin d'appuyer l'évaluation réglementaire et l'homologation des équipements.",
-        "nl-BE": "Doelstelling: Stelt internationaal geharmoniseerde milieuontwerpeisen en veldtestprotocollen vast die specifiek zijn ontwikkeld voor onbemande luchtspuitsystemen (UASS) ter ondersteuning van regelgevende beoordelingen en apparatuurgoedkeuring.",
-        "pl-PL": "Cel: Ustanawia zharmonizowane w skali międzynarodowej wymagania środowiskowe w zakresie projektowania oraz protokoły badań polowych opracowane specjalnie dla bezzałogowych powietrznych systemów opryskiwania (UASS) w celu wsparcia oceny regulacyjnej i homologacji sprzętu.",
-        "el-CY": "Στόχος: Καθορίζει διεθνώς εναρμονισμένες περιβαλλοντικές απαιτήσεις σχεδιασμού και πρωτόκολλα δοκιμών πεδίου ειδικά για Μη Επανδρωμένα Εναέρια Συστήματα Ψεκασμού (UASS), υποστηρίζοντας την κανονιστική αξιολόγηση και την έγκριση εξοπλισμού.",
-        "cs-CZ": "Cíl: Stanovuje mezinárodně harmonizované environmentální konstrukční požadavky a protokoly polních zkoušek speciálně navržené pro bezpilotní letecké postřikové systémy (UASS) na podporu regulačního hodnocení a schvalování zařízení."
+        "en-GB": "Part 1 (2023) — Environmental Requirements: Establishes internationally harmonised environmental design requirements specifically engineered for Unmanned Aerial Spraying Systems (UASS) to minimise off-target losses and support regulatory evaluation.",
+        "pt-PT": "Parte 1 (2023) — Requisitos Ambientais: Estabelece requisitos ambientais de conceção harmonizados internacionalmente para Sistemas de Pulverização Aérea Não Tripulados (UASS), visando minimizar perdas fora do alvo e apoiar a avaliação regulamentar.",
+        "es-ES": "Parte 1 (2023) — Requisitos Ambientales: Establece requisitos ambientales de diseño harmonizados internacionalmente para los Sistemas de Pulverización Aérea No Tripulados (UASS) con el fin de minimizar pérdidas fuera del objetivo y respaldar la evaluación reglamentaria.",
+        "it-IT": "Parte 1 (2023) — Requisiti Ambientali: Stabilisce requisiti ambientali di progettazione armonizzati a livello internazionale per i Sistemi Aerei a Pilotaggio Remoto per Irrorazione (UASS), riducendo le perdite fuori bersaglio a supporto della valutazione normativa.",
+        "fr-FR": "Partie 1 (2023) — Exigences Environnementales : Établit des exigences environnementales de conception harmonisées au niveau international pour les systèmes aériens sans pilote de pulvérisation (UASS) afin de limiter les pertes hors cible et d'appuyer l'évaluation réglementaire.",
+        "nl-BE": "Deel 1 (2023) — Milieu-eisen: Stelt internationaal geharmoniseerde milieuontwerpeisen vast voor onbemande luchtspuitsystemen (UASS) om verliezen buiten het doelgebied te beperken en regelgevende beoordelingen te ondersteunen.",
+        "pl-PL": "Część 1 (2023) — Wymagania Środowiskowe: Ustanawia zharmonizowane międzynarodowo wymagania środowiskowe w zakresie projektowania bezzałogowych powietrznych systemów opryskiwania (UASS) w celu ograniczenia strat poza celem i wsparcia oceny regulacyjnej.",
+        "el-CY": "Μέρος 1 (2023) — Περιβαλλοντικές Απαιτήσεις: Καθορίζει διεθνώς εναρμονισμένες περιβαλλοντικές απαιτήσεις σχεδιασμού για Μη Επανδρωμένα Εναέρια Συστήματα Ψεκασμού (UASS), ελαχιστοποιώντας τις απώλειες εκτός στόχου και υποστηρίζοντας την κανονιστική αξιολόγηση.",
+        "cs-CZ": "Část 1 (2023) — Environmentální požadavky: Stanovuje mezinárodně harmonizované environmentální konstrukční požadavky pro bezpilotní letecké postřikové systémy (UASS) s cílem minimalizovat ztráty mimo cíl a podpořit regulační hodnocení."
       },
       {
-        "en-GB": "Tests & Verification: Specifies downwind ground fallout collectors, airborne vertical drift mast measurements, swath deposition uniformity profiling, and strict meteorological boundary conditions (wind speed, temperature, relative humidity) during flight passes.",
-        "pt-PT": "Ensaios e Verificação: Especifica coletores de deposição no solo a sotavento, mastros verticais de deriva aérea, medição da uniformidade transversal da faixa de deposição e limites meteorológicos estritos (vento, temperatura, humidade relativa) durante os voos.",
-        "es-ES": "Ensayos y Verificación: Especifica colectores de deposición en el suelo a sotavento, mediciones en mástiles verticales de deriva aérea, perfiles de uniformidad de deposición en franja y condiciones límite meteorológicas estrictas (velocidad del viento, temperatura y humedad relativa) durante las pasadas de vuelo.",
-        "it-IT": "Test e Verifica: Specifica collettori di deposizione al suolo sottovento, misurazioni su piloni verticali per la deriva aerea, profilatura dell'uniformità di deposizione sulla fascia trattata e rigorose condizioni limite meteorologiche (velocità del vento, temperatura, umidità relativa) durante i passaggi di volo.",
-        "fr-FR": "Essais et Vérification : Spécifie des collecteurs de dépôt au sol sous le vent, des mesures de dérive aérienne sur mâts verticaux, le profilage de l'uniformité de dépôt sur la largeur de travail et des conditions limites météorologiques strictes (vitesse du vent, température, humidité relative) lors des passages en vol.",
-        "nl-BE": "Tests en Verificatie: Specificeert benedenwindse grondafzettingscollectoren, verticale meetmasten voor luchtdrift, profilering van de uniformiteit over de werkbreedte en strikte meteorologische randvoorwaarden (windsnelheid, temperatuur, relatieve luchtvochtigheid) tijdens vluchtpassages.",
-        "pl-PL": "Badania i Weryfikacja: Określa kolektory opadu na grunt po stronie zawietrznej, pomiary znoszenia powietrznego na masztach pionowych, profilowanie równomierności naniesienia w pasie roboczym oraz ścisłe warunki brzegowe meteorologiczne (prędkość wiatru, temperatura, wilgotność względna) podczas przelotów.",
-        "el-CY": "Δοκιμές και Επαλήθευση: Προδιαγράφει συλλέκτες εναπόθεσης στο έδαφος υπήνεμα, μετρήσεις εναέριας διασποράς σε κατακόρυφους ιστούς, αποτύπωση ομοιομορφίας απόθεσης ζώνης και αυστηρές μετεωρολογικές οριακές συνθήκες (ταχύτητα ανέμου, θερμοκρασία, σχετική υγρασία) κατά τις διελεύσεις πτήσης.",
-        "cs-CZ": "Zkoušky a ověřování: Specifikuje závětrné pozemní kolektory spadu, měření úletu v ovzduší na svislých stožárech, profilování rovnoměrnosti depozice v záběru a přísné meteorologické okrajové podmínky (rychlost větru, teplota, relativní vlhkost) během letových přeletů."
+        "en-GB": "Part 2 (2025) — Test Methods: Defines standardised field test methods to assess the horizontal transverse spray distribution of UASS, specifying collector layouts across the swath, tracer analysis, and strict meteorological boundary conditions during flight passes.",
+        "pt-PT": "Parte 2 (2025) — Métodos de Ensaio: Define métodos normalizados de ensaio em campo para avaliar a distribuição transversal horizontal da pulverização de UASS, especificando a disposição de coletores na faixa, análise de traçadores e limites meteorológicos estritos durante os voos.",
+        "es-ES": "Parte 2 (2025) — Métodos de Ensayo: Define métodos normalizados de ensayo en campo para evaluar la distribución transversal horizontal de la pulverización de UASS, especificando la disposición de colectores en la franja, análisis de trazadores y condiciones meteorológicas estrictas durante las pasadas.",
+        "it-IT": "Parte 2 (2025) — Metodi di Prova: Definisce metodi di prova in campo standardizzati per valutare la distribuzione trasversale orizzontale dello spray degli UASS, specificando la disposizione dei collettori sulla fascia, l'analisi dei traccianti e rigorose condizioni limite meteorologiche durante i passaggi di volo.",
+        "fr-FR": "Partie 2 (2025) — Méthodes d'Essai : Définit des méthodes d'essai au champ normalisées pour évaluer la répartition transversale horizontale de la pulvérisation des UASS, en spécifiant le placement des collecteurs sur la largeur de travail, l'analyse des traceurs et des conditions météorologiques strictes lors des passages.",
+        "nl-BE": "Deel 2 (2025) — Testmethoden: Definieert gestandaardiseerde veldtestmethoden om de horizontale dwarse spuitverdeling van UASS te beoordelen, met specificaties voor collectoropstellingen over de werkbreedte, traceranalyse en strikte meteorologische randvoorwaarden tijdens vluchtpassages.",
+        "pl-PL": "Część 2 (2025) — Metody Badań: Określa znormalizowane metody badań polowych do oceny poziomego poprzecznego rozkładu oprysku UASS, w tym rozmieszczenie kolektorów w pasie roboczym, analizę znaczników oraz ścisłe warunki meteorologiczne podczas przelotów.",
+        "el-CY": "Μέρος 2 (2025) — Μέθοδοι Δοκιμών: Καθορίζει τυποποιημένες μεθόδους δοκιμών πεδίου για την αξιολόγηση της οριζόντιας εγκάρσιας κατανομής ψεκασμού των UASS, προδιαγράφοντας τη διάταξη συλλεκτών στη ζώνη, την ανάλυση ιχνηθετών και αυστηρές μετεωρολογικές οριακές συνθήκες κατά τις διελεύσεις.",
+        "cs-CZ": "Část 2 (2025) — Zkušební metody: Definuje standardizované metody polních zkoušek pro hodnocení horizontální příčné distribuce postřiku UASS, včetně rozmístění kolektorů v záběru, analýzy stopovacích látek a přísných meteorologických okrajových podmínek během letových přeletů."
       }
     ],
     "doiOrUrl": "https://www.iso.org/standard/74600.html",
@@ -1247,6 +1247,140 @@
       }
     ],
     "doiOrUrl": "https://www.iso.org/standard/55685.html",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-iso-24253-2",
+    "category": "iso_standard",
+    "shortName": "ISO 24253-2",
+    "period": "2015",
+    "entityRole": "standard_body",
+    "entityName": "ISO/TC 23/SC 6 (International Organization for Standardization)",
+    "title": {
+      "en-GB": "Crop Protection Equipment — Spray Deposition Test for Field Crop — Part 2: Measurement in a Crop",
+      "pt-PT": "Equipamento de Proteção das Culturas — Ensaio de Deposição da Pulverização em Culturas Arvenses — Parte 2: Medição na Cultura",
+      "es-ES": "Equipos de Protección de Cultivos — Ensayo de Deposición de la Pulverización en Cultivos Extensivos — Parte 2: Medición en el Cultivo",
+      "it-IT": "Attrezzature per la Protezione delle Colture — Prova di Deposizione dello Spray per Colture in Campo — Parte 2: Misurazione nella Coltura",
+      "fr-FR": "Matériel de Protection des Cultures — Essai de Dépôt de Pulvérisation pour Grandes Cultures — Partie 2 : Mesurage dans une Culture",
+      "nl-BE": "Gewasbeschermingsapparatuur — Spuitafzettingstest voor Akkerbouwgewassen — Deel 2: Meting in een Gewas",
+      "pl-PL": "Sprzęt do Ochrony Roślin — Badanie Naniesienia Oprysku w Uprawach Polowych — Część 2: Pomiar w Łanie",
+      "el-CY": "Εξοπλισμός Φυτοπροστασίας — Δοκιμή Απόθεσης Ψεκασμού σε Αροτραίες Καλλιέργειες — Μέρος 2: Μέτρηση εντός της Καλλιέργειας",
+      "cs-CZ": "Zařízení na ochranu rostlin — Zkouška depozice postřiku u polních plodin — Část 2: Měření v porostu"
+    },
+    "focus": {
+      "en-GB": "Canopy Spray Deposition Measurement in Low-Growing Field Crops",
+      "pt-PT": "Medição da Deposição de Calda na Copa em Culturas Arvenses",
+      "es-ES": "Medición de la Deposición de Caldo en la Copa en Cultivos Extensivos",
+      "it-IT": "Misurazione della Deposizione dello Spray nella Chioma in Colture Erbacee",
+      "fr-FR": "Mesure du Dépôt de Pulvérisation dans le Couvert en Grandes Cultures",
+      "nl-BE": "Meting van Spuitafzetting in het Gewasdek bij Laaggroeiende Akkerbouwgewassen",
+      "pl-PL": "Pomiar Naniesienia Cieczy Użytkowej w Łanie Upraw Polowych",
+      "el-CY": "Μέτρηση Απόθεσης Ψεκαστικού Υγρού στο Φύλλωμα Αροτραίων Καλλιεργειών",
+      "cs-CZ": "Měření depozice postřiku v porostu nízkých polních plodin"
+    },
+    "crops": {
+      "en-GB": "Arable & Low-Growing Field Crops (Comparative Deposition Standard)",
+      "pt-PT": "Culturas Arvenses e de Porte Baixo (Norma Comparativa de Deposição)",
+      "es-ES": "Cultivos Extensivos y de Porte Bajo (Norma Comparativa de Deposición)",
+      "it-IT": "Colture Arabili ed Erbacee a Basso Sviluppo (Norma Comparativa di Deposizione)",
+      "fr-FR": "Grandes Cultures et Cultures Basses (Norme Comparative de Dépôt)",
+      "nl-BE": "Akkerbouw- en Laaggroeiende Gewassen (Vergelijkende Afzettingsnorm)",
+      "pl-PL": "Uprawy Polowe i Niskopienne (Porównawcza Norma Naniesienia)",
+      "el-CY": "Αροτραίες & Χαμηλές Καλλιέργειες (Συγκριτικό Πρότυπο Απόθεσης)",
+      "cs-CZ": "Orné a nízké polní plodiny (srovnávací norma depozice)"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Objective: Defines standardised field test methods to measure spray deposition directly within low-growing field crops, supporting comparative efficacy and coverage trials between UASS and conventional ground boom sprayers.",
+        "pt-PT": "Objetivo: Define métodos normalizados de ensaio em campo para medir a deposição da pulverização diretamente em culturas arvenses, apoiando ensaios comparativos de eficácia e cobertura entre UASS e pulverizadores de barras.",
+        "es-ES": "Objetivo: Define métodos normalizados de ensayo en campo para medir la deposición de la pulverización directamente en cultivos extensivos, apoyando ensayos comparativos de eficacia y cobertura entre UASS y pulverizadores de barras convencionales.",
+        "it-IT": "Obiettivo: Definisce metodi di prova in campo standardizzati per misurare la deposizione dello spray direttamente nelle colture erbacee, supportando prove comparative di efficacia e copertura tra UASS e irroratrici a barra convenzionali.",
+        "fr-FR": "Objectif : Définit des méthodes d'essai au champ normalisées pour mesurer le dépôt de pulvérisation directement dans les grandes cultures, appuyant les essais comparatifs d'efficacité et de couverture entre UASS et pulvérisateurs à rampe conventionnels.",
+        "nl-BE": "Doelstelling: Definieert gestandaardiseerde veldtestmethoden om spuitafzetting rechtstreeks in laaggroeiende akkerbouwgewassen te meten, ter ondersteuning van vergelijkende werkzaamheids- en dekkingsproeven tussen UASS en conventionele veldspuiten.",
+        "pl-PL": "Cel: Określa znormalizowane metody badań polowych do pomiaru naniesienia oprysku bezpośrednio w uprawach polowych, wspierając porównawcze badania skuteczności i pokrycia między UASS a konwencjonalnymi opryskiwaczami polowymi.",
+        "el-CY": "Στόχος: Καθορίζει τυποποιημένες μεθόδους δοκιμών πεδίου για τη μέτρηση της απόθεσης ψεκασμού απευθείας σε αροτραίες καλλιέργειες, υποστηρίζοντας συγκριτικές δοκιμές αποτελεσματικότητας και κάλυψης μεταξύ UASS και συμβατικών ψεκαστήρων βραχίονα.",
+        "cs-CZ": "Cíl: Definuje standardizované metody polních zkoušek pro měření depozice postřiku přímo v nízkých polních plodinách, čímž podporuje srovnávací zkoušky účinnosti a pokryvnosti mezi UASS a konvenčními polními postřikovači."
+      },
+      {
+        "en-GB": "Tests & Verification: Specifies artificial or natural collector placement across crop height zones, tracer recovery quantification, and meteorological logging to evaluate uniformity of spray deposition inside the crop canopy.",
+        "pt-PT": "Ensaios e Verificação: Especifica a colocação de coletores artificiais ou naturais nos vários estratos da cultura, quantificação de traçadores e registo meteorológico para avaliar a uniformidade de deposição na copa.",
+        "es-ES": "Ensayos y Verificación: Especifica la colocación de colectores artificiales o naturales en los distintos estratos de altura del cultivo, la cuantificación de recuperación de trazadores y el registro meteorológico para evaluar la uniformidad de deposición en la copa.",
+        "it-IT": "Test e Verifica: Specifica il posizionamento di collettori artificiali o naturali nelle diverse fasce di altezza della coltura, la quantificazione del recupero dei traccianti e la registrazione meteorologica per valutare l'uniformità di deposizione nella chioma.",
+        "fr-FR": "Essais et Vérification : Spécifie le placement de collecteurs artificiels ou naturels dans les différentes strates de hauteur de la culture, la quantification de la récupération des traceurs et l'enregistrement météorologique pour évaluer l'uniformité du dépôt dans le couvert.",
+        "nl-BE": "Tests en Verificatie: Specificeert de plaatsing van kunstmatige of natuurlijke collectoren op verschillende gewashoogten, kwantificering van tracerterugwinning en meteorologische registratie om de uniformiteit van de spuitafzetting in het gewasdek te beoordelen.",
+        "pl-PL": "Badania i Weryfikacja: Określa rozmieszczenie sztucznych lub naturalnych kolektorów na różnych poziomach wysokości roślin, ilościowe oznaczanie odzysku znacznika oraz rejestrację warunków meteorologicznych w celu oceny równomierności naniesienia w łanie.",
+        "el-CY": "Δοκιμές και Επαλήθευση: Προδιαγράφει την τοποθέτηση τεχνητών ή φυσικών συλλεκτών σε ζώνες ύψους της καλλιέργειας, την ποσοτικοποίηση ανάκτησης ιχνηθετών και τη μετεωρολογική καταγραφή για την αξιολόγηση της ομοιομορφίας απόθεσης στο φύλλωμα.",
+        "cs-CZ": "Zkoušky a ověřování: Specifikuje umístění umělých nebo přírodních kolektorů v různých výškových zónách porostu, kvantifikaci výtěžnosti stopovacích látek a meteorologické záznamy pro vyhodnocení rovnoměrnosti depozice v porostu."
+      }
+    ],
+    "doiOrUrl": "",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "proj-iso-22522",
+    "category": "iso_standard",
+    "shortName": "ISO 22522",
+    "period": "2007",
+    "entityRole": "standard_body",
+    "entityName": "ISO/TC 23/SC 6 (International Organization for Standardization)",
+    "title": {
+      "en-GB": "Crop Protection Equipment — Field Measurement of Spray Distribution in Tree and Bush Crops",
+      "pt-PT": "Equipamento de Proteção das Culturas — Medição em Campo da Distribuição da Pulverização em Culturas Arbóreas e Arbustivas",
+      "es-ES": "Equipos de Protección de Cultivos — Medición en Campo de la Distribución de la Pulverización en Cultivos Arbóreos y Arbustivos",
+      "it-IT": "Attrezzature per la Protezione delle Colture — Misurazione in Campo della Distribuzione dello Spray in Colture Arboree e Arbustive",
+      "fr-FR": "Matériel de Protection des Cultures — Mesurage au Champ de la Répartition de la Pulvérisation dans les Cultures Arboricoles et Arbustives",
+      "nl-BE": "Gewasbeschermingsapparatuur — Veldmeting van de Spuitverdeling in Boom- en Struikgewassen",
+      "pl-PL": "Sprzęt do Ochrony Roślin — Polowy Pomiar Rozkładu Oprysku w Uprawach Drzewiastych i Krzewiastych",
+      "el-CY": "Εξοπλισμός Φυτοπροστασίας — Μέτρηση Πεδίου της Κατανομής Ψεκασμού σε Δενδρώδεις και Θαμνώδεις Καλλιέργειες",
+      "cs-CZ": "Zařízení na ochranu rostlin — Polní měření distribuce postřiku ve stromových a keřových kulturách"
+    },
+    "focus": {
+      "en-GB": "3D Canopy Spray Distribution & Penetration Measurement",
+      "pt-PT": "Medição da Distribuição e Penetração da Pulverização em Copas 3D",
+      "es-ES": "Medición de la Distribución y Penetración de la Pulverización en Copas 3D",
+      "it-IT": "Misurazione della Distribuzione e Penetrazione dello Spray in Chiome 3D",
+      "fr-FR": "Mesure de la Répartition et de la Pénétration de la Pulvérisation en Couverts 3D",
+      "nl-BE": "Meting van Spuitverdeling en Penetratie in 3D-Boomkronen",
+      "pl-PL": "Pomiar Rozkładu i Penetracji Oprysku w Koronach 3D",
+      "el-CY": "Μέτρηση Κατανομής & Διείσδυσης Ψεκασμού σε Τρισδιάστατες Κόμες (3D)",
+      "cs-CZ": "Měření distribuce a penetrace postřiku ve 3D korunách"
+    },
+    "crops": {
+      "en-GB": "Vineyards, Orchards & 3D Bush/Tree Crops (Reference Distribution Standard)",
+      "pt-PT": "Vinha, Pomares e Culturas Arbóreas/Arbustivas 3D (Norma de Referência)",
+      "es-ES": "Viñedos, Frutales y Cultivos Arbóreos/Arbustivos 3D (Norma de Referencia)",
+      "it-IT": "Vigneti, Frutteti e Colture Arboree/Arbustive 3D (Norma di Riferimento)",
+      "fr-FR": "Vignobles, Vergers et Cultures Arboricoles/Arbustives 3D (Norme de Référence)",
+      "nl-BE": "Wijngaarden, Boomgaarden & 3D-Struik-/Boomgewassen (Referentienorm)",
+      "pl-PL": "Winnice, Sady i Uprawy Drzewiaste/Krzewiaste 3D (Norma Referencyjna)",
+      "el-CY": "Αμπελώνες, Οπωρώνες & Δενδρώδεις/Θαμνώδεις Καλλιέργειες 3D (Πρότυπο Αναφοράς)",
+      "cs-CZ": "Vinice, sady a 3D stromové/keřové kultury (referenční norma distribuce)"
+    },
+    "publishedFindings": [
+      {
+        "en-GB": "Objective: Establishes the reference field methodology to measure vertical and depth spray distribution across 3D tree and bush canopies, widely used in European vineyard and orchard trials comparing drones with airblast sprayers.",
+        "pt-PT": "Objetivo: Estabelece a metodologia de referência em campo para medir a distribuição vertical e em profundidade em copas 3D, amplamente utilizada em ensaios europeus de vinha e pomar comparando drones com atomizadores.",
+        "es-ES": "Objetivo: Establece la metodología de referencia en campo para medir la distribución vertical y en profundidad de la pulverización en copas 3D de cultivos arbóreos y arbustivos, ampliamente utilizada en ensayos europeos en viñedo y frutales que comparan drones con atomizadores.",
+        "it-IT": "Obiettivo: Stabilisce la metodologia di riferimento in campo per misurare la distribuzione verticale e in profondità dello spray nelle chiome 3D di colture arboree e arbustive, ampiamente utilizzata nelle prove europee su vigneti e frutteti che confrontano droni e atomizzatori.",
+        "fr-FR": "Objectif : Établit la méthodologie de référence au champ pour mesurer la répartition verticale et en profondeur de la pulvérisation dans les couverts 3D arboricoles et arbustifs, largement utilisée dans les essais européens en vigne et verger comparant drones et pulvérisateurs pneumatiques.",
+        "nl-BE": "Doelstelling: Stelt de referentiemethodologie in het veld vast om de verticale en diepteverdeling van spuitvloeistof in 3D-boom- en struikkronen te meten, veelgebruikt in Europese wijngaard- en boomgaardproeven die drones vergelijken met nevelspuiten.",
+        "pl-PL": "Cel: Ustanawia referencyjną metodologię polową do pomiaru pionowego i wgłębnego rozkładu oprysku w koronach 3D drzew i krzewów, szeroko stosowaną w europejskich badaniach winnic i sadów porównujących drony z opryskiwaczami wentylatorowymi.",
+        "el-CY": "Στόχος: Καθιερώνει τη μεθοδολογία αναφοράς πεδίου για τη μέτρηση της κατακόρυφης και κατά βάθος κατανομής ψεκασμού σε τρισδιάστατες κόμες δένδρων και θάμνων, που χρησιμοποιείται ευρέως σε ευρωπαϊκές δοκιμές αμπελώνων και οπωρώνων για σύγκριση drones με νεφελοψεκαστήρες.",
+        "cs-CZ": "Cíl: Stanovuje referenční polní metodiku pro měření vertikální a hloubkové distribuce postřiku ve 3D korunách stromů a keřů, široce používanou v evropských pokusech ve vinicích a sadech srovnávajících drony s rosiči."
+      },
+      {
+        "en-GB": "Tests & Verification: Defines standardised sampling zones (top/middle/bottom and outer/inner canopy), collector protocols, and canopy-architecture reporting to quantify top-to-bottom deposition gradients.",
+        "pt-PT": "Ensaios e Verificação: Define zonas normalizadas de amostragem (topo/meio/base e exterior/interior da copa), protocolos de coletores e caracterização da vegetação para quantificar gradientes de deposição topo-base.",
+        "es-ES": "Ensayos y Verificación: Define zonas normalizadas de muestreo (superior/media/inferior y exterior/interior de la copa), protocolos de colectores y caracterización de la arquitectura vegetal para cuantificar los gradientes de deposición de arriba a abajo.",
+        "it-IT": "Test e Verifica: Definisce zone di campionamento standardizzate (alta/media/bassa ed esterna/interna della chioma), protocolli per i collettori e caratterizzazione dell'architettura fogliare per quantificare i gradienti di deposizione dall'alto verso il basso.",
+        "fr-FR": "Essais et Vérification : Définit des zones d'échantillonnage normalisées (haut/milieu/bas et extérieur/intérieur du couvert), des protocoles de collecteurs et la caractérisation de l'architecture végétale pour quantifier les gradients de dépôt haut-bas.",
+        "nl-BE": "Tests en Verificatie: Definieert gestandaardiseerde bemonsteringszones (boven/midden/onder en buiten-/binnenkant van de kroon), collectorprotocollen en rapportage van de kroonarchitectuur om afzettingsgradiënten van boven naar beneden te kwantificeren.",
+        "pl-PL": "Badania i Weryfikacja: Określa znormalizowane strefy pobierania próbek (góra/środek/dół oraz zewnętrzna/wewnętrzna część korony), protokoły kolektorów oraz opis architektury korony w celu kwantyfikacji pionowych gradientów naniesienia.",
+        "el-CY": "Δοκιμές και Επαλήθευση: Καθορίζει τυποποιημένες ζώνες δειγματοληψίας (κορυφή/μέση/βάση και εξωτερικό/εσωτερικό κόμης), πρωτόκολλα συλλεκτών και καταγραφή αρχιτεκτονικής φυλλώματος για την ποσοτικοποίηση των διαβαθμίσεων απόθεσης από την κορυφή προς τη βάση.",
+        "cs-CZ": "Zkoušky a ověřování: Definuje standardizované vzorkovací zóny (horní/střední/dolní a vnější/vnitřní část koruny), protokoly kolektorů a popis architektury porostu pro kvantifikaci vertikálních gradientů depozice."
+      }
+    ],
+    "doiOrUrl": "",
     "verificationStatus": "verified"
   }
 ]
