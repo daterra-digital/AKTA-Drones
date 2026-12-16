@@ -25,7 +25,7 @@
       "el-CY": "Επισκόπηση του Άρθρου 9 της Οδηγίας 2009/128/ΕΚ, διαδικασίες εθνικής παρέκκλισης, κανόνες EASA Ειδικής Κατηγορίας / SORA 2.5, περιορισμοί ετικέτας PPP και η πρόταση Omnibus X Άρθρο 9α.",
       "cs-CZ": "Přehled článku 9 Směrnice 2009/128/ES, postupů národních výjimek, pravidel EASA Specifické kategorie / SORA 2.5, omezení etiket PPP a návrhu Omnibus X článek 9a."
     },
-    "videoUrl": "",
+    "videoUrl": "./videos/vid-eu-law.mp4",
     "availableSubtitleLocales": [
       "en-GB",
       "pt-PT",
@@ -109,7 +109,7 @@
       "el-CY": "Αντικειμενική σύγκριση μεταξύ αμπελουργίας σε απότομες κλίσεις (>20–30%) και επίπεδων εκμηχανισμένων αροτραίων καλλιεργειών, αναδεικνύοντας την αποτροπή ανατροπής ελκυστήρων και τη μείωση έκθεσης του χειριστή.",
       "cs-CZ": "Objektivní srovnání vinohradnictví na strmých svazích (sklon >20–30 %) a mechanizovatelných rovinných plodin se zaměřením na eliminaci převrácení traktoru a snížení expozice obsluhy."
     },
-    "videoUrl": "",
+    "videoUrl": "./videos/vid-field-scope.mp4",
     "availableSubtitleLocales": [
       "en-GB",
       "pt-PT",
@@ -193,7 +193,7 @@
       "el-CY": "Πώς αλληλεπιδρά το downwash των στροφείων με τρισδιάστατες κόμες, γιατί τα σταγονίδια ULV απαιτούν ακροφύσια κατά του παρασυρμού και αυστηρό έλεγχο ανέμου/ύψους, και πώς το ISO 23117 και τα υδροευαίσθητα χαρτιά (WSP) επαληθεύουν την εναπόθεση.",
       "cs-CZ": "Jak proudění rotorů působí na 3D porosty, proč kapky ULV vyžadují protiúletové trysky a přísnou kázeň větru/výšky, a jak ISO 23117 a vodocitlivé papírky (WSP) ověřují depozici."
     },
-    "videoUrl": "",
+    "videoUrl": "./videos/vid-physics-consensus.mp4",
     "availableSubtitleLocales": [
       "en-GB",
       "pt-PT",
@@ -277,7 +277,7 @@
       "el-CY": "Ολοκληρωμένη ροή εκτέλεσης πεδίου που συνδέει προπτητική χαρτογράφηση, έλεγχο γεωγραφικών ζωνών UAS, ασφαλή παρασκευή μίγματος ULV με ΜΑΠ, ζώνες ανάσχεσης και ηλεκτρονικό μητρώο μετά την πτήση.",
       "cs-CZ": "Kompletní pracovní postup v terénu propojující předletové mapování, ověření zeměpisných zón UAS, bezpečnou přípravu jíchy ULV s OOPP, ochranná pásma a poletovou elektronickou evidenci."
     },
-    "videoUrl": "",
+    "videoUrl": "./videos/vid-operator-safety.mp4",
     "availableSubtitleLocales": [
       "en-GB",
       "pt-PT",
